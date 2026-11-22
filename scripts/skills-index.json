@@ -179,6 +179,10 @@
     "name": "agent-harness-fault-injection",
     "description": "Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures."
   },
+  "agent-instructions": {
+    "name": "agent-instructions",
+    "description": "Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule (''remember this''), or after an agent ignored a rule it had: make each rule get met when it applies."
+  },
   "agent-manager-skill": {
     "name": "agent-manager-skill",
     "description": "Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) in an explicitly authorized workspace."
@@ -298,6 +302,10 @@
   "agy-powerline": {
     "name": "agy-powerline",
     "description": "Install, check and restyle the agy-powerline statusline for Antigravity CLI (agy): quotas, model, context window and git on agy's status bar."
+  },
+  "ahrefs-research": {
+    "name": "ahrefs-research",
+    "description": "Use Ahrefs exports or an authorized connector to score competitor page gaps, qualify backlinks, cluster forum topics and find editorial fit."
   },
   "ai-agent-development": {
     "name": "ai-agent-development",
@@ -463,6 +471,10 @@
     "name": "ai-seo",
     "description": "Optimize content for AI search and LLM citations across AI Overviews, ChatGPT, Perplexity, Claude, Gemini, and similar systems. Use when improving AI visibility, answer engine optimization, or citation readiness."
   },
+  "ai-seo-report": {
+    "name": "ai-seo-report",
+    "description": "Write the AI SEO Tracker report brief from live MCP data. Use when the user wants a TL;DR of AI search visibility, a weekly recap, or the same brief as the in-app Report page. Trigger on \"tldr the report\", \"AI SEO brief\", \"why am I missing in ChatGPT\"."
+  },
   "ai-snippet-generator": {
     "name": "ai-snippet-generator",
     "description": "AI Snippet Generator. Use when working with question and supporting source text."
@@ -498,6 +510,10 @@
   "airtable-automation": {
     "name": "airtable-automation",
     "description": "Automate Airtable tasks via Rube MCP (Composio): records, bases, tables, fields, views. Always search tools first for current schemas."
+  },
+  "aiseotracker": {
+    "name": "aiseotracker",
+    "description": "Use an authorized AI SEO Tracker connection to inspect tracked prompts, brand mentions, cited domains and competitors across answer engines."
   },
   "akf-trust-metadata": {
     "name": "akf-trust-metadata",
@@ -851,6 +867,10 @@
     "name": "app-builder",
     "description": "Main application building orchestrator. Creates full-stack applications from natural language requests. Determines project type, selects tech stack, coordinates agents."
   },
+  "app-lifecycle": {
+    "name": "app-lifecycle",
+    "description": "Planning a SaaS stage, ''what''s next'', ''where are we'', calling a stage done: the detailed path from an idea to production, each stage with its done-when."
+  },
   "app-store-changelog": {
     "name": "app-store-changelog",
     "description": "Generate user-facing App Store release notes from git history since the last tag."
@@ -1090,6 +1110,10 @@
   "awareness-stage-mapper": {
     "name": "awareness-stage-mapper",
     "description": "Map audience awareness stages to messaging strategy when planning a campaign, offer, or persuasion sequence."
+  },
+  "awesome-tools": {
+    "name": "awesome-tools",
+    "description": "Submit a software tool to Awesome Tools using the JSON API or browser WebMCP tools, and complete the free backlink path or review the paid listing options."
   },
   "aws-agentic-ai": {
     "name": "aws-agentic-ai",
@@ -1795,6 +1819,10 @@
     "name": "bdistill-knowledge-extraction",
     "description": "Extract structured domain knowledge from AI models in-session or from local open-source models via Ollama. No API key needed."
   },
+  "beachhead-segment": {
+    "name": "beachhead-segment",
+    "description": "Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, winnable share and referrals."
+  },
   "beatra": {
     "name": "beatra",
     "description": "Install and use the official AI Media Generator package, pinned by digest, for paid hosted work on the Beatra service."
@@ -1879,6 +1907,18 @@
     "name": "bitbucket-automation",
     "description": "Automate Bitbucket repositories, pull requests, branches, issues, and workspace management via Rube MCP (Composio). Always search tools first for current schemas."
   },
+  "blitz-copy": {
+    "name": "blitz-copy",
+    "description": "Draft landing-page headlines, email openings, social hooks or titles using a hook, concrete surprise and relevant payoff."
+  },
+  "blitz-seo": {
+    "name": "blitz-seo",
+    "description": "Plan a 30-day SEO sprint for one existing commercial page with search-intent checks, relevant internal links, first-hand evidence and change tracking."
+  },
+  "block-ai-scrapers": {
+    "name": "block-ai-scrapers",
+    "description": "Protect authorized web routes against abusive automation with scoped rate limits, verified crawler handling and rollback checks."
+  },
   "block-storage": {
     "name": "block-storage",
     "description": "Manage block storage volumes and LVM. Configure cloud block storage and"
@@ -1894,6 +1934,10 @@
   "blockvectra-docs": {
     "name": "blockvectra-docs",
     "description": "Answer BlockVectra RPC, indexed-data, and Robinhood Chain integration questions from cited documentation. Use for source guidance, not blockchain execution."
+  },
+  "blog-refresher": {
+    "name": "blog-refresher",
+    "description": "Refresh and improve existing blog posts to outrank competitors using a 6-phase content audit and SERP gap analysis. Use when the user wants to update, refresh, or improve an existing blog post, recover lost rankings, or asks why a post fell behind competitors."
   },
   "blog-title-generator": {
     "name": "blog-title-generator",
@@ -2439,6 +2483,10 @@
     "name": "chatexport-need-miner",
     "description": "Mines offline Telegram Desktop chat exports (result.json) for unmet market needs and product opportunities using chunked streaming and verbatim quote grounding. Trigger phrases: mine chat export, telegram result.json, find unmet needs, analyze telegram chat."
   },
+  "chatgpt-plugin": {
+    "name": "chatgpt-plugin",
+    "description": "Before building, submitting or changing a ChatGPT plugin or Apps SDK app: get it through OpenAI''s directory review (auth, package, OAuth, data rules, portal)."
+  },
   "check-identity-pack": {
     "name": "check-identity-pack",
     "description": "Run an AFP 100-point or AUSTRAC safe-harbour identity check over a set of documents, and report exactly what's missing. Use when the user asks to check identity documents, verify someone's ID for onboarding, or assess whether a document pack satisfies Australian identity requirements."
@@ -2503,6 +2551,10 @@
     "name": "clarvia-aeo-check",
     "description": "Score any MCP server, API, or CLI for agent-readiness using Clarvia AEO (Agent Experience Optimization). Use current provider evidence as advisory input when evaluating a tool."
   },
+  "claude-agents": {
+    "name": "claude-agents",
+    "description": "''Ask Claude'', ''have Claude build or review this'': drive Claude Code headless (claude -p) from another agent as a peer, builder or fresh reviewer."
+  },
   "claude-ally-health": {
     "name": "claude-ally-health",
     "description": "A health assistant skill for medical information analysis, symptom tracking, and wellness guidance."
@@ -2562,6 +2614,10 @@
   "clerk-auth": {
     "name": "clerk-auth",
     "description": "Expert patterns for Clerk auth implementation, middleware,"
+  },
+  "clerk-production": {
+    "name": "clerk-production",
+    "description": "Setting up or changing Clerk sign-in, organizations, roles or billing on Next.js, or sign-in that does nothing or lands wrong: Clerk in production."
   },
   "clickup-automation": {
     "name": "clickup-automation",
@@ -2699,6 +2755,10 @@
     "name": "code-refactoring-tech-debt",
     "description": "Identify technical debt from actual code and change history, estimate its impact, and prioritize bounded improvements with explicit assumptions."
   },
+  "code-review": {
+    "name": "code-review",
+    "description": "''Review this'', ''find bugs'', ''is this fix safe'': review code for defects that matter, correctness first, each finding refuted before it''s reported."
+  },
   "code-review-ai-ai-review": {
     "name": "code-review-ai-ai-review",
     "description": "Review pull requests with source inspection, available static analysis and evidence-backed AI assistance; report actionable bugs, security risks and unverified coverage."
@@ -2778,6 +2838,10 @@
   "codebase-to-wordpress-converter": {
     "name": "codebase-to-wordpress-converter",
     "description": "Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, and dynamic WordPress theme."
+  },
+  "codex-agents": {
+    "name": "codex-agents",
+    "description": "''Ask Codex'', ''check with Codex'', handing Codex a build or review, or stuck between two framings: the Codex CLI as peer, builder or fresh reviewer."
   },
   "codex-delegate": {
     "name": "codex-delegate",
@@ -2966,6 +3030,10 @@
   "container-security-hardening": {
     "name": "container-security-hardening",
     "description": ">"
+  },
+  "content-coverage": {
+    "name": "content-coverage",
+    "description": "Turn verified AI-search citation gaps into a deduplicated content plan and review-ready drafts through AI SEO Tracker or existing reports."
   },
   "content-creator": {
     "name": "content-creator",
@@ -3247,6 +3315,10 @@
     "name": "cursor-delegate",
     "description": "Delegate coding tasks to the Cursor Agent CLI (`cursor-agent`) only when"
   },
+  "customer-journey": {
+    "name": "customer-journey",
+    "description": "Map five customer awareness stages to realistic search queries, answer-engine prompts and content decisions."
+  },
   "customer-psychographic-profiler": {
     "name": "customer-psychographic-profiler",
     "description": "Build an evidence-grounded customer profile of motivations, fears, identity, and trust barriers before positioning, copywriting, or funnel design."
@@ -3395,6 +3467,10 @@
     "name": "datadog-automation",
     "description": "Automate Datadog tasks via Rube MCP (Composio): query metrics, search logs, manage monitors/dashboards, create events and downtimes. Always search tools first for current schemas."
   },
+  "dataforseo-serp": {
+    "name": "dataforseo-serp",
+    "description": "Use DataForSEO exports or an authorized connection to cluster keywords by SERP overlap, validate page intent and trace answer-engine citations."
+  },
   "datawebot": {
     "name": "datawebot",
     "description": "Find products for sale across online shops, list returned sellers' prices with direct links, and run Amazon and Shopify extraction Jobs through the hosted datawebot MCP server."
@@ -3519,6 +3595,10 @@
     "name": "delegating-to-agents",
     "description": "Delegate bounded work to other AI agents while preserving context, ownership, and progress checks."
   },
+  "delegation": {
+    "name": "delegation",
+    "description": "Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the delegate, parallel runs, the handoff."
+  },
   "dependency-analysis": {
     "name": "dependency-analysis",
     "description": "Analyze internal and package dependencies using Ontoly graph traversal."
@@ -3558,6 +3638,10 @@
   "deprecation-and-migration": {
     "name": "deprecation-and-migration",
     "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when deciding whether to maintain or sunset existing code."
+  },
+  "derive-tests": {
+    "name": "derive-tests",
+    "description": "''What should we test'' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness."
   },
   "desearch-mcp": {
     "name": "desearch-mcp",
@@ -3739,6 +3823,10 @@
     "name": "diary",
     "description": "Unified Diary System: A context-preserving automated logger for multi-project development."
   },
+  "diff-marketing": {
+    "name": "diff-marketing",
+    "description": "Turn verified shipped Git changes into customer-facing launch drafts for blogs, newsletters, social posts and documentation."
+  },
   "differential-review": {
     "name": "differential-review",
     "description": "Security-focused code review for PRs, commits, and diffs."
@@ -3746,6 +3834,10 @@
   "digital-forensics": {
     "name": "digital-forensics",
     "description": "Authorized digital forensics: memory dumps, disk timelines, PCAP investigation, artifact triage, and incident-response evidence preservation."
+  },
+  "directory-submissions": {
+    "name": "directory-submissions",
+    "description": "Plan a product directory launch with a reusable manifest, current eligibility checks and reviewed single-directory submission drafts."
   },
   "disaster-recovery": {
     "name": "disaster-recovery",
@@ -3839,6 +3931,10 @@
     "name": "docs-guard",
     "description": "Review generated or changed documentation before it ships, including READMEs, API references, docstrings, changelogs, tutorials, and documentation sites."
   },
+  "document-app": {
+    "name": "document-app",
+    "description": "''Document the app'': write or refresh an app''s system docs from its code. ''Are the docs right?'': check mode, which only reports where docs and code disagree."
+  },
   "document-management-system": {
     "name": "document-management-system",
     "description": "Document register: type, owner, upload and signed dates, version, storage link, confidentiality and signature-required flag. Use for document control."
@@ -3882,6 +3978,10 @@
   "domain-driven-design": {
     "name": "domain-driven-design",
     "description": "Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture patterns."
+  },
+  "domain-migration": {
+    "name": "domain-migration",
+    "description": "Plan and validate an SEO site move with a URL inventory, redirect map, canonical cutover and backlink-update drafts."
   },
   "domain-modeling": {
     "name": "domain-modeling",
@@ -4115,6 +4215,14 @@
     "name": "email-systems",
     "description": "Design transactional and marketing email delivery, queues, templates, authentication, suppression and monitoring."
   },
+  "embedded-agents-agent-sdk": {
+    "name": "embedded-agents-agent-sdk",
+    "description": "Only when the Agent SDK is asked for, an agent needs Claude Code''s own tools, or the app already runs it: embed Claude agents in a Next.js app with the Agent SDK."
+  },
+  "embedded-agents-messages-api": {
+    "name": "embedded-agents-messages-api",
+    "description": "Building, adding or wiring up an agent or an agent chat inside a Next.js app: embed Claude agents on the Messages API, the default way."
+  },
   "embedding-strategies": {
     "name": "embedding-strategies",
     "description": "Guide to selecting and optimizing embedding models for vector search applications."
@@ -4166,6 +4274,10 @@
   "environment-setup-guide": {
     "name": "environment-setup-guide",
     "description": "Guide developers through setting up development environments with proper tools, dependencies, and configurations"
+  },
+  "environments": {
+    "name": "environments",
+    "description": "Adding a variable or secret, ''set up production'', a domain or a provider token, ''which database is this'', a leaked key: dev and production for an AI-built app, backups, incidents."
   },
   "eol-resistor-calculator": {
     "name": "eol-resistor-calculator",
@@ -4579,6 +4691,10 @@
     "name": "flash-compare",
     "description": "Compare products before buying: check OEM specs against owner reports, load tests and verified reviews, then keep at most two and reject the rest with one-line causes."
   },
+  "flight-deck": {
+    "name": "flight-deck",
+    "description": "''What''s the status'', ''where were we'', a progress report or status deck; long work that must survive compaction: multi-hour runs, background jobs, waiting on a decision."
+  },
   "flowhunt-skill": {
     "name": "flowhunt-skill",
     "description": "Automation discovery audit skill. Walks through a 5-question workflow intake, then audits Gmail/Calendar/Slack/task trackers to identify automation opportunities. Use when a user wants to discover what processes in their business can be automated."
@@ -4859,6 +4975,10 @@
   "gdpr-data-handling": {
     "name": "gdpr-data-handling",
     "description": "Practical implementation guide for GDPR-oriented data-processing design, consent management, and privacy controls."
+  },
+  "gemini-agents": {
+    "name": "gemini-agents",
+    "description": "''Ask Gemini'', ''have Gemini build or review this'': Google''s Antigravity CLI as a partner. It may break Google''s terms on a consumer plan, so the user agrees first."
   },
   "gemini-api-dev": {
     "name": "gemini-api-dev",
@@ -5229,6 +5349,10 @@
     "name": "grilling",
     "description": "Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases."
   },
+  "grok-agents": {
+    "name": "grok-agents",
+    "description": "''Ask Grok'', ''have Grok build or review this'': drive the Grok CLI headless from another agent as a peer, builder or fresh reviewer."
+  },
   "grok-build": {
     "name": "grok-build",
     "description": "Delegate well-specified implementation tasks to xAI's Grok Build CLI running headlessly while the orchestrating agent plans, writes task specs, reviews every diff, and owns the result."
@@ -5241,9 +5365,17 @@
     "name": "growth-engine",
     "description": "Motor de crescimento para produtos digitais -- growth hacking, SEO, ASO, viral loops, email marketing, CRM, referral programs e aquisicao organica."
   },
+  "growth-loops": {
+    "name": "growth-loops",
+    "description": "Designing how a product grows: loops that compound (viral, usage, collaboration, user-generated, referral)."
+  },
   "grpc-golang": {
     "name": "grpc-golang",
     "description": "Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designing Protobuf contracts with Buf or implementing secure service-to-service transport."
+  },
+  "guardrail-hooks": {
+    "name": "guardrail-hooks",
+    "description": "An agent keeps breaking a rule (''it did it again'', ''make this impossible'', ''add a hook'', ''my hook didn''t fire''): make it a hook, permission rule or script."
   },
   "guest-posting-opportunity-finder": {
     "name": "guest-posting-opportunity-finder",
@@ -5252,6 +5384,10 @@
   "handoff": {
     "name": "handoff",
     "description": "Compact the current conversation into a handoff document for another agent to pick up."
+  },
+  "handover": {
+    "name": "handover",
+    "description": "Write a concise agent handover with task state, exact workspace, evidence, open decisions and the next safe step."
   },
   "hardware-security": {
     "name": "hardware-security",
@@ -5400,6 +5536,10 @@
   "hipaa-compliance": {
     "name": "hipaa-compliance",
     "description": "Implement HIPAA security and privacy rules. Configure PHI protections"
+  },
+  "honest-link-outreach": {
+    "name": "honest-link-outreach",
+    "description": "Build a qualified editorial outreach list and draft plain-text backlink requests grounded in public business relationships and page relevance."
   },
   "hono": {
     "name": "hono",
@@ -5853,6 +5993,10 @@
     "name": "ii-commons",
     "description": "Deterministic search across arXiv, PubMed/PMC, and US policy corpora with daily freshness cutoffs."
   },
+  "illyism-intro": {
+    "name": "illyism-intro",
+    "description": "Write short, Semrush-style blog post intros with journey teasers, practical relevance, and reader intent matching. Use when the user asks for /intro, a blog intro, opening paragraph, article lead, listicle intro, or hook copy for a post."
+  },
   "ilya-sutskever": {
     "name": "ilya-sutskever",
     "description": "Agente que simula Ilya Sutskever — co-fundador da OpenAI, ex-Chief Scientist, fundador da SSI. Use quando quiser perspectivas sobre: AGI safety-first, consciência de IA, scaling laws, deep learning profundo, o episódio de novembro 2023 na OpenAI, superinteligência segura."
@@ -5921,6 +6065,10 @@
     "name": "incremental-implementation",
     "description": "Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you're about to write a large amount of code at once, or when a task feels too big to land in one step."
   },
+  "independent-review": {
+    "name": "independent-review",
+    "description": "Before ''ship it'', a deploy or release, for ''an independent review'', and after each fix until a round is clean: a fresh reviewer that never saw the build."
+  },
   "indexing-issue-auditor": {
     "name": "indexing-issue-auditor",
     "description": "High-level technical SEO and site architecture auditor. Invoke to scan local or live environments for indexing, crawl budget, and structural errors."
@@ -5957,6 +6105,10 @@
     "name": "instructree",
     "description": "Map, explain, and lint repository-scoped coding-agent instructions before changing code."
   },
+  "intended-vs-implemented": {
+    "name": "intended-vs-implemented",
+    "description": "Auditing AI-built code against its docs: where it does what the docs or permissions don''t say, access control against documented roles, cited both sides."
+  },
   "interactive-portfolio": {
     "name": "interactive-portfolio",
     "description": "Expert in building portfolios that actually land jobs and clients -"
@@ -5992,6 +6144,10 @@
   "internal-link-suggestion-tool": {
     "name": "internal-link-suggestion-tool",
     "description": "Internal Link Suggestion Tool. Use when working with source text and available destination pages."
+  },
+  "internal-linking": {
+    "name": "internal-linking",
+    "description": "Audit contextual inbound links, find underlinked commercial pages and verify targeted internal-link edits with a static route graph."
   },
   "internal-linking-planner": {
     "name": "internal-linking-planner",
@@ -6401,6 +6557,10 @@
     "name": "legal-compliance-vault",
     "description": "Legal and compliance document vault: document type, framework, owner and department, effective and expiry dates, renewal flag, storage link, confidentiality and status. Use for policy tracking."
   },
+  "legal-pages": {
+    "name": "legal-pages",
+    "description": "Privacy policy, terms, a cookie banner, consent at sign-up, a public front door: legal pages drafted from what the code does, held to it by a test, with the owner''s facts and sign-off."
+  },
   "leiloeiro-avaliacao": {
     "name": "leiloeiro-avaliacao",
     "description": "Organize evidence and indicative valuation scenarios for auction properties, with explicit market, method and professional-review limits."
@@ -6484,6 +6644,10 @@
   "linkdigest-social-link-reader": {
     "name": "linkdigest-social-link-reader",
     "description": "Read one public Xiaohongshu, Douyin, TikTok, YouTube, X or WeChat article link into text an agent can use (transcript, image text, key points) via the LinkDigest API or MCP server."
+  },
+  "linkdr": {
+    "name": "linkdr",
+    "description": "Review LinkDR placement options, pricing and editorial controls, and prepare a budget estimate for an explicitly authorized handoff."
   },
   "linkedin-automation": {
     "name": "linkedin-automation",
@@ -6949,6 +7113,10 @@
     "name": "markdown-rendering",
     "description": "Open Markdown reliably in cmux panes and recover from blank rendered surfaces."
   },
+  "market-segments": {
+    "name": "market-segments",
+    "description": "Exploring customer segments, audiences or new markets: 3-5 segments with their jobs, pains and product fit."
+  },
   "market-sizing-analysis": {
     "name": "market-sizing-analysis",
     "description": "Comprehensive market sizing methodologies for calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM) for startup opportunities."
@@ -7060,6 +7228,10 @@
   "mcp-dependency-drift-audit": {
     "name": "mcp-dependency-drift-audit",
     "description": "Statically audit MCP configs for mutable npm/npx package references before approval or CI, without executing discovered MCP servers."
+  },
+  "mcp-server": {
+    "name": "mcp-server",
+    "description": "Before adding a remote MCP server or tool to a web product, adding OAuth to it, or listing it in a directory: ship it right the first time, tests included."
   },
   "mcp-server-security": {
     "name": "mcp-server-security",
@@ -8085,6 +8257,10 @@
     "name": "parallel-search-mcp",
     "description": "Search the public web and verify sources with Parallel's free Search MCP. Use when the user chooses Parallel or its connected tools for current information and URL extraction."
   },
+  "parasite-and-pr": {
+    "name": "parasite-and-pr",
+    "description": "Prepare review-ready press, community and social syndication drafts around a verified launch or benchmark, with source and privacy checks."
+  },
   "parcel-coupon": {
     "name": "parcel-coupon",
     "description": "Call parcel/courier coupon API to fetch one-stop logistics service coupons, including smart shipping and smart price matching. Returns coupon links and QR code images for users to redeem via WeChat."
@@ -8172,6 +8348,10 @@
   "people-directory": {
     "name": "people-directory",
     "description": "Employee master record: name, employee id, department, job title, grade, manager, employment type, contact and emergency details, access role, start and end dates, status. Use for people records."
+  },
+  "performance-audit-static": {
+    "name": "performance-audit-static",
+    "description": "Only when a performance audit is asked for (ship-check asks by name; a release proposes, never runs it): static audit of N+1 queries, over-fetching, indexes, caching."
   },
   "performance-engineer": {
     "name": "performance-engineer",
@@ -8521,6 +8701,10 @@
     "name": "probation-tracker",
     "description": "Probation register: employee, start and end dates, 30, 60 and 90-day review scores, overall score and confirmation letter. Use for probation tracking."
   },
+  "product-analytics": {
+    "name": "product-analytics",
+    "description": "Adding analytics, session recordings, heatmaps, ''what did users do'', Clarity or PostHog: behaviour analytics without analytics cookies, read back by the agent."
+  },
   "product-decision-agent": {
     "name": "product-decision-agent",
     "description": "中文产品决策 Agent。用于需求优先级、Roadmap、增长、留存、运营、数据异常、A/B Test、项目延期和跨团队协作；先判断事实、阶段、核心阻塞与主导机制，再给出下一步、停止清单和切换条件。默认中文，不引用原文或讲历史。"
@@ -8536,6 +8720,22 @@
   "product-design-harness": {
     "name": "product-design-harness",
     "description": "Use when a product direction, feature, workflow, experiment, launch, feedback signal, automation, or scale decision needs judgment before execution or the next iteration."
+  },
+  "product-engineering-competitor-analysis": {
+    "name": "product-engineering-competitor-analysis",
+    "description": "Competitive research or a competitive brief: competitors and substitutes, their strengths and weaknesses, where to differentiate."
+  },
+  "product-engineering-propose": {
+    "name": "product-engineering-propose",
+    "description": "''I have an idea'', ''is this worth building'', ''what next'': research it and propose what to build, with sources and key screens to review. Not for agreed changes or bugs."
+  },
+  "product-engineering-retro": {
+    "name": "product-engineering-retro",
+    "description": "Build a session''s learnings into the setup: its friction, what went wrong and why, then an improved instruction, route, hook or script, verified, or ''no setup change warranted''. Started by name only: /agent-harness:retro in Claude Code, $agent-harness:retro in Codex."
+  },
+  "product-engineering-start-here": {
+    "name": "product-engineering-start-here",
+    "description": "Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. Started by name only: /product:start-here in Claude Code, $product:start-here in Codex."
   },
   "product-inventor": {
     "name": "product-inventor",
@@ -8660,6 +8860,10 @@
   "prompt-library": {
     "name": "prompt-library",
     "description": "A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) and community best practices."
+  },
+  "proof-kb": {
+    "name": "proof-kb",
+    "description": "Maintain a source-linked knowledge base of first-hand SEO evidence and update pages that depend on superseded facts."
   },
   "protect-mcp-governance": {
     "name": "protect-mcp-governance",
@@ -8961,6 +9165,10 @@
     "name": "reddit-automation",
     "description": "Automate Reddit tasks via Rube MCP (Composio): search subreddits, create posts, manage comments, and browse top content. Always search tools first for current schemas."
   },
+  "reddit-serp": {
+    "name": "reddit-serp",
+    "description": "Find relevant public Reddit threads in search or citation reports and draft transparent practitioner replies for user review."
+  },
   "redesign-existing-projects": {
     "name": "redesign-existing-projects",
     "description": "Use when upgrading existing websites or apps by auditing generic UI patterns and applying premium design fixes without rewrites."
@@ -9000,6 +9208,10 @@
   "rehabilitation-analyzer": {
     "name": "rehabilitation-analyzer",
     "description": "分析康复训练数据、识别康复模式、评估康复进展，并提供个性化康复建议"
+  },
+  "release-gate": {
+    "name": "release-gate",
+    "description": "Before ''push it'', ''ship it'', a deploy, release or go-live, or calling a stage done: the gate, the owner''s preview, go/no-go, promote, prove it serves, roll back."
   },
   "remote-gpu-trainer": {
     "name": "remote-gpu-trainer",
@@ -9237,6 +9449,10 @@
     "name": "rust-pro",
     "description": "Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming."
   },
+  "saas-authorization": {
+    "name": "saas-authorization",
+    "description": "Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or ''is this secure'': who may do what in a multi-tenant SaaS."
+  },
   "saas-multi-tenant": {
     "name": "saas-multi-tenant",
     "description": "Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries, shared-schema isolation, and safe cross-tenant admin patterns in PostgreSQL and TypeScript."
@@ -9381,6 +9597,10 @@
     "name": "screenstudio-alt",
     "description": "Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom on click clusters, keystroke overlay chips, smoothed synthetic cursor, and 9:16 vertical export that follows the action — post-production for screen recordings from the CLI."
   },
+  "scribiz": {
+    "name": "scribiz",
+    "description": "Summarize authorized video or audio with Scribiz transcripts, timestamps, chapters and on-screen text, or turn existing captions into draft content."
+  },
   "scroll-3d-world": {
     "name": "scroll-3d-world",
     "description": "Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through diorama scenes, with no AI video, no seams and no render credits."
@@ -9428,6 +9648,10 @@
   "security-audit": {
     "name": "security-audit",
     "description": "Comprehensive security auditing workflow covering web application testing, API security, penetration testing, vulnerability scanning, and security hardening."
+  },
+  "security-audit-static": {
+    "name": "security-audit-static",
+    "description": "Only when a security audit is asked for (ship-check asks by name; a release proposes one, never runs it): a static audit of AI-built code against its documented trust boundaries."
   },
   "security-auditor": {
     "name": "security-auditor",
@@ -9565,6 +9789,14 @@
     "name": "seo-authority-builder",
     "description": "Analyzes content for E-E-A-T signals and suggests improvements to"
   },
+  "seo-autopilot": {
+    "name": "seo-autopilot",
+    "description": "Run a user-invoked SEO maintenance pass with repository change checks, ranking history, competitor sitemap diffs and a reviewable backlog."
+  },
+  "seo-blog-images": {
+    "name": "seo-blog-images",
+    "description": "Plan and verify blog covers, social previews and inline proof visuals with accurate alt text, responsive dimensions and optimized file sizes."
+  },
   "seo-cannibalization-detector": {
     "name": "seo-cannibalization-detector",
     "description": "Analyzes multiple provided pages to identify keyword overlap and potential cannibalization issues. Suggests differentiation strategies. Use PROACTIVELY when reviewing similar content."
@@ -9661,6 +9893,10 @@
     "name": "seo-programmatic",
     "description": "Plan and audit programmatic SEO pages generated at scale from structured data. Use when designing templates, URL systems, internal linking, quality gates, and index-bloat safeguards for pages at scale."
   },
+  "seo-roast": {
+    "name": "seo-roast",
+    "description": "Review owned-site crawlability, page structure, authority and AI-search visibility, then prepare a prioritized revenue-oriented fix roadmap."
+  },
   "seo-schema": {
     "name": "seo-schema",
     "description": ">"
@@ -9680,6 +9916,10 @@
   "seo-technical": {
     "name": "seo-technical",
     "description": "Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, structured data, JavaScript rendering, and related platform signals like robots.txt and AI crawler access."
+  },
+  "seo-title-optimization": {
+    "name": "seo-title-optimization",
+    "description": "Rewrite and audit SEO page titles, title tags, MDX frontmatter titles, H1 alignment, and bulk title improvements. Use when the user mentions titles, title tags, SERP titles, metadata titles, SEO titles, CTR, truncation, or asks to improve titles across pages."
   },
   "sequence-psychologist": {
     "name": "sequence-psychologist",
@@ -9753,9 +9993,17 @@
     "name": "shellcheck-configuration",
     "description": "Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrastructure, fixing code issues, or ensuring script portability."
   },
+  "ship-check": {
+    "name": "ship-check",
+    "description": "Assemble a ship-readiness review from existing evidence, with bounded static findings, test gaps, sign-off decisions and release artifacts."
+  },
   "shipping-and-launch": {
     "name": "shipping-and-launch",
     "description": "Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy."
+  },
+  "shipping-artifacts": {
+    "name": "shipping-artifacts",
+    "description": "Documenting an AI-built app for handoff, review or audit: the docs that make it reviewable (architecture, flows, permissions, variables, coverage)."
   },
   "shipvela-publish": {
     "name": "shipvela-publish",
@@ -10281,6 +10529,10 @@
     "name": "supabase-postgres-best-practices",
     "description": "Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations."
   },
+  "supabase-production": {
+    "name": "supabase-production",
+    "description": "A Supabase query, RPC or migration, ''db push'', ''supabase link'', RLS or grants, a Supabase error: server-only keys, deny-all RLS, migrations via the CLI."
+  },
   "super-code": {
     "name": "super-code",
     "description": "Standing house style to enforce dense, correct, and idiomatic code on all coding tasks. Minimizes code bloat and agent operation overhead."
@@ -10605,6 +10857,10 @@
     "name": "test-guard",
     "description": "Review generated or changed test code against universal testing rules before it ships or is presented for approval."
   },
+  "test-harness": {
+    "name": "test-harness",
+    "description": "Writing or running tests, proving a fix, a red or flaky run, a fix that didn''t land, ''is it verified'', ''run the gate'': tests where green means something."
+  },
   "testdriver-e2e-testing": {
     "name": "testdriver-e2e-testing",
     "description": "Build E2E tests with TestDriver.ai, the AI code reviewer that runs every pull request in a real desktop sandbox, finds bugs, and builds regression tests"
@@ -10809,6 +11065,10 @@
     "name": "train-sentence-transformers",
     "description": "Train or fine-tune SentenceTransformer, CrossEncoder, and SparseEncoder models for retrieval, similarity, clustering, classification, reranking, and related embedding tasks."
   },
+  "transactional-email": {
+    "name": "transactional-email",
+    "description": "Adding transactional or alert email, choosing a provider, ''sent twice'', ''never arrived'': app email sent once, never lost, with one-click unsubscribe."
+  },
   "transformers-js": {
     "name": "transformers-js",
     "description": "Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript."
@@ -10913,6 +11173,10 @@
     "name": "ui-component",
     "description": "Generate a new UI component following the StyleSeed design conventions"
   },
+  "ui-design": {
+    "name": "ui-design",
+    "description": "Mandatory for any product''s screens, a builder''s too, and any mock, prototype or artifact that shows them: its design system, colour, type, components; judging the look."
+  },
   "ui-from-screenshot": {
     "name": "ui-from-screenshot",
     "description": "Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side by side with the image and fix the differences."
@@ -10985,6 +11249,10 @@
     "name": "uncle-bob-craft",
     "description": "Use when performing code review, writing or refactoring code, or discussing architecture; complements clean-code and does not replace project linter/formatter."
   },
+  "understand-customers": {
+    "name": "understand-customers",
+    "description": "Synthesize consented customer research into pains, buying objections, switching triggers and attributed customer language before drafting copy."
+  },
   "understand-project-yylo": {
     "name": "understand-project-yylo",
     "description": "Inspect the current product architecture, dependencies, and validation"
@@ -11041,6 +11309,10 @@
     "name": "unslop-review",
     "description": "Rewrites code review comments so they read like a human teammate wrote them. Cuts corporate-AI throat-clearing (\\\"I noticed...\\\", \\\"I was wondering if perhaps...\\\", \\\"It might be worth considering...\\\"). Each comment is direct: location, the issue, a concrete fix."
   },
+  "unslop-seo": {
+    "name": "unslop-seo",
+    "description": "Edit existing SEO and answer-engine content for plain language, accurate entities, cited claims and readable heading structure."
+  },
   "unslop-ui": {
     "name": "unslop-ui",
     "description": "Audit and redesign AI-generated interfaces with product-specific visual direction, structured design passes, and optional snapshots or story video."
@@ -11080,6 +11352,10 @@
   "upstash-redis": {
     "name": "upstash-redis",
     "description": "Use the @upstash/redis HTTP client for caching, sessions, counters, and Redis data structures from serverless and edge runtimes without connection pooling."
+  },
+  "uptime-monitoring": {
+    "name": "uptime-monitoring",
+    "description": "Publishing an app, adding /health or a cron job, ''set up monitoring'', ''is it down'': content checks, a second location, heartbeats, a tested alert route; Staygreen by default."
   },
   "url-slug-generator": {
     "name": "url-slug-generator",
@@ -11172,6 +11448,14 @@
   "uxui-principles": {
     "name": "uxui-principles",
     "description": "Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions."
+  },
+  "value-curve": {
+    "name": "value-curve",
+    "description": "Comparing a product with competitors or choosing what to be best at: a value curve on one segment''s top needs, plus price."
+  },
+  "value-proposition": {
+    "name": "value-proposition",
+    "description": "Creating or testing a value proposition: the 6-part form (Who, Why, What before, How, What after, Alternatives)."
   },
   "variant": {
     "name": "variant",
@@ -11372,6 +11656,10 @@
   "vps-server-management": {
     "name": "vps-server-management",
     "description": "Manage authorized VPS hosts and server-side agents through cautious SSH and operations workflows."
+  },
+  "vs-and-alternatives": {
+    "name": "vs-and-alternatives",
+    "description": "Draft evidence-backed comparison and alternative pages using sourced switching reasons, pricing scenarios and migration details."
   },
   "vscode-extension-guide-en": {
     "name": "vscode-extension-guide-en",
@@ -11597,6 +11885,10 @@
     "name": "windows-ad",
     "description": "Authorized Active Directory and Windows identity attacks: Kerberos abuse, AD CS escalation, BloodHound path analysis, NTLM relay, and domain privilege-escalation research."
   },
+  "windows-agent-shell": {
+    "name": "windows-agent-shell",
+    "description": "A coding agent on Windows: Git Bash path rewriting, PowerShell quoting and encoding, CRLF. Use when output comes back garbled, or it works here and breaks there."
+  },
   "windows-hardening": {
     "name": "windows-hardening",
     "description": "Harden Windows servers per security baselines and CIS benchmarks. Configure"
@@ -11656,6 +11948,10 @@
   "wordpress-woocommerce-development": {
     "name": "wordpress-woocommerce-development",
     "description": "WooCommerce store development workflow covering store setup, payment integration, shipping configuration, customization, and WordPress 7.0 features: AI connectors, DataViews, and collaboration tools."
+  },
+  "work-humanizer": {
+    "name": "work-humanizer",
+    "description": "''Make this sound human'', ''less AI'': edit AI-sounding work writing so a careful person could have written it, without changing what it says."
   },
   "workflow-automation": {
     "name": "workflow-automation",
@@ -11796,6 +12092,10 @@
   "youtube-notetaker": {
     "name": "youtube-notetaker",
     "description": "Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer."
+  },
+  "youtube-seo": {
+    "name": "youtube-seo",
+    "description": "Use an authorized recording or transcript to draft YouTube titles, timestamped chapters, launch posts and verified video structured data."
   },
   "youtube-seo-optimizer": {
     "name": "youtube-seo-optimizer",
