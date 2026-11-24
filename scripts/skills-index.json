@@ -2641,7 +2641,7 @@
   },
   "cloro-mcp": {
     "name": "cloro-mcp",
-    "description": "Get Google results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode and Gemini answers with their cited sources, through cloro's hosted MCP server. Use when the user chooses cloro."
+    "description": "Get Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode and Gemini answers with their cited sources, through cloro's hosted MCP server. Use when the user chooses cloro."
   },
   "close-automation": {
     "name": "close-automation",
@@ -11284,6 +11284,10 @@
   "unpaid-intern": {
     "name": "unpaid-intern",
     "description": "A free second brain for work in plain markdown files the user owns. Turns transcripts, docs, and tickets into briefings, meeting prep, debriefs, follow-ups, and status tables."
+  },
+  "unpolish-ai-writing": {
+    "name": "unpolish-ai-writing",
+    "description": "Strip AI writing tells from a draft, then optionally add sparse seeded typos at researched human error rates. Use for deslop, imperfections, or both."
   },
   "unreal-engine-cpp-pro": {
     "name": "unreal-engine-cpp-pro",
