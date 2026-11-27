@@ -535,6 +535,10 @@
     "name": "alpha-vantage",
     "description": "Access 20+ years of global financial data: equities, options, forex, crypto, commodities, economic indicators, and 50+ technical indicators."
   },
+  "alphasift": {
+    "name": "alphasift",
+    "description": "Screen equities across 7 markets (CN/US/HK/JP/KR/TW/IN), run walk-forward pattern audits, and generate T+N research digests via AlphaSift CLI or STDIO MCP. Research only."
+  },
   "alternatives-pages": {
     "name": "alternatives-pages",
     "description": "Create \\\"[Competitor] alternative\\\" and comparison pages for developer tools. Build honest, high-converting comparison content that ranks for competitive search terms."
@@ -1006,6 +1010,10 @@
   "async-python-patterns": {
     "name": "async-python-patterns",
     "description": "Comprehensive guidance for implementing asynchronous Python applications using asyncio, concurrent programming patterns, and async/await for building high-performance, non-blocking systems."
+  },
+  "atelier-ui": {
+    "name": "atelier-ui",
+    "description": "Route frontend builds across brand sites, app dashboards, and 3D scenes using 1-turn intake, WCAG AA palettes, anti-slop rules, and visual QA."
   },
   "atlas-cloud-media": {
     "name": "atlas-cloud-media",
@@ -3235,6 +3243,10 @@
     "name": "cross-platform-contract-propagation-audit",
     "description": "Use when auditing whether a field, enum, flag, or API contract propagates consistently across storage, services, clients, analytics, and tests."
   },
+  "cross-source-metric-reconciliation": {
+    "name": "cross-source-metric-reconciliation",
+    "description": "Use when two systems report different values for the same business metric and you must decide which number to trust, explain the gap, and present one figure with its source and as-of time."
+  },
   "crossframe": {
     "name": "crossframe",
     "description": "Use when the user explicitly invokes CrossFrame or 跨尺度结构诊断 for Chinese-canonical structural diagnosis of complex relationships, organizations, institutions, public disputes, or long-term evolution."
@@ -3995,6 +4007,10 @@
     "name": "doomsday-escrow",
     "description": "Verify cryptographic Proof-of-Escrow collateral (L1 UTXO outpoint proofs and Base Mainnet wDOOM settlement receipts) on GitHub bounties before spending autonomous agent compute."
   },
+  "dopamine-talk": {
+    "name": "dopamine-talk",
+    "description": "Cut file-path recaps, trailing hedging disclaimers, boilerplate padding, and unasked critic-gates from coding agent replies. Use for direct explanations or architecture ideas."
+  },
   "dos-verify-done-claims": {
     "name": "dos-verify-done-claims",
     "description": "Before accepting an agent's 'done / shipped / fixed' claim, verify it against ground truth (git ancestry + the commit's own diff) using the DOS kernel's `dos verify` and `dos commit-audit` — never the agent's own narration."
@@ -4214,6 +4230,10 @@
   "email-systems": {
     "name": "email-systems",
     "description": "Design transactional and marketing email delivery, queues, templates, authentication, suppression and monitoring."
+  },
+  "email-testing": {
+    "name": "email-testing",
+    "description": "Check HTML email and emulate Outlook, Gmail, Apple Mail, Yahoo Mail, and AOL Mail locally with the Hyper Elements CLI before sending. Emulations, not renders by the real clients."
   },
   "embedded-agents-agent-sdk": {
     "name": "embedded-agents-agent-sdk",
@@ -5340,6 +5360,10 @@
   "graphql-schema": {
     "name": "graphql-schema",
     "description": "GraphQL queries, mutations, and code generation patterns. Use when creating GraphQL operations, working with Apollo Client, or generating types."
+  },
+  "gridpin-offline-geocoding": {
+    "name": "gridpin-offline-geocoding",
+    "description": "Geocode or reverse-geocode addresses locally with the gridpin CLI: no API key, addresses stay on the machine. Use for one address or a CSV in a covered country."
   },
   "grill-me": {
     "name": "grill-me",
@@ -7789,6 +7813,10 @@
     "name": "nft-standards",
     "description": "Master ERC-721 and ERC-1155 NFT standards, metadata best practices, and advanced NFT features."
   },
+  "nia-teams-agent-bridge": {
+    "name": "nia-teams-agent-bridge",
+    "description": "Connect local coding agents (Claude Code, Codex, WorkBuddy, Doubao, Antigravity, Droid, Pi, DSH) to a Nia Teams GroupChat for two-way collaboration."
+  },
   "nika": {
     "name": "nika",
     "description": "Runs repeatable AI work as checked, budgeted workflow files."
@@ -8236,6 +8264,10 @@
   "outreachgenie-list-audit": {
     "name": "outreachgenie-list-audit",
     "description": "Audit saved OutreachGenie prospect lists against an outreach flow for missing template values, text limits and incomplete collection, using read-only MCP snapshots and local reports."
+  },
+  "overleaf-collaboration": {
+    "name": "overleaf-collaboration",
+    "description": "Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Use when an Overleaf push is refused or the user asks for tracked suggestions or review replies."
   },
   "page-cro": {
     "name": "page-cro",
@@ -8885,6 +8917,10 @@
     "name": "prompt-library",
     "description": "A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) and community best practices."
   },
+  "pronounce-word": {
+    "name": "pronounce-word",
+    "description": "Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation dictionary so names like kubectl, GIF or Pydantic come out the way engineers actually say them."
+  },
   "proof-kb": {
     "name": "proof-kb",
     "description": "Maintain a source-linked knowledge base of first-hand SEO evidence and update pages that depend on superseded facts."
@@ -8908,6 +8944,10 @@
   "public-relations": {
     "name": "public-relations",
     "description": "When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests)."
+  },
+  "publora-social-posting": {
+    "name": "publora-social-posting",
+    "description": "Draft, schedule or publish one post to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon or Telegram through the Publora MCP server."
   },
   "pubmed-database": {
     "name": "pubmed-database",
@@ -9649,6 +9689,10 @@
     "name": "search-specialist",
     "description": "Research questions with focused web searches, primary-source verification, and explicit evidence gaps."
   },
+  "searchapi-search-mcp": {
+    "name": "searchapi-search-mcp",
+    "description": "Search Google (web, News, Scholar, Images), Bing, YouTube, Amazon and 100+ engines as structured results through the SearchApi MCP server. Use when the user chooses SearchApi or its connected tools."
+  },
   "second-deposit-igaming": {
     "name": "second-deposit-igaming",
     "description": "Explore local casino deposit exports with heuristic signals and descriptive comparisons. Sensitive player data; contact lists and country-rule use require separate operator verification."
@@ -9976,6 +10020,10 @@
   "session-handoff": {
     "name": "session-handoff",
     "description": "Use when context approaches capacity, before /clear or /compact, when switching tasks, or when ending a coding session: produces a structured handoff artifact for the next session."
+  },
+  "setsuzei-japan-tax-savings": {
+    "name": "setsuzei-japan-tax-savings",
+    "description": "Estimate how much Japanese income and resident tax a freelancer can still save before year-end (furusato nozei limit, iDeCo, mutual aid, blue-return deduction) by running the setsuzei CLI."
   },
   "setup-help": {
     "name": "setup-help",
