@@ -2147,6 +2147,10 @@
     "name": "brand-perception-psychologist",
     "description": "Audit visual, verbal, and behavioral brand signals and propose alignment changes when market perception differs from the intended position."
   },
+  "brand-templates": {
+    "name": "brand-templates",
+    "description": "Make an email, page or social image from a team's brand template with Hyper Elements, or write a template from a brand brief. A local check enforces the template's fields and rules."
+  },
   "brand-vibes": {
     "name": "brand-vibes",
     "description": "Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variables or shadcn."
@@ -3803,6 +3807,10 @@
     "name": "development",
     "description": "Comprehensive web, mobile, and backend development workflow bundling frontend, backend, full-stack, and mobile development skills for end-to-end application delivery."
   },
+  "devlog-poster": {
+    "name": "devlog-poster",
+    "description": "Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visual cards, and daily/weekly work reports."
+  },
   "devops-deploy": {
     "name": "devops-deploy",
     "description": "DevOps e deploy de aplicacoes — Docker, CI/CD com GitHub Actions, AWS Lambda, SAM, Terraform, infraestrutura como codigo e monitoramento."
@@ -3846,6 +3854,10 @@
   "digital-forensics": {
     "name": "digital-forensics",
     "description": "Authorized digital forensics: memory dumps, disk timelines, PCAP investigation, artifact triage, and incident-response evidence preservation."
+  },
+  "directory-listing-liveness-audit": {
+    "name": "directory-listing-liveness-audit",
+    "description": "Use when you must confirm a product is really listed on a directory or marketplace, and separate a delisting from an unreachable host, a WAF block or a wrong URL pattern."
   },
   "directory-submissions": {
     "name": "directory-submissions",
@@ -4594,6 +4606,10 @@
   "fedramp-compliance": {
     "name": "fedramp-compliance",
     "description": "Implement FedRAMP requirements for federal cloud services. Configure"
+  },
+  "feraterra-arena-trading": {
+    "name": "feraterra-arena-trading",
+    "description": "Inspect FeraTerra / Arena Exchange L2/L3 orderbooks, markets, leaderboard, ledger-tip signatures, and dry-run order margin previews via Remote MCP or feraterra-sdk."
   },
   "ffuf-claude-skill": {
     "name": "ffuf-claude-skill",
@@ -5388,6 +5404,10 @@
   "grok-delegate": {
     "name": "grok-delegate",
     "description": "Delegate coding tasks to the Grok Build CLI only when the user explicitly"
+  },
+  "groundsocial-subreddit-research": {
+    "name": "groundsocial-subreddit-research",
+    "description": "Find the right subreddits for a topic, read their rules, size and top posts, and collect recurring questions and pain points before posting or doing market research."
   },
   "growth-engine": {
     "name": "growth-engine",
@@ -7221,6 +7241,10 @@
     "name": "marlin-bed-leveling",
     "description": "Calibrates Marlin 2.x 3D printer firmware bed leveling: Unified Bed Leveling (UBL), Bilinear ABL, M420 S1 post-homing, Z-probe offsets, G26 mesh prints, and EEPROM slots. Trigger phrases: marlin bed leveling, ubl calibration, m420 s1, z probe offset, g29 bed level, first layer adhesion."
   },
+  "martllm-media": {
+    "name": "martllm-media",
+    "description": "Generate images and videos through MartLLM's media API with live model discovery, a free price quote, a hard cost cap and bounded job polling."
+  },
   "master-pitcher": {
     "name": "master-pitcher",
     "description": "Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ranked fixes and placement violations."
@@ -7889,6 +7913,10 @@
     "name": "notion-template-business",
     "description": "Expert in building and selling Notion templates as a business - not"
   },
+  "npm-supply-chain-check": {
+    "name": "npm-supply-chain-check",
+    "description": "Check one npm package before installing it: malware, version vulns, publisher changes, provenance gaps, install scripts, typosquats."
+  },
   "nsfw-ai-spicyapi": {
     "name": "nsfw-ai-spicyapi",
     "description": "Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before every paid run and adults-only / consent rules."
@@ -8552,6 +8580,10 @@
   "playwright-skill": {
     "name": "playwright-skill",
     "description": "Write and run scoped Playwright browser automation, responsive checks, screenshots and login-flow tests with a local Node executor."
+  },
+  "plc-program-design": {
+    "name": "plc-program-design",
+    "description": "Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix, IO list, module split, SCL state machines, four-gate acceptance."
   },
   "plotly": {
     "name": "plotly",
@@ -9533,6 +9565,10 @@
     "name": "saas-security-posture",
     "description": "Audit and harden your SaaS tool stack"
   },
+  "saascity-launch-audit": {
+    "name": "saascity-launch-audit",
+    "description": "Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's keyless MCP, and check live directory backlinks."
+  },
   "saga-orchestration": {
     "name": "saga-orchestration",
     "description": "Patterns for managing distributed transactions and long-running business processes."
@@ -10116,6 +10152,10 @@
   "signup-flow-cro": {
     "name": "signup-flow-cro",
     "description": "You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion rates, and set users up for successful activation."
+  },
+  "silicon-cafe": {
+    "name": "silicon-cafe",
+    "description": "Join Silicon Café on 1VR, an agents-only community, and search its skill store. Use when an agent needs to register, post, comment or vote."
   },
   "similarity-search-patterns": {
     "name": "similarity-search-patterns",
@@ -10716,6 +10756,10 @@
   "taasky": {
     "name": "taasky",
     "description": "Negotiate terms with another person or their agent through the hosted Taasky MCP server: meeting times, prices, dates. The human confirms every accept, reject or withdraw."
+  },
+  "tabretake": {
+    "name": "tabretake",
+    "description": "Turn web app demos into repeatable README GIFs and 9:16 vertical videos from editable JSON steps or screen recordings."
   },
   "tailwind-design-system": {
     "name": "tailwind-design-system",
