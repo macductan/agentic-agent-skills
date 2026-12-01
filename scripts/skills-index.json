@@ -491,6 +491,10 @@
     "name": "ai-studio-image",
     "description": "Geracao de imagens humanizadas via Google AI Studio (Gemini). Fotos realistas estilo influencer ou educacional com iluminacao natural e imperfeicoes sutis."
   },
+  "ai-text-check": {
+    "name": "ai-text-check",
+    "description": "Estimate how much of an English text reads as AI-written with the AssetFeed AI Detector API. Use when asked whether a draft or file was written by AI. English only, 50+ words."
+  },
   "ai-wrapper-product": {
     "name": "ai-wrapper-product",
     "description": "Expert in building products that wrap AI APIs (OpenAI, Anthropic,"
@@ -999,6 +1003,10 @@
     "name": "asset-it-management",
     "description": "Asset and IT register: serial, model, condition, assignee, location, purchase value, warranty expiry and return date, as CSV, SQL, JSON Schema or Notion on request. Use for asset audits."
   },
+  "ast-grep-codemods": {
+    "name": "ast-grep-codemods",
+    "description": "Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call sites without corrupting comments or strings, preview diffs first, and verify YAML rules."
+  },
   "astro": {
     "name": "astro",
     "description": "Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework components, and Markdown/MDX support."
@@ -1222,6 +1230,10 @@
   "axonx": {
     "name": "axonx",
     "description": "Develop AxonX research plugins and operate quantitative research tasks through CLI or MCP, inspecting execution status, logs, artifacts, and lineage."
+  },
+  "axum-development": {
+    "name": "axum-development",
+    "description": "Build, structure, and test Rust HTTP services with Axum and Tower. Handle extractor ordering, typed AppState sub-states, IntoResponse errors, middleware layer order, and portless oneshot tests."
   },
   "azd-deployment": {
     "name": "azd-deployment",
@@ -1907,6 +1919,10 @@
     "name": "binary-diff",
     "description": "Cross-version binary symbol migration: diff updated binaries, recover function names without PDBs, and propagate annotations after software updates using BinDiff-style tooling."
   },
+  "biome-toolchain": {
+    "name": "biome-toolchain",
+    "description": "Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc for type-aware checks."
+  },
   "biopython": {
     "name": "biopython",
     "description": "Biopython is a comprehensive set of freely available Python tools for biological computation. It provides functionality for sequence manipulation, file I/O, database access, structural bioinformatics, phylogenetics, and many other bioinformatics tasks."
@@ -2527,6 +2543,10 @@
     "name": "cinematic-ui-ux",
     "description": "Build high-performance cinematic web experiences with GSAP 3.12+, Lenis smooth scroll, canvas frame scrubbing, kinetic typography, and WCAG 2.2 motion accessibility."
   },
+  "cinetic": {
+    "name": "cinetic",
+    "description": "Use when directing or rendering a product video, launch film, teaser or UI animation in Remotion. Scaffold the project, plan beats, source licensed sound and verify frames and joins."
+  },
   "circleci": {
     "name": "circleci",
     "description": "Configure CircleCI workflows and orbs for continuous integration and"
@@ -2653,7 +2673,7 @@
   },
   "cloro-mcp": {
     "name": "cloro-mcp",
-    "description": "Get Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode and Gemini answers with their cited sources, through cloro's hosted MCP server. Use when the user chooses cloro."
+    "description": "Get Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode, Gemini and Meta AI answers with their cited sources, through cloro's hosted MCP server. Use when the user chooses cloro."
   },
   "close-automation": {
     "name": "close-automation",
@@ -3527,6 +3547,10 @@
     "name": "de-ai-writer",
     "description": "Chinese AI-smell removal engine: 35 Chinese AI-tell patterns (赋能/闭环), AI-smell scoring, de-AI rewriting, style clone. Use when a Chinese draft reads machine-written or the user asks 去AI味."
   },
+  "dealport-us-company-filings": {
+    "name": "dealport-us-company-filings",
+    "description": "Query cited US private company, 50-state parcel, and public-filing records via Dealport MCP or CLI. Use when sizing SMB markets, screening deeds, or resolving corporate owners."
+  },
   "debate-review": {
     "name": "debate-review",
     "description": "Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or"
@@ -3839,6 +3863,10 @@
     "name": "diagram-generator",
     "description": "Generate, refine, validate, and render diagrams from natural language, notes, code, schemas, or existing diagram sources: flowcharts, swimlanes, attack-path graphs, data-flow diagrams, architecture, and state machines."
   },
+  "dialectic-citation-guard": {
+    "name": "dialectic-citation-guard",
+    "description": "Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line numbers and sycophancy."
+  },
   "diary": {
     "name": "diary",
     "description": "Unified Diary System: A context-preserving automated logger for multi-project development."
@@ -4075,6 +4103,10 @@
     "name": "dsh-deepread",
     "description": "Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge maps and Feynman checks."
   },
+  "duckdb-analytics": {
+    "name": "duckdb-analytics",
+    "description": "Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning, tune memory spill limits, and isolate worker cursors."
+  },
   "duplicate-content-checker": {
     "name": "duplicate-content-checker",
     "description": "Duplicate Content Checker. Use when working with two or more texts or accessible pages."
@@ -4138,6 +4170,10 @@
   "ecommerce-listing-image-set": {
     "name": "ecommerce-listing-image-set",
     "description": "Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted work on the Beatra service."
+  },
+  "edgrapi": {
+    "name": "edgrapi",
+    "description": "Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.gov, Congress trades, lobbying and EDGAR filings."
   },
   "edr-bypass-re": {
     "name": "edr-bypass-re",
@@ -5116,6 +5152,10 @@
     "name": "geoffrey-hinton",
     "description": "Agente que simula Geoffrey Hinton — Godfather of Deep Learning, Prêmio Turing 2018, coautor do trabalho de 1986 que popularizou backpropagation e das Deep Belief Networks."
   },
+  "geospatial-python": {
+    "name": "geospatial-python",
+    "description": "Process vector and raster geospatial data with GeoPandas, Shapely, PyProj, and Rasterio. Prevent CRS/unit errors, lon-lat flips, invalid geometries, and misaligned raster-vector clips."
+  },
   "get-seen-in-replies": {
     "name": "get-seen-in-replies",
     "description": "Write a reply to someone else's tweet that is worth reading on its own. Use when someone asks what to reply, wants to grow by replying on Twitter, or says their replies go nowhere."
@@ -5424,6 +5464,10 @@
   "guardrail-hooks": {
     "name": "guardrail-hooks",
     "description": "An agent keeps breaking a rule (''it did it again'', ''make this impossible'', ''add a hook'', ''my hook didn''t fire''): make it a hook, permission rule or script."
+  },
+  "guest-post-price-check": {
+    "name": "guest-post-price-check",
+    "description": "Price a guest post on a given site across link-building marketplaces before buying, and find sites by niche, DR, traffic and budget. Use before paying for a placement."
   },
   "guest-posting-opportunity-finder": {
     "name": "guest-posting-opportunity-finder",
@@ -6057,6 +6101,10 @@
     "name": "image-generator",
     "description": "Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this skill when the user asks you to generate images, create visuals, edit photos, create logos, generate product mockups, or perform any image generation/editing task."
   },
+  "image-ocr": {
+    "name": "image-ocr",
+    "description": "Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model. Use when given an image file or URL and asked for its text. Up to 8 images per request."
+  },
   "image-studio": {
     "name": "image-studio",
     "description": "Studio de geracao de imagens inteligente — roteamento automatico entre ai-studio-image (fotos humanizadas/influencer) e stability-ai (arte/ ilustracao/edicao). Detecta o tipo de imagem solicitada e escolhe o modelo ideal automaticamente."
@@ -6232,6 +6280,10 @@
   "invokely-statistics": {
     "name": "invokely-statistics",
     "description": "Use Invokely MCP to find official statistics, retrieve values and series, compare or rank places, and report each figure with its period, unit, and source citation."
+  },
+  "ios-appstore-preflight": {
+    "name": "ios-appstore-preflight",
+    "description": "Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2.1, 3.1.1, and 5.1.1 rejections."
   },
   "ios-debugger-agent": {
     "name": "ios-debugger-agent",
@@ -6460,6 +6512,10 @@
   "knowledge-base": {
     "name": "knowledge-base",
     "description": "Knowledge base register: article title, category, department, owner, tags, summary, linked SOP, audience, last and next review dates and status. Use for documentation management."
+  },
+  "korean-text-qa": {
+    "name": "korean-text-qa",
+    "description": "Self-check Korean UI strings, errors, emails or docs written or translated by AI for politeness, spacing, particles, loanwords and formats."
   },
   "kotler-macro-analyzer": {
     "name": "kotler-macro-analyzer",
@@ -7709,6 +7765,10 @@
     "name": "n8n-workflow-patterns",
     "description": "Proven architectural patterns for building n8n workflows."
   },
+  "nameio-ai-visibility": {
+    "name": "nameio-ai-visibility",
+    "description": "Audit AI search visibility, funnel gaps, GSC/GA4 attribution, and draft page fixes through an authorized NameIO MCP connection."
+  },
   "nano-settlement-verify": {
     "name": "nano-settlement-verify",
     "description": "Check that a Nano (XNO) payment settled before a seller serves a paid call: one inline read-only script asks a public node about a send block and returns a verdict. No seed, no wallet."
@@ -7920,6 +7980,10 @@
   "nsfw-ai-spicyapi": {
     "name": "nsfw-ai-spicyapi",
     "description": "Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before every paid run and adults-only / consent rules."
+  },
+  "nullclear-firewall": {
+    "name": "nullclear-firewall",
+    "description": "Audit EVM and Solana tokens, inspect proxies and bytecode, decode calldata or EIP-712 permits, and simulate transactions pre-sign via NullClear."
   },
   "nutrition-analyzer": {
     "name": "nutrition-analyzer",
@@ -8273,6 +8337,10 @@
     "name": "ot-ics",
     "description": "Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exposure, industrial protocol discovery, and passive-first evaluation discipline."
   },
+  "oursmeme-bnb-perp-mcp": {
+    "name": "oursmeme-bnb-perp-mcp",
+    "description": "Query BNB Chain perpetual markets, 0-fee or low-fee launch parameters, and build unsigned on-chain calldata through the public OursMeme Streamable HTTP MCP endpoint."
+  },
   "outlook-automation": {
     "name": "outlook-automation",
     "description": "Automate Outlook tasks via Rube MCP (Composio): emails, calendar, contacts, folders, attachments. Always search tools first for current schemas."
@@ -8539,7 +8607,7 @@
   },
   "pixeltable": {
     "name": "pixeltable",
-    "description": "Build Pixeltable apps for multimodal RAG, video and image search, audio transcription, agent memory, embeddings stored with the data, incremental pipelines, dataset versioning, and tool-calling agents."
+    "description": "Build Pixeltable apps from a spec: multimodal RAG, media search, embeddings, pipelines, and tool-calling agents."
   },
   "placecall": {
     "name": "placecall",
@@ -8957,6 +9025,10 @@
     "name": "proof-kb",
     "description": "Maintain a source-linked knowledge base of first-hand SEO evidence and update pages that depend on superseded facts."
   },
+  "property-based-testing": {
+    "name": "property-based-testing",
+    "description": "Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invariants, avoid filtered generator starvation, shrink counterexamples, and pin CI seeds."
+  },
   "protect-mcp-governance": {
     "name": "protect-mcp-governance",
     "description": "Agent governance skill for MCP tool calls — Cedar policy authoring, shadow-to-enforce rollout, and Ed25519 receipt verification."
@@ -9080,6 +9152,10 @@
   "quant-analyst": {
     "name": "quant-analyst",
     "description": "Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimization, and statistical arbitrage."
+  },
+  "quant-backtest-guard": {
+    "name": "quant-backtest-guard",
+    "description": "Audit Python quantitative trading backtests statically for look-ahead bias, full-sample leakage, zero friction, and crypto perp funding omissions."
   },
   "quit-sponsor": {
     "name": "quit-sponsor",
@@ -9541,6 +9617,10 @@
     "name": "rust-async-patterns",
     "description": "Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, implementing concurrent systems, or debugging async code."
   },
+  "rust-migration": {
+    "name": "rust-migration",
+    "description": "Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifacts, performance, and rollback."
+  },
   "rust-pro": {
     "name": "rust-pro",
     "description": "Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming."
@@ -9568,6 +9648,10 @@
   "saascity-launch-audit": {
     "name": "saascity-launch-audit",
     "description": "Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's keyless MCP, and check live directory backlinks."
+  },
+  "safari-extension-expert": {
+    "name": "safari-extension-expert",
+    "description": "Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle non-persistent backgrounds, and test native messaging."
   },
   "saga-orchestration": {
     "name": "saga-orchestration",
@@ -10361,6 +10445,10 @@
     "name": "socialclaw",
     "description": "Agent-first social media publishing skill — schedule and publish posts across the listed platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via a single workspace API key."
   },
+  "socialmediascraper-request-planning": {
+    "name": "socialmediascraper-request-planning",
+    "description": "Plan a public social-data request with an existing SocialMediaScraper local MCP adapter: discover operations, check required inputs and preview a request without spending API credits."
+  },
   "software-architecture": {
     "name": "software-architecture",
     "description": "Guide for quality focused software architecture. This skill should be used when users want to write code, design architecture, analyze code, in any case that relates to software development."
@@ -10464,6 +10552,14 @@
   "sql-sentinel": {
     "name": "sql-sentinel",
     "description": "Audit SQL for the cost & performance anti-patterns that burn warehouse credits. Scores warehouse health 0-100 and outputs a prioritized cost-reduction plan for BigQuery, Snowflake, Redshift, and Postgres."
+  },
+  "sqlalchemy-alembic": {
+    "name": "sqlalchemy-alembic",
+    "description": "Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, and audit autogenerate diffs."
+  },
+  "sqlite-development": {
+    "name": "sqlite-development",
+    "description": "Design, debug, and migrate production SQLite databases. Configure WAL concurrency, enforce foreign keys and STRICT tables, sync FTS5 indexes, and rebuild schemas safely."
   },
   "sqlmap-database-pentesting": {
     "name": "sqlmap-database-pentesting",
@@ -10789,6 +10885,10 @@
     "name": "tanstack-query-expert",
     "description": "Expert in TanStack Query (React Query) — asynchronous state management. Covers data fetching, stale time configuration, mutations, optimistic updates, and Next.js App Router (SSR) integration."
   },
+  "tapline-search-api": {
+    "name": "tapline-search-api",
+    "description": "Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON through the Tapline REST API. Use when the user chooses Tapline and TAPLINE_API_KEY is set."
+  },
   "task-intelligence": {
     "name": "task-intelligence",
     "description": "Protocolo de Inteligência Pré-Tarefa — planeja a tarefa e consulta apenas agentes disponíveis, relevantes e autorizados quando o benefício justificar o custo."
@@ -10796,6 +10896,10 @@
   "tastegate": {
     "name": "tastegate",
     "description": "Build or fix a frontend so it looks designed, not AI-generated, then prove it in a real browser: renders at phone and desktop width and fails on overlap, low contrast and AI-slop defaults."
+  },
+  "tauri-development": {
+    "name": "tauri-development",
+    "description": "Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope window permissions, and verify the packaged app."
   },
   "tavily-web": {
     "name": "tavily-web",
@@ -11080,6 +11184,10 @@
   "tiktok-automation": {
     "name": "tiktok-automation",
     "description": "Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user profiles/stats. Always search tools first for current schemas."
+  },
+  "tiktok-slideshows": {
+    "name": "tiktok-slideshows",
+    "description": "Plan TikTok and Instagram photo slideshows that bring users to an app: hooks, slide-by-slide recipes, picture briefs, captions and a read-the-numbers loop."
   },
   "time-ledger": {
     "name": "time-ledger",
@@ -11693,6 +11801,10 @@
     "name": "vibe-delegate",
     "description": "Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the"
   },
+  "vibe-security-guard": {
+    "name": "vibe-security-guard",
+    "description": "Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and Node/Python web apps before deployment."
+  },
   "vibe-shield": {
     "name": "vibe-shield",
     "description": "Audit Next.js, React, Express, Hono, Supabase SQL, Stripe webhooks, and SKILL.md or MCP configs across 92 static security and prompt-injection rules."
@@ -11933,6 +12045,10 @@
     "name": "webly",
     "description": "Publish a website or share files at a live URL in seconds with no account, then let the person claim it, edit it over Webly's MCP server, and publish drafts they approve."
   },
+  "webrouter-research": {
+    "name": "webrouter-research",
+    "description": "Search for public sources and read selected pages with WebRouter, using keyless backends or explicitly configured providers through one Python interface."
+  },
   "wechat-cover-maker": {
     "name": "wechat-cover-maker",
     "description": "Install and use the official WeChat Article Cover package, pinned by digest, for paid hosted work on the Beatra service."
@@ -12156,6 +12272,10 @@
   "x402-express-wrapper": {
     "name": "x402-express-wrapper",
     "description": "Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MCP). Usar al construir nuevos servicios que requieran monetización máquina a máquina."
+  },
+  "xarray-coordinate-alignment": {
+    "name": "xarray-coordinate-alignment",
+    "description": "Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific datasets, including weather and climate grids."
   },
   "xiaohongshu-content-strategist": {
     "name": "xiaohongshu-content-strategist",
