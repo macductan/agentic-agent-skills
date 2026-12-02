@@ -495,6 +495,10 @@
     "name": "ai-text-check",
     "description": "Estimate how much of an English text reads as AI-written with the AssetFeed AI Detector API. Use when asked whether a draft or file was written by AI. English only, 50+ words."
   },
+  "ai-video-pricing": {
+    "name": "ai-video-pricing",
+    "description": "Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API."
+  },
   "ai-wrapper-product": {
     "name": "ai-wrapper-product",
     "description": "Expert in building products that wrap AI APIs (OpenAI, Anthropic,"
@@ -1122,6 +1126,10 @@
   "avoid-ai-writing": {
     "name": "avoid-ai-writing",
     "description": "Audit and rewrite prose for repetitive, vague, or formulaic wording while preserving meaning, evidence, and the writer's voice."
+  },
+  "avro-schema-evolution-audit": {
+    "name": "avro-schema-evolution-audit",
+    "description": "Audit Apache Avro writer-reader schema compatibility offline with binary encoding/decoding across defaults, numeric promotions, unions, aliases, enums, and direction rules."
   },
   "awareness-stage-mapper": {
     "name": "awareness-stage-mapper",
@@ -3763,6 +3771,10 @@
     "name": "design-thinking",
     "description": "Direction and intent for frontend design. Use with design when defining purpose, tone, domain, color world, and review bar; includes cross-domain lens from cinema, architecture, marketing, UX, automotive, industrial design."
   },
+  "design-token-alias-validation": {
+    "name": "design-token-alias-validation",
+    "description": "Audit DTCG 2025.10 design-token alias chains offline across curly-brace references, JSON Pointer $ref, $extends, group $type inheritance, cycles, missing targets, and type mismatches."
+  },
   "design-token-contrast": {
     "name": "design-token-contrast",
     "description": "Checks WCAG 2.2 contrast between the color tokens of a project (light and dark theme) and suggests the closest passing color that keeps the hue."
@@ -4054,6 +4066,10 @@
   "dos-verify-done-claims": {
     "name": "dos-verify-done-claims",
     "description": "Before accepting an agent's 'done / shipped / fixed' claim, verify it against ground truth (git ancestry + the commit's own diff) using the DOS kernel's `dos verify` and `dos commit-audit` — never the agent's own narration."
+  },
+  "dotlottie-bundle-validation": {
+    "name": "dotlottie-bundle-validation",
+    "description": "Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image assets, themes, state machines, duplicate entries, and path safety."
   },
   "dotnet-architect": {
     "name": "dotnet-architect",
@@ -4351,6 +4367,14 @@
     "name": "eol-resistor-calculator",
     "description": "Calculates and validates end-of-line (EOL, SEOL, DEOL, TEOL) resistor loops for intrusion alarm panels (Honeywell, DSC, Paradox, Bosch) with wire gauge drop and state tables. Trigger phrases: eol resistor, deol wiring, alarm zone resistor, calculate end of line, double eol tamper."
   },
+  "epistemic-claim-hygiene": {
+    "name": "epistemic-claim-hygiene",
+    "description": "Use when drafting or reviewing docs, READMEs, reports, or PRs with numbers, metrics, or dates; classifies claims as structural, floor, volatile, superseded, or retired to prevent stale figures and false precision."
+  },
+  "epub-accessibility-audit": {
+    "name": "epub-accessibility-audit",
+    "description": "Audit local EPUB 3 publications offline with EPUBCheck and bounded XML inspection across container/OPF manifest/spine, navigation fragment targets, a11y metadata, lang, and alt text."
+  },
   "equibles": {
     "name": "equibles",
     "description": "Query Equibles for US stock market data: SEC filing search, XBRL financial statements, earnings call transcripts, insider and 13F holdings, and daily prices."
@@ -4610,6 +4634,10 @@
   "favicon": {
     "name": "favicon",
     "description": "Generate favicons from a source image"
+  },
+  "fda-483-readiness": {
+    "name": "fda-483-readiness",
+    "description": "Plan a voluntary FDA Form 483 response, estimate the 15-business-day FDA review window, and organize an evidence-based corrective action response."
   },
   "fda-food-safety-auditor": {
     "name": "fda-food-safety-auditor",
@@ -5152,6 +5180,10 @@
     "name": "geoffrey-hinton",
     "description": "Agente que simula Geoffrey Hinton — Godfather of Deep Learning, Prêmio Turing 2018, coautor do trabalho de 1986 que popularizou backpropagation e das Deep Belief Networks."
   },
+  "geoparquet-metadata-validation": {
+    "name": "geoparquet-metadata-validation",
+    "description": "Audit local GeoParquet 1.1.0 files offline with PyArrow for valid geo JSON metadata, primary_column, physical Arrow column types, geometry types, CRS semantics, and bbox."
+  },
   "geospatial-python": {
     "name": "geospatial-python",
     "description": "Process vector and raster geospatial data with GeoPandas, Shapely, PyProj, and Rasterio. Prevent CRS/unit errors, lon-lat flips, invalid geometries, and misaligned raster-vector clips."
@@ -5195,6 +5227,10 @@
   "git-advanced-workflows": {
     "name": "git-advanced-workflows",
     "description": "Master advanced Git techniques to maintain clean history, collaborate effectively, and recover from any situation with confidence."
+  },
+  "git-brief": {
+    "name": "git-brief",
+    "description": "Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local interactive studio views, CSV/Email/PDF exports, opt-in local AI session rollups, HMAC-signed team webhooks, and moderated community feedback triage from git repositories."
   },
   "git-commit-message": {
     "name": "git-commit-message",
@@ -5657,6 +5693,10 @@
     "name": "html-injection-testing",
     "description": "Identify and exploit HTML injection vulnerabilities that allow attackers to inject malicious HTML content into web applications. This vulnerability enables attackers to modify page appearance, create phishing pages, and steal user credentials through injected forms."
   },
+  "http-range-response-testing": {
+    "name": "http-range-response-testing",
+    "description": "Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 416, If-Range validators, suffix/open ranges, and multi-range."
+  },
   "http-status-code-tester": {
     "name": "http-status-code-tester",
     "description": "HTTP Status Code Tester. Use when working with one or more HTTP(S) URLs."
@@ -6032,6 +6072,14 @@
   "i18n-localization": {
     "name": "i18n-localization",
     "description": "Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support."
+  },
+  "icalendar-recurrence-audit": {
+    "name": "icalendar-recurrence-audit",
+    "description": "Audit RFC 5545 .ics recurrence expansion read-only across RRULE, RDATE, EXDATE, RECURRENCE-ID overrides, cancellations, TZID DST transitions, floating times, and all-day events."
+  },
+  "iceberg-snapshot-maintenance-review": {
+    "name": "iceberg-snapshot-maintenance-review",
+    "description": "Run read-only Apache Iceberg snapshot-retention and rollback-window reviews from table metadata across branches, tags, parent lineage, and ref expiry rules."
   },
   "iconsax-library": {
     "name": "iconsax-library",
@@ -6540,6 +6588,10 @@
   "kubernetes-architect": {
     "name": "kubernetes-architect",
     "description": "Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestration."
+  },
+  "kubernetes-crd-storage-version-audit": {
+    "name": "kubernetes-crd-storage-version-audit",
+    "description": "Audit Kubernetes CustomResourceDefinition storage version changes read-only against saved status.storedVersions, served flags, conversion webhooks, and safe migration steps."
   },
   "kubernetes-deployment": {
     "name": "kubernetes-deployment",
@@ -7689,6 +7741,10 @@
     "name": "multi-cloud-architecture",
     "description": "Decision framework and patterns for architecting applications across AWS, Azure, and GCP."
   },
+  "multi-layer-seo-governance": {
+    "name": "multi-layer-seo-governance",
+    "description": "Govern cross-layer technical SEO across edge/CDN, backend API, SSR frontend, and CMS teams with ownership maps, decision locks, status discipline, and audit triage."
+  },
   "multi-platform-apps-multi-platform": {
     "name": "multi-platform-apps-multi-platform",
     "description": "Build and deploy the same feature consistently across web, mobile, and desktop platforms using API-first architecture and parallel implementation strategies."
@@ -7824,6 +7880,10 @@
   "netapi": {
     "name": "netapi",
     "description": "Check domains and IPs against a free compromised feed, find newly registered lookalike domains, and get TLD stats and Top 1M ranks from NetAPI, with no API key."
+  },
+  "netcdf-cf-time-audit": {
+    "name": "netcdf-cf-time-audit",
+    "description": "Audit NetCDF CF-Conventions time coordinates offline with xarray and cftime across reference units, Gregorian vs. 360_day/noleap calendars, Feb 30, time_bnds, and round-trips."
   },
   "network-101": {
     "name": "network-101",
@@ -7973,6 +8033,10 @@
     "name": "notion-template-business",
     "description": "Expert in building and selling Notion templates as a business - not"
   },
+  "npm-package-exports-audit": {
+    "name": "npm-package-exports-audit",
+    "description": "Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to catch missing entrypoints, condition ordering bugs, and declaration mismatches."
+  },
   "npm-supply-chain-check": {
     "name": "npm-supply-chain-check",
     "description": "Check one npm package before installing it: malware, version vulns, publisher changes, provenance gaps, install scripts, typosquats."
@@ -8048,6 +8112,10 @@
   "occupational-health-analyzer": {
     "name": "occupational-health-analyzer",
     "description": "分析职业健康数据、识别工作相关健康风险、评估职业健康状况、提供个性化职业健康建议。支持与睡眠、运动、心理健康等其他健康数据的关联分析。"
+  },
+  "oci-image-platform-audit": {
+    "name": "oci-image-platform-audit",
+    "description": "Audit local OCI Image Layout v1.1.1 directories offline for index/manifest media types, blob digests and sizes, platform vs. config OS/arch/variant alignment, and non-image artifacts."
   },
   "odoo-accounting-setup": {
     "name": "odoo-accounting-setup",
@@ -8229,6 +8297,10 @@
     "name": "oneroster-csv-validator",
     "description": "Validates 1EdTech / IMS Global OneRoster v1.1 and v1.2 CSV roster sets: manifest integrity, bulk vs delta strictness, foreign key references, and encoding sanitization. Trigger phrases: oneroster csv validator, validate oneroster zip, clever roster error, oneroster sourcedid."
   },
+  "onnx-opset-compatibility-audit": {
+    "name": "onnx-opset-compatibility-audit",
+    "description": "Audit ONNX graph validity, IR/opset domain boundaries, CPU ONNX Runtime session creation, known-output numerical assertions, and custom-op limits offline."
+  },
   "ontoly-software-graph": {
     "name": "ontoly-software-graph",
     "description": "Use Ontoly's deterministic Software Graph, MCP server, and agent skills for architecture review, request tracing, impact analysis, and dependency analysis."
@@ -8288,6 +8360,10 @@
   "optim-agent": {
     "name": "optim-agent",
     "description": "Guide agent-driven parameter optimization for configurable systems with measurable objectives. Use for HPO, inference tuning, simulations, or RL/control experiments."
+  },
+  "optimize-react": {
+    "name": "optimize-react",
+    "description": "Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after medians."
   },
   "options-flow-analyzer": {
     "name": "options-flow-analyzer",
@@ -8981,6 +9057,10 @@
     "name": "projects-work-management",
     "description": "Project register: owner, team, priority, progress percentage, milestones, deliverables and budget against actual cost. Use for project tracking."
   },
+  "prometheus-alert-rule-testing": {
+    "name": "prometheus-alert-rule-testing",
+    "description": "Unit-test Prometheus alerting rules offline with pinned promtool test rules across pending/firing states, for-duration clearing, labels, annotations, and missing series."
+  },
   "prometheus-configuration": {
     "name": "prometheus-configuration",
     "description": "Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules."
@@ -9469,6 +9549,10 @@
     "name": "requirements-writing",
     "description": "Write and review verifiable requirements using EARS patterns, quality checks, defect review, and traceability."
   },
+  "research-dataset-discovery": {
+    "name": "research-dataset-discovery",
+    "description": "Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data using metadata APIs, coverage contracts, and license checks."
+  },
   "research-prompt": {
     "name": "research-prompt",
     "description": "Turn vague research needs into one precise deep-research prompt with context and output criteria."
@@ -9617,6 +9701,10 @@
     "name": "rust-async-patterns",
     "description": "Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, implementing concurrent systems, or debugging async code."
   },
+  "rust-cargo-feature-unification": {
+    "name": "rust-cargo-feature-unification",
+    "description": "Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks."
+  },
   "rust-migration": {
     "name": "rust-migration",
     "description": "Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifacts, performance, and rollback."
@@ -9624,6 +9712,18 @@
   "rust-pro": {
     "name": "rust-pro",
     "description": "Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming."
+  },
+  "rust-tokio-cancellation-safe-io": {
+    "name": "rust-tokio-cancellation-safe-io",
+    "description": "Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes."
+  },
+  "rust-tree-sitter-queries": {
+    "name": "rust-tree-sitter-queries",
+    "description": "Use when a native Tree-sitter query captures nested syntax unexpectedly, a grammar update breaks a pattern, or Rust capture offsets corrupt UTF-8 text."
+  },
+  "rust-yrs-shared-map-identity": {
+    "name": "rust-yrs-shared-map-identity",
+    "description": "Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when designing shared map initialization."
   },
   "saas-authorization": {
     "name": "saas-authorization",
@@ -10143,7 +10243,7 @@
   },
   "setsuzei-japan-tax-savings": {
     "name": "setsuzei-japan-tax-savings",
-    "description": "Estimate how much Japanese income and resident tax a freelancer can still save before year-end (furusato nozei limit, iDeCo, mutual aid, blue-return deduction) by running the setsuzei CLI."
+    "description": "Estimate Japanese income and resident tax a freelancer can still save by year-end (furusato nozei, iDeCo, mutual aid, blue return), plus medical and life-insurance deductions and tax-return fields."
   },
   "setup-help": {
     "name": "setup-help",
@@ -10565,6 +10665,10 @@
     "name": "sqlmap-database-pentesting",
     "description": "Provide systematic methodologies for automated SQL injection detection and exploitation using SQLMap."
   },
+  "sqlx-sqlite-transactions": {
+    "name": "sqlx-sqlite-transactions",
+    "description": "Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must commit together."
+  },
   "square-automation": {
     "name": "square-automation",
     "description": "Automate Square tasks via Rube MCP (Composio): payments, orders, invoices, locations. Always search tools first for current schemas."
@@ -10585,6 +10689,10 @@
     "name": "sred-work-summary",
     "description": "Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED projects."
   },
+  "sse-reconnect-replay-testing": {
+    "name": "sse-reconnect-replay-testing",
+    "description": "Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally."
+  },
   "ssh-configuration": {
     "name": "ssh-configuration",
     "description": "Configure SSH servers and clients securely. Manage keys, tunnels, and"
@@ -10604,6 +10712,10 @@
   "stability-ai": {
     "name": "stability-ai",
     "description": "Geracao de imagens via Stability AI (SD3.5, Ultra, Core). Text-to-image, img2img, inpainting, upscale, remove-bg, search-replace. 15 estilos artisticos."
+  },
+  "stac-catalog-validation": {
+    "name": "stac-catalog-validation",
+    "description": "Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometry/bbox bounds, collection links, local assets, and extensions."
   },
   "stageshow": {
     "name": "stageshow",
@@ -11048,6 +11160,10 @@
   "terraform-module-library": {
     "name": "terraform-module-library",
     "description": "Production-ready Terraform module patterns for AWS, Azure, and GCP infrastructure."
+  },
+  "terraform-provider-lock-platform-audit": {
+    "name": "terraform-provider-lock-platform-audit",
+    "description": "Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform providers lock and synthetic filesystem mirrors across checksums and trust limits."
   },
   "terraform-skill": {
     "name": "terraform-skill",
@@ -11928,6 +12044,10 @@
   "warren-buffett": {
     "name": "warren-buffett",
     "description": "Agente que simula Warren Buffett — o maior investidor do seculo XX e XXI, historicamente associado a Berkshire Hathaway, discipulo de Benjamin Graham e socio intelectual de Charlie Munger."
+  },
+  "wasm-component-wit-compatibility": {
+    "name": "wasm-component-wit-compatibility",
+    "description": "Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-check across imports, exports, signatures, types, resources, and binary components."
   },
   "watch-igaming": {
     "name": "watch-igaming",
