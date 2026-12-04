@@ -31,6 +31,10 @@
     "name": "SPDD",
     "description": ""
   },
+  "a2a-card-lint": {
+    "name": "a2a-card-lint",
+    "description": "Lint an A2A card before publishing its discovery URL."
+  },
   "a4a": {
     "name": "a4a",
     "description": "Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK."
@@ -102,6 +106,10 @@
   "accounting-software-selection": {
     "name": "accounting-software-selection",
     "description": "Scores shortlisted accounting packages against 57 evidence-backed fields, emitted as CSV, SQL, JSON Schema or Notion on request. Use for choosing accounting software."
+  },
+  "acp-feed-lint": {
+    "name": "acp-feed-lint",
+    "description": "Lint an ACP product feed before uploading it."
   },
   "active-directory-attacks": {
     "name": "active-directory-attacks",
@@ -242,6 +250,10 @@
   "agent-squad": {
     "name": "agent-squad",
     "description": "Main agent orchestrator that coordinates a specialized squad of agents"
+  },
+  "agent-storefront-lint": {
+    "name": "agent-storefront-lint",
+    "description": "Lint storefront discovery documents and advertised free routes before release."
   },
   "agent-tool-builder": {
     "name": "agent-tool-builder",
@@ -2527,9 +2539,21 @@
     "name": "check-identity-pack",
     "description": "Run an AFP 100-point or AUSTRAC safe-harbour identity check over a set of documents, and report exactly what's missing. Use when the user asks to check identity documents, verify someone's ID for onboarding, or assess whether a document pack satisfies Australian identity requirements."
   },
+  "chord-market-calendar": {
+    "name": "chord-market-calendar",
+    "description": "List market-moving events ahead from the Chord API: US earnings with EPS forecasts, Fed decisions, high-impact data releases and US market closures, by New York day."
+  },
   "chord-onchain-trading": {
     "name": "chord-onchain-trading",
     "description": "Read DEX market data and prepare best-route swap quotes and unsigned swap transactions on eight EVM chains with the Chord API. Never signs or moves funds."
+  },
+  "chord-token-holders": {
+    "name": "chord-token-holders",
+    "description": "Show who holds a token and how concentrated it is: holder count, top-10 share, and full ranked balances on Robinhood Chain and Arc, from the Chord API. Read only."
+  },
+  "chord-token-safety-check": {
+    "name": "chord-token-safety-check",
+    "description": "Check whether a token is safe to buy: sell simulation, taxes, owner powers and holder share, from the Chord API on eight EVM chains and Solana. Read only."
   },
   "chrome-extension-developer": {
     "name": "chrome-extension-developer",
@@ -4739,6 +4763,10 @@
     "name": "finishing-a-development-branch",
     "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup"
   },
+  "finite-batch-job": {
+    "name": "finite-batch-job",
+    "description": "Turn a long list of identical items into a scheduled job that processes a quota per run, logs each run and switches itself off when the queue is empty."
+  },
   "firebase": {
     "name": "firebase",
     "description": "Firebase gives you a complete backend in minutes - auth, database,"
@@ -5240,6 +5268,10 @@
     "name": "git-hooks-automation",
     "description": "Master Git hooks setup with Husky, lint-staged, pre-commit framework, and commitlint. Automate code quality gates, formatting, linting, and commit message enforcement before code reaches CI."
   },
+  "git-lfs-pointer-payload-audit": {
+    "name": "git-lfs-pointer-payload-audit",
+    "description": "Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local payload without fetching it."
+  },
   "git-pr-review": {
     "name": "git-pr-review",
     "description": "Generate a concise and structured PR description from commit history with minimal token usage"
@@ -5259,6 +5291,14 @@
   "git-pushing": {
     "name": "git-pushing",
     "description": "Safely stage, commit, and push intended git changes with conventional commit messages. Use for ordinary non-release pushes when explicitly asked to push, save work remotely, or share a completed change."
+  },
+  "git-submodule-release-archive-coverage": {
+    "name": "git-submodule-release-archive-coverage",
+    "description": "Compare delivered source-release member hashes with a required inventory captured from each exact pinned Git submodule commit."
+  },
+  "git-tree-path-portability-audit": {
+    "name": "git-tree-path-portability-audit",
+    "description": "Find case and naming conflicts in a committed Git tree before a Windows, Linux, or macOS checkout changes what is visible."
   },
   "git-workflow": {
     "name": "git-workflow",
@@ -5336,6 +5376,10 @@
   "gmail-automation": {
     "name": "gmail-automation",
     "description": "Lightweight Gmail integration with standalone OAuth authentication. No MCP server required."
+  },
+  "gmail-privacy-shield": {
+    "name": "gmail-privacy-shield",
+    "description": "Classify minimal Gmail metadata for sensitive messages and suspicious instructions before approving any message body read."
   },
   "gmb-optimization-helper": {
     "name": "gmb-optimization-helper",
@@ -6865,6 +6909,10 @@
     "name": "liuguang-banlan-ui",
     "description": "Builds two parameterized UI modes—流光溢彩白 (iridescent white) and 五彩斑斓黑 (colorful black)—with OKLCH, WebGL/CSS fallback, vision gating, screenshot QA, and total/per-color intensity reports. Use when a UI request names either mode or needs measured color parameters."
   },
+  "llm-api-purity-check": {
+    "name": "llm-api-purity-check",
+    "description": "Audit third-party LLM API proxies and gateways locally for hidden prompt injection, model substitution, broken Prompt Caching, unexpected thinking-signature behavior, and token billing inflation."
+  },
   "llm-app-patterns": {
     "name": "llm-app-patterns",
     "description": "Architecture and integration sketches for LLM applications, with explicit retrieval, tool, privacy and verification boundaries."
@@ -7389,6 +7437,10 @@
     "name": "mcp-dependency-drift-audit",
     "description": "Statically audit MCP configs for mutable npm/npx package references before approval or CI, without executing discovered MCP servers."
   },
+  "mcp-registry-lint": {
+    "name": "mcp-registry-lint",
+    "description": "Lint an MCP Registry manifest before publication."
+  },
   "mcp-server": {
     "name": "mcp-server",
     "description": "Before adding a remote MCP server or tool to a web product, adding OAuth to it, or listing it in a directory: ship it right the first time, tests included."
@@ -7400,6 +7452,10 @@
   "mcp-tool-developer": {
     "name": "mcp-tool-developer",
     "description": "Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with TypeScript/Python, testing, deployment, and registry publishing."
+  },
+  "mcp-wire-check": {
+    "name": "mcp-wire-check",
+    "description": "Check MCP initialization and tool listing before integrating an endpoint."
   },
   "md2video-audio": {
     "name": "md2video-audio",
@@ -8785,6 +8841,14 @@
     "name": "post",
     "description": "Make share-post image sets that look native: Xiaohongshu carousels, X images, covers, App Store poster layouts, real screenshots and faithful app-UI mocks. Use for 图文, 配图, 组图, 封面, 分享帖."
   },
+  "post-quantum-crypto-audit": {
+    "name": "post-quantum-crypto-audit",
+    "description": "Audit or migrate cryptography in a codebase. Trace quantum exposure and legacy crypto, then verify NIST-aligned replacements, compatibility, and performance."
+  },
+  "post-quantum-crypto-research": {
+    "name": "post-quantum-crypto-research",
+    "description": "Search and verify current post-quantum standards, research, advisories, and library support. Refresh the local post-quantum audit skill with sourced changes."
+  },
   "postel-writing": {
     "name": "postel-writing",
     "description": "Find posts going viral in the user's niche, write their own version in their voice for X (Twitter), LinkedIn, Bluesky or Mastodon, and schedule or publish it through the user's Postel account."
@@ -9317,6 +9381,10 @@
     "name": "react-component-performance",
     "description": "Diagnose slow React components and suggest targeted performance fixes."
   },
+  "react-doctor-verified-cleanup": {
+    "name": "react-doctor-verified-cleanup",
+    "description": "Fix verified React Doctor findings. Reproduce effect bugs, profile expensive updates, and confirm entry points before removing dead modules."
+  },
   "react-flow-architect": {
     "name": "react-flow-architect",
     "description": "Build production-ready ReactFlow applications with hierarchical navigation, performance optimization, and advanced state management."
@@ -9416,6 +9484,10 @@
   "reddit-automation": {
     "name": "reddit-automation",
     "description": "Automate Reddit tasks via Rube MCP (Composio): search subreddits, create posts, manage comments, and browse top content. Always search tools first for current schemas."
+  },
+  "reddit-rules-first": {
+    "name": "reddit-rules-first",
+    "description": "Post to Reddit the way communities accept it: read each subreddit's rules first, one fresh post per community, disclose affiliation, check what stayed up."
   },
   "reddit-serp": {
     "name": "reddit-serp",
@@ -9697,25 +9769,101 @@
     "name": "runbook-creation",
     "description": "Create operational runbooks and standard operating procedures. Document"
   },
+  "rust-arc-swap-snapshot-reads": {
+    "name": "rust-arc-swap-snapshot-reads",
+    "description": "Keep related Rust ArcSwap configuration reads in one generation. Reproduce a mixed snapshot and verify reload behavior for old and new readers."
+  },
   "rust-async-patterns": {
     "name": "rust-async-patterns",
     "description": "Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, implementing concurrent systems, or debugging async code."
+  },
+  "rust-binary-record-byte-order": {
+    "name": "rust-binary-record-byte-order",
+    "description": "Decode fixed-width Rust binary records with the format's byte order. Diagnose bytemuck alignment errors and verify unaligned payloads and partial words."
   },
   "rust-cargo-feature-unification": {
     "name": "rust-cargo-feature-unification",
     "description": "Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks."
   },
+  "rust-clap-config-precedence": {
+    "name": "rust-clap-config-precedence",
+    "description": "Keep Rust Clap parser defaults from overriding file configuration. Use ArgMatches value sources to preserve explicit flags, false values, and documented setting precedence."
+  },
+  "rust-csv-logical-records": {
+    "name": "rust-csv-logical-records",
+    "description": "Fix Rust CSV imports that split quoted records across physical lines. Parse the original stream with the csv crate and report record positions on validation errors."
+  },
+  "rust-dashmap-guard-scope": {
+    "name": "rust-dashmap-guard-scope",
+    "description": "Diagnose Rust DashMap write contention caused by a held guard. Verify same-shard keys and preserve atomic updates with the entry API."
+  },
+  "rust-file-lock-lifetime": {
+    "name": "rust-file-lock-lifetime",
+    "description": "Keep a Rust file lock alive for the protected operation. Verify a competing process sees contention until the lock owner releases it."
+  },
+  "rust-globset-path-separators": {
+    "name": "rust-globset-path-separators",
+    "description": "Match direct children and recursive paths explicitly with Rust globset. Check literal separators and verify both patterns against native Windows paths."
+  },
   "rust-migration": {
     "name": "rust-migration",
     "description": "Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifacts, performance, and rollback."
+  },
+  "rust-ndarray-row-major-output": {
+    "name": "rust-ndarray-row-major-output",
+    "description": "Preserve row-major output from Rust ndarray views. Verify shape, strides, and element order after transposing or slicing a matrix."
+  },
+  "rust-petgraph-node-index-lifetimes": {
+    "name": "rust-petgraph-node-index-lifetimes",
+    "description": "Preserve Rust petgraph node lookups across removal. Reproduce compact graph index moves and verify stable indices without treating reusable slots as IDs."
   },
   "rust-pro": {
     "name": "rust-pro",
     "description": "Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming."
   },
+  "rust-rayon-par-bridge-order": {
+    "name": "rust-rayon-par-bridge-order",
+    "description": "Preserve source order when Rust Rayon par_bridge processes a sequential iterator. Retain input positions and verify the output under out-of-order completion."
+  },
+  "rust-reqwest-etag-revalidation": {
+    "name": "rust-reqwest-etag-revalidation",
+    "description": "Handle reqwest conditional GET responses using a stored ETag and JSON body. Reuse the representation on 304 and update the validator after a valid 200."
+  },
+  "rust-roxmltree-expanded-names": {
+    "name": "rust-roxmltree-expanded-names",
+    "description": "Match Rust XML elements and attributes by namespace URI and local name with roxmltree. Verify prefix aliases and unqualified attributes."
+  },
+  "rust-semver-prerelease-selection": {
+    "name": "rust-semver-prerelease-selection",
+    "description": "Select Rust semver prereleases for a named release line. Verify VersionReq admission for preview versions separately from version precedence."
+  },
+  "rust-serde-field-alias-conflicts": {
+    "name": "rust-serde-field-alias-conflicts",
+    "description": "Migrate renamed JSON fields in Rust Serde. Test alias collisions and accept agreeing old and new keys when the wire contract permits both."
+  },
+  "rust-slice-duplicate-key-ranges": {
+    "name": "rust-slice-duplicate-key-ranges",
+    "description": "Find every duplicate key or a bounded window in a Rust sorted slice. Use partition_point to preserve interval boundaries and verify equal-key order."
+  },
+  "rust-sqlx-migration-checksums": {
+    "name": "rust-sqlx-migration-checksums",
+    "description": "Repair SQLx migration checksum mismatches. Recover the applied SQL text, add a new migration, and verify both upgrade and fresh SQLite databases."
+  },
+  "rust-sqlx-nullable-scalar-lookups": {
+    "name": "rust-sqlx-nullable-scalar-lookups",
+    "description": "Preserve missing rows, SQL NULL, and concrete values in Rust SQLx scalar lookups. Trace nested Option through SQLite queries and test the caller's decisions."
+  },
   "rust-tokio-cancellation-safe-io": {
     "name": "rust-tokio-cancellation-safe-io",
     "description": "Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes."
+  },
+  "rust-tokio-child-timeout-cleanup": {
+    "name": "rust-tokio-child-timeout-cleanup",
+    "description": "Clean up a Tokio child process after an elapsed wait. Preserve ownership, request termination, and verify exit with a local Windows fixture."
+  },
+  "rust-tower-service-readiness": {
+    "name": "rust-tower-service-readiness",
+    "description": "Repair Tower middleware that polls one Rust service handle and calls a clone. Keep readiness, backpressure reservations, and calls on the same service instance."
   },
   "rust-tree-sitter-queries": {
     "name": "rust-tree-sitter-queries",
@@ -10808,6 +10956,10 @@
   "stripe-integration": {
     "name": "stripe-integration",
     "description": "Implement and verify Stripe checkout, subscriptions, webhooks and refunds with explicit server-side authorization and retry boundaries."
+  },
+  "stripe-supabase-billing-guard": {
+    "name": "stripe-supabase-billing-guard",
+    "description": "Review and harden Stripe webhooks, Postgres/Supabase billing migrations, RLS, SECURITY DEFINER RPCs, and streaming LLM credit holds against leaks and replay drift."
   },
   "structured-data-validator": {
     "name": "structured-data-validator",
@@ -12049,6 +12201,10 @@
     "name": "wasm-component-wit-compatibility",
     "description": "Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-check across imports, exports, signatures, types, resources, and binary components."
   },
+  "wasp-add-feature": {
+    "name": "wasp-add-feature",
+    "description": "Add Wasp's built-in full-stack features (auth, PostgreSQL/SQLite database, email provider, Tailwind/shadcn styling, and app branding) to a Wasp app."
+  },
   "watch-igaming": {
     "name": "watch-igaming",
     "description": "Reviews a video link or local screen recording from transcript and scene-change frames matched by timecode, then returns a review, QA table, UX audit, comparison or minutes."
@@ -12164,6 +12320,10 @@
   "webly": {
     "name": "webly",
     "description": "Publish a website or share files at a live URL in seconds with no account, then let the person claim it, edit it over Webly's MCP server, and publish drafts they approve."
+  },
+  "webmcp-lint": {
+    "name": "webmcp-lint",
+    "description": "Lint WebMCP registration evidence before deploying a page."
   },
   "webrouter-research": {
     "name": "webrouter-research",
@@ -12389,9 +12549,21 @@
     "name": "x-twitter-scraper",
     "description": "Use Xquik for X data workflows: tweet search, user lookup, follower export, media downloads, monitors, webhooks, REST API, MCP, SDK setup, and approval-gated account actions."
   },
+  "x402-bazaar-check": {
+    "name": "x402-bazaar-check",
+    "description": "Check x402 Bazaar discovery metadata before expecting a resource listing."
+  },
+  "x402-cors-and-tags-check": {
+    "name": "x402-cors-and-tags-check",
+    "description": "Check that x402 CORS headers and resource tags fit client requirements."
+  },
   "x402-express-wrapper": {
     "name": "x402-express-wrapper",
     "description": "Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MCP). Usar al construir nuevos servicios que requieran monetización máquina a máquina."
+  },
+  "x402-wire-watch": {
+    "name": "x402-wire-watch",
+    "description": "Check x402, MCP or A2A header budgets and status drift against a baseline."
   },
   "xarray-coordinate-alignment": {
     "name": "xarray-coordinate-alignment",
@@ -12512,6 +12684,10 @@
   "zhongcao-note-copywriter": {
     "name": "zhongcao-note-copywriter",
     "description": "Install and use the official Xiaohongshu Copywriter package, pinned by digest, for paid hosted work on the Beatra service."
+  },
+  "zip-filename-encoding-audit": {
+    "name": "zip-filename-encoding-audit",
+    "description": "Inspect bounded ZIP central-directory filename bytes for UTF-8 flag errors, Unicode path extra-field conflicts, and decoded-name collisions."
   },
   "zipai-optimizer": {
     "name": "zipai-optimizer",
