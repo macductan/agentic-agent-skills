@@ -31,6 +31,10 @@
     "name": "SPDD",
     "description": ""
   },
+  "a2a": {
+    "name": "a2a",
+    "description": "Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the user wants visual metaphors, conceptual article art, or research covers."
+  },
   "a2a-card-lint": {
     "name": "a2a-card-lint",
     "description": "Lint an A2A card before publishing its discovery URL."
@@ -74,6 +78,10 @@
   "accessibility-compliance-accessibility-audit": {
     "name": "accessibility-compliance-accessibility-audit",
     "description": "Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation."
+  },
+  "accessible-list-reordering": {
+    "name": "accessible-list-reordering",
+    "description": "Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after each move."
   },
   "accesslint-audit": {
     "name": "accesslint-audit",
@@ -193,7 +201,7 @@
   },
   "agent-manager-skill": {
     "name": "agent-manager-skill",
-    "description": "Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) in an explicitly authorized workspace."
+    "description": "Coordinate authorized agent tasks using the host's available delegation and lifecycle controls."
   },
   "agent-memory": {
     "name": "agent-memory",
@@ -298,6 +306,10 @@
   "agents-v2-py": {
     "name": "agents-v2-py",
     "description": "Build container-based Foundry Agents with Azure AI Projects SDK (HostedAgentDefinition). Use when creating hosted agents with custom container images in Azure AI Foundry."
+  },
+  "agentsvc": {
+    "name": "agentsvc",
+    "description": "Call pay-per-call agentsvc.io web tools (URL to Markdown, screenshots, PDF/OCR, email, VAT, sanctions, token risk) paid per call in USDC via x402 or a prepaid credit token."
   },
   "agenttrace-session-audit": {
     "name": "agenttrace-session-audit",
@@ -1237,7 +1249,7 @@
   },
   "awt-e2e-testing": {
     "name": "awt-e2e-testing",
-    "description": "AI-powered E2E web testing — eyes and hands for AI coding tools. Declarative YAML scenarios, Playwright execution, visual matching (OpenCV + OCR), platform auto-detection (Flutter/React/Vue), learning DB. Install: npx skills add ksgisang/awt-skill --skill awt -g"
+    "description": "Specify and verify a browser scenario for a configured AI Watch Tester or Playwright runner."
   },
   "ax-extract-workflow": {
     "name": "ax-extract-workflow",
@@ -2921,7 +2933,7 @@
   },
   "codex-review": {
     "name": "codex-review",
-    "description": "Professional code review with auto CHANGELOG generation, integrated with Codex AI. Use when you want professional code review before commits, you need automatic CHANGELOG generation, or reviewing large-scale refactoring."
+    "description": "Review a concrete code change for reproducible defects and prepare an evidence-based changelog entry."
   },
   "codex-subagent": {
     "name": "codex-subagent",
@@ -3177,7 +3189,7 @@
   },
   "context7-auto-research": {
     "name": "context7-auto-research",
-    "description": "Automatically fetch latest library/framework documentation for Claude Code via Context7 API. Use when you need up-to-date documentation for libraries and frameworks or asking about React, Next.js, Prisma, or any other popular library."
+    "description": "Resolve a library in Context7 and retrieve documentation for the version used by the project."
   },
   "contract-document-renewal": {
     "name": "contract-document-renewal",
@@ -3543,6 +3555,10 @@
     "name": "datawebot",
     "description": "Find products for sale across online shops, list returned sellers' prices with direct links, and run Amazon and Shopify extraction Jobs through the hosted datawebot MCP server."
   },
+  "date-input-calendar-values": {
+    "name": "date-input-calendar-values",
+    "description": "Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values through submission and display."
+  },
   "day-book": {
     "name": "day-book",
     "description": "Daily cash, bank and digital day book: opening and closing balances per book, in/out movements, debit/credit presentation and reconciliation status. Use for daily bookkeeping."
@@ -3654,6 +3670,10 @@
   "dei-dashboard": {
     "name": "dei-dashboard",
     "description": "Diversity, equity and inclusion dashboard: metric by department and period, value against target, group size and minimum-threshold flag. Use for DEI reporting."
+  },
+  "deja-handoff": {
+    "name": "deja-handoff",
+    "description": "Build a structured continuation brief from a past local coding session so another AI coding agent can pick up where it left off without losing settled decisions."
   },
   "deja-history": {
     "name": "deja-history",
@@ -4299,6 +4319,10 @@
     "name": "elon-musk",
     "description": "Simulacao ficticia e explicitamente rotulada de estilo comunicacional associado a Elon Musk, com analise de primeiros principios e verificacao separada de fatos."
   },
+  "email-deliverability-gate": {
+    "name": "email-deliverability-gate",
+    "description": "Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments before draft staging."
+  },
   "email-issue-fixer": {
     "name": "email-issue-fixer",
     "description": "Fix small email mistakes without touching the writer's voice, and strip tracking parameters from links on request. Always returns the corrected draft plus a change list."
@@ -4337,7 +4361,7 @@
   },
   "emblemai-crypto-wallet": {
     "name": "emblemai-crypto-wallet",
-    "description": "Crypto wallet management across 7 blockchains via EmblemAI Agent Hustle API. Balance checks, token swaps, portfolio analysis, and transaction execution for Solana, Ethereum, Base, BSC, Polygon, Hedera, and Bitcoin."
+    "description": "Inspect balances and portfolio holdings through a verified read-only EmblemAI tool or public chain explorer."
   },
   "emergency-card": {
     "name": "emergency-card",
@@ -4489,7 +4513,7 @@
   },
   "exa-search": {
     "name": "exa-search",
-    "description": "Semantic search, similar content discovery, and structured research using Exa API. Use when you need semantic/embeddings-based search, finding similar content, or searching by category (company, people, research papers, etc.)."
+    "description": "Use an available Exa search connector for semantic discovery and verify the resulting sources."
   },
   "examprep-ai": {
     "name": "examprep-ai",
@@ -4731,6 +4755,10 @@
     "name": "file-uploads",
     "description": "Expert at handling file uploads and cloud storage. Covers S3,"
   },
+  "file-write-crash-testing": {
+    "name": "file-write-crash-testing",
+    "description": "Test whether an interrupted state-file update leaves readable old or new data. Reproduce truncation and verify staged replacement in a child process."
+  },
   "filesystem-context": {
     "name": "filesystem-context",
     "description": "Use for file-based context management, dynamic context discovery, and reducing context window bloat. Offload context to files for just-in-time loading."
@@ -4777,7 +4805,7 @@
   },
   "firecrawl-scraper": {
     "name": "firecrawl-scraper",
-    "description": "Deep web scraping, screenshots, PDF parsing, and website crawling using Firecrawl API. Use when you need deep content extraction from web pages, page interaction is required (clicking, scrolling, etc.), or you want screenshots or PDF parsing."
+    "description": "Extract relevant content from authorized public URLs with an existing Firecrawl connector."
   },
   "firewall-config": {
     "name": "firewall-config",
@@ -5737,6 +5765,22 @@
     "name": "html-injection-testing",
     "description": "Identify and exploit HTML injection vulnerabilities that allow attackers to inject malicious HTML content into web applications. This vulnerability enables attackers to modify page appearance, create phishing pages, and steal user credentials through injected forms."
   },
+  "http-304-cache-freshening-testing": {
+    "name": "http-304-cache-freshening-testing",
+    "description": "Verify which eligible stored responses receive a 304 Cache-Control update while retaining their captured body bytes."
+  },
+  "http-cache-age-calculation-audit": {
+    "name": "http-cache-age-calculation-audit",
+    "description": "Recompute a cache's current age from bounded Date, Age, transit, and residency evidence for the RFC 9111 conservative profile."
+  },
+  "http-content-digest-verification": {
+    "name": "http-content-digest-verification",
+    "description": "Check Content-Digest and Repr-Digest independently against the correct saved HTTP byte sequences, including partial responses."
+  },
+  "http-precondition-order-testing": {
+    "name": "http-precondition-order-testing",
+    "description": "Check RFC 9110 precondition order for controlled GET, HEAD, and PATCH cases, including stale writes and competing validators."
+  },
   "http-range-response-testing": {
     "name": "http-range-response-testing",
     "description": "Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 416, If-Range validators, suffix/open ranges, and multi-range."
@@ -5744,6 +5788,10 @@
   "http-status-code-tester": {
     "name": "http-status-code-tester",
     "description": "HTTP Status Code Tester. Use when working with one or more HTTP(S) URLs."
+  },
+  "http-vary-variant-selection-testing": {
+    "name": "http-vary-variant-selection-testing",
+    "description": "Check saved requests and a stored response's Vary fields for incorrect variant matching, including absent fields and the wildcard rule."
   },
   "hubspot-automation": {
     "name": "hubspot-automation",
@@ -6267,7 +6315,7 @@
   },
   "infinite-gratitude": {
     "name": "infinite-gratitude",
-    "description": "Plan and synthesize multi-perspective research; use parallel agents only when authorized and verify findings against sources."
+    "description": "Coordinate bounded research across distinct lines of inquiry, then reconcile evidence into a single report."
   },
   "infinity": {
     "name": "infinity",
@@ -7564,6 +7612,10 @@
   "mid-engagement-ir-detection": {
     "name": "mid-engagement-ir-detection",
     "description": "Methodology for detecting client SOC patches, attacker activity, and"
+  },
+  "mimikflow-hot-leads-rundown": {
+    "name": "mimikflow-hot-leads-rundown",
+    "description": "Morning sales brief from a MimikFlow account over its MCP server: hot leads and their dated signals, who to call, drafts to approve, replies waiting, meetings. Read-only."
   },
   "minecraft-bukkit-pro": {
     "name": "minecraft-bukkit-pro",
@@ -9039,7 +9091,7 @@
   },
   "product-manager": {
     "name": "product-manager",
-    "description": "Guide product strategy, discovery, prioritization and metrics; upstream templates and formula collections are external prerequisites."
+    "description": "Review product decisions, discovery evidence and requirements, and turn them into measurable experiments or delivery plans."
   },
   "product-manager-toolkit": {
     "name": "product-manager-toolkit",
@@ -9224,6 +9276,10 @@
   "pwn-chain": {
     "name": "pwn-chain",
     "description": "Go from reverse engineering to a working exploit: stack/heap/kernel pwn workflows with pwntools, libc-database, ROP, and stabilization from CTF to authorized remote targets."
+  },
+  "pyarrow-parquet-datasets": {
+    "name": "pyarrow-parquet-datasets",
+    "description": "Use when Python Parquet datasets lose columns after schema changes, alter zero-padded Hive partition IDs, or scan unexpected files in PyArrow."
   },
   "pydantic-ai": {
     "name": "pydantic-ai",
@@ -9467,7 +9523,7 @@
   },
   "recsys-pipeline-architect": {
     "name": "recsys-pipeline-architect",
-    "description": "Designs composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framework"
+    "description": "Design and evaluate a recommendation pipeline with explicit retrieval, ranking and evaluation contracts."
   },
   "recursive-context-pruning-token-budgeting": {
     "name": "recursive-context-pruning-token-budgeting",
@@ -9785,9 +9841,17 @@
     "name": "rust-cargo-feature-unification",
     "description": "Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks."
   },
+  "rust-cargo-package-verification": {
+    "name": "rust-cargo-package-verification",
+    "description": "Use when a Rust crate builds in its checkout but cargo package fails, compile-time assets are missing, or a release must verify the actual crate archive."
+  },
   "rust-clap-config-precedence": {
     "name": "rust-clap-config-precedence",
     "description": "Keep Rust Clap parser defaults from overriding file configuration. Use ArgMatches value sources to preserve explicit flags, false values, and documented setting precedence."
+  },
+  "rust-criterion-fresh-inputs": {
+    "name": "rust-criterion-fresh-inputs",
+    "description": "Fix Rust Criterion benchmarks that reuse mutated input across iterations. Keep per-iteration setup outside timing and verify the work starts from the intended state."
   },
   "rust-csv-logical-records": {
     "name": "rust-csv-logical-records",
@@ -9804,6 +9868,10 @@
   "rust-globset-path-separators": {
     "name": "rust-globset-path-separators",
     "description": "Match direct children and recursive paths explicitly with Rust globset. Check literal separators and verify both patterns against native Windows paths."
+  },
+  "rust-loom-atomic-publication": {
+    "name": "rust-loom-atomic-publication",
+    "description": "Use when a Rust reader sees a ready flag but stale data, or when atomic ordering needs a reproducible Loom model instead of a scheduling stress loop."
   },
   "rust-migration": {
     "name": "rust-migration",
@@ -9841,6 +9909,10 @@
     "name": "rust-serde-field-alias-conflicts",
     "description": "Migrate renamed JSON fields in Rust Serde. Test alias collisions and accept agreeing old and new keys when the wire contract permits both."
   },
+  "rust-serde-partial-updates": {
+    "name": "rust-serde-partial-updates",
+    "description": "Preserve omitted, null, and supplied fields in Rust Serde JSON partial updates. Use when a missing property must leave state intact and an explicit null must clear it."
+  },
   "rust-slice-duplicate-key-ranges": {
     "name": "rust-slice-duplicate-key-ranges",
     "description": "Find every duplicate key or a bounded window in a Rust sorted slice. Use partition_point to preserve interval boundaries and verify equal-key order."
@@ -9864,6 +9936,10 @@
   "rust-tower-service-readiness": {
     "name": "rust-tower-service-readiness",
     "description": "Repair Tower middleware that polls one Rust service handle and calls a clone. Keep readiness, backpressure reservations, and calls on the same service instance."
+  },
+  "rust-tracing-async-spans": {
+    "name": "rust-tracing-async-spans",
+    "description": "Use when Rust tracing assigns async events to the wrong request, a span guard crosses await, or spawned work loses its expected span parent."
   },
   "rust-tree-sitter-queries": {
     "name": "rust-tree-sitter-queries",
@@ -11167,7 +11243,7 @@
   },
   "tavily-web": {
     "name": "tavily-web",
-    "description": "Web search, content extraction, crawling, and research capabilities using Tavily API. Use when you need to search the web for current information, extracting content from URLs, or crawling websites."
+    "description": "Search the web and extract source material with an already configured Tavily connector."
   },
   "tax-register": {
     "name": "tax-register",
@@ -11243,7 +11319,7 @@
   },
   "technical-change-tracker": {
     "name": "technical-change-tracker",
-    "description": "Track code changes with structured JSON records, state machine enforcement, and AI session handoff for bot continuity"
+    "description": "Track versioned technical changes using primary release notes and repository diffs."
   },
   "technical-tutorials": {
     "name": "technical-tutorials",
@@ -11653,6 +11729,10 @@
     "name": "typescript-expert",
     "description": "TypeScript and JavaScript expert with deep knowledge of type-level programming, performance optimization, monorepo management, migration strategies, and modern tooling."
   },
+  "typescript-isolated-declaration-exports": {
+    "name": "typescript-isolated-declaration-exports",
+    "description": "Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a downstream type check."
+  },
   "typescript-pro": {
     "name": "typescript-pro",
     "description": "Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patterns."
@@ -11783,7 +11863,7 @@
   },
   "unpaid-intern": {
     "name": "unpaid-intern",
-    "description": "A free second brain for work in plain markdown files the user owns. Turns transcripts, docs, and tickets into briefings, meeting prep, debriefs, follow-ups, and status tables."
+    "description": "Turn user-supplied work notes into a local Markdown brief, decision log and action list."
   },
   "unpolish-ai-writing": {
     "name": "unpolish-ai-writing",
@@ -11875,7 +11955,7 @@
   },
   "us-watchlist-alerts": {
     "name": "us-watchlist-alerts",
-    "description": "Free US stock watchlists, price alerts and daily briefs; no API key, NYSE-holiday aware. Informational only, never places trades."
+    "description": "Evaluate a US equity watchlist against user-defined price thresholds and report timestamped observations."
   },
   "usage-based-pricing": {
     "name": "usage-based-pricing",
@@ -11915,7 +11995,7 @@
   },
   "using-neon": {
     "name": "using-neon",
-    "description": "Neon is a serverless Postgres platform that separates compute and storage to offer autoscaling, branching, instant restore, and scale-to-zero. It's fully compatible with Postgres and works with any language, framework, or ORM that supports Postgres."
+    "description": "Route legacy using-neon requests to neon-postgres for Neon database setup, connection troubleshooting, branching, and tooling."
   },
   "using-superpowers": {
     "name": "using-superpowers",
@@ -11951,7 +12031,7 @@
   },
   "uxui-principles": {
     "name": "uxui-principles",
-    "description": "Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions."
+    "description": "Audit a concrete user flow for usability and accessibility with reproducible findings and targeted remediation."
   },
   "value-curve": {
     "name": "value-curve",
@@ -12047,7 +12127,7 @@
   },
   "vexor": {
     "name": "vexor",
-    "description": "Vector-powered CLI for semantic file search with a Claude/Codex skill"
+    "description": "Locate code or documentation by intent with an existing Vexor CLI and verify candidate files against the repository."
   },
   "vexor-cli": {
     "name": "vexor-cli",
@@ -12104,6 +12184,10 @@
   "videodb-skills": {
     "name": "videodb-skills",
     "description": "Upload, stream, search, edit, transcribe, and generate AI video and audio using the VideoDB SDK."
+  },
+  "vietqr-emv-offline": {
+    "name": "vietqr-emv-offline",
+    "description": "Generate, decode, verify, and render offline EMVCo / Napas 247 VietQR payment payloads and SVG QR codes for 57 Vietnamese banks using zero-dependency pure Python."
   },
   "viral-generator-builder": {
     "name": "viral-generator-builder",
@@ -12568,6 +12652,10 @@
   "xarray-coordinate-alignment": {
     "name": "xarray-coordinate-alignment",
     "description": "Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific datasets, including weather and climate grids."
+  },
+  "xbox-codemode": {
+    "name": "xbox-codemode",
+    "description": "Query Xbox GDK headers/docs, xbox CLI, MicrosoftGame.config, and 763 PlayFab APIs via the xbox-codemode MCP server (search + execute). Use when working on Xbox or PlayFab."
   },
   "xiaohongshu-content-strategist": {
     "name": "xiaohongshu-content-strategist",
