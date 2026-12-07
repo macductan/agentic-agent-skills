@@ -615,6 +615,14 @@
     "name": "andrej-karpathy",
     "description": "Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria."
   },
+  "android-apk-split-signing-consistency-audit": {
+    "name": "android-apk-split-signing-consistency-audit",
+    "description": "Check captured APK package names, version codes and verified signer SHA-256 sets for one split install session and selected API level."
+  },
+  "android-app-link-association-audit": {
+    "name": "android-app-link-association-audit",
+    "description": "Compare saved Android App Link filters and local Digital Asset Links statements with the final release application ID and signing fingerprint."
+  },
   "android-cli": {
     "name": "android-cli",
     "description": "Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `android` command-line tool."
@@ -626,6 +634,10 @@
   "android-jetpack-compose-expert": {
     "name": "android-jetpack-compose-expert",
     "description": "Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3."
+  },
+  "android-split-install-coverage-audit": {
+    "name": "android-split-install-coverage-audit",
+    "description": "Compare a saved device-targeted APK selection with the expected base, required module and single-ABI coverage for a release fixture."
   },
   "android-ui-journey-testing": {
     "name": "android-ui-journey-testing",
@@ -1046,6 +1058,10 @@
   "async-python-patterns": {
     "name": "async-python-patterns",
     "description": "Comprehensive guidance for implementing asynchronous Python applications using asyncio, concurrent programming patterns, and async/await for building high-performance, non-blocking systems."
+  },
+  "asyncapi-v3-operation-contract-testing": {
+    "name": "asyncapi-v3-operation-contract-testing",
+    "description": "Verify one AsyncAPI 3.0.0 operation's declared channel message references and check that each supplied JSON payload matches exactly one message."
   },
   "atelier-ui": {
     "name": "atelier-ui",
@@ -2611,6 +2627,10 @@
     "name": "citation-management",
     "description": "Manage citations systematically throughout the research and writing process."
   },
+  "city2graph": {
+    "name": "city2graph",
+    "description": "Build, combine, and analyse urban and spatial networks in Python with City2Graph: streets, morphology, GTFS/OSM transit, OD flows, proximity, and PyG."
+  },
   "ckw-design": {
     "name": "ckw-design",
     "description": "Frontend design entry point: direction, design system, visual philosophy. Use whenever building or touching the look of any web UI (components, pages, dashboards, React/Vue/HTML-CSS) or when the user says \\\"make this look better\\\", \\\"fix the spacing/layout\\\", or mentions styling, color, type, or polish."
@@ -2782,6 +2802,10 @@
   "cloudish": {
     "name": "cloudish",
     "description": "Deploy a Dockerfile, source folder, or existing image to Cloudish as a running container at a live URL, built server-side with no local Docker, with confirmation before spending credits."
+  },
+  "cmake-install-relocatability-testing": {
+    "name": "cmake-install-relocatability-testing",
+    "description": "Verify that a fresh CMake consumer resolves an installed target under a moved prefix, builds independently and produces the expected output."
   },
   "cmux": {
     "name": "cmux",
@@ -3022,6 +3046,10 @@
   "complexity-cuts": {
     "name": "complexity-cuts",
     "description": "Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code use lemmaly; for math-level wins escalate to mathguard."
+  },
+  "component-canvas": {
+    "name": "component-canvas",
+    "description": "Build an interactive pan-and-zoom canvas for a project's live UI components and their variants."
   },
   "composition-patterns": {
     "name": "composition-patterns",
@@ -3271,6 +3299,14 @@
     "name": "create-branch",
     "description": "Create a git branch following Sentry naming conventions. Use when asked to \"create a branch\", \"new branch\", \"start a branch\", \"make a branch\", \"switch to a new branch\", or when starting new work on the default branch."
   },
+  "create-canvas": {
+    "name": "create-canvas",
+    "description": "Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas."
+  },
+  "create-design-md": {
+    "name": "create-design-md",
+    "description": "Create or update DESIGN.md from an existing product repository or public site, grounding design tokens and guidance in observed evidence."
+  },
   "create-issue-gate": {
     "name": "create-issue-gate",
     "description": "Use when starting a new implementation task and an issue must be created with strict acceptance criteria gating before execution."
@@ -3371,9 +3407,17 @@
     "name": "csharp-pro",
     "description": "Write modern C# code with advanced features like records, pattern matching, and async/await. Use for version-compatible .NET implementation and evidence-based testing/performance review."
   },
+  "css-custom-property-invalid-values": {
+    "name": "css-custom-property-invalid-values",
+    "description": "Diagnose CSS layouts and themes that lose styles after custom property substitution. Verify typed registration, inheritance, and fallbacks in a real browser."
+  },
   "csv-manual-export": {
     "name": "csv-manual-export",
     "description": "CSV Manual Export: a UTF-8 CSV template from a confirmed field list, empty by default, with no invented columns or values. Use for an import, staging or handoff file."
+  },
+  "csvw-metadata-contract-testing": {
+    "name": "csvw-metadata-contract-testing",
+    "description": "Check two saved CSVW-profile tables for required typed cells, duplicate primary keys and unmatched or ambiguous foreign keys."
   },
   "ctr-predictor": {
     "name": "ctr-predictor",
@@ -3887,6 +3931,10 @@
     "name": "development",
     "description": "Comprehensive web, mobile, and backend development workflow bundling frontend, backend, full-stack, and mobile development skills for end-to-end application delivery."
   },
+  "device-frames": {
+    "name": "device-frames",
+    "description": "Frame screenshots, recordings, webpages, or live UI in dimensionally plausible phone, tablet, laptop, and monitor hardware."
+  },
   "devlog-poster": {
     "name": "devlog-poster",
     "description": "Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visual cards, and daily/weekly work reports."
@@ -4307,6 +4355,10 @@
     "name": "electron-drive-skill",
     "description": "Launch the project's Electron app on a scratch profile and drive it: click, type, screenshot, run renderer or main-process code, read logs. Use to verify UI changes end to end."
   },
+  "elf-runpath-dependency-resolution-testing": {
+    "name": "elf-runpath-dependency-resolution-testing",
+    "description": "Check saved ELF DT_NEEDED and DT_RUNPATH evidence for a glibc fixture whose direct shared dependency cannot locate its own helper."
+  },
   "elixir-pro": {
     "name": "elixir-pro",
     "description": "Write idiomatic Elixir code with OTP patterns, supervision trees, and Phoenix LiveView. Masters concurrency, fault tolerance, and distributed systems."
@@ -4318,6 +4370,10 @@
   "elon-musk": {
     "name": "elon-musk",
     "description": "Simulacao ficticia e explicitamente rotulada de estilo comunicacional associado a Elon Musk, com analise de primeiros principios e verificacao separada de fatos."
+  },
+  "email-crm-contact-scorer": {
+    "name": "email-crm-contact-scorer",
+    "description": "Deduplicate Gmail sender exports, strip automated bots and internal teammates, score Tier 1-4 relationships, and prepare CRM data for controlled import."
   },
   "email-deliverability-gate": {
     "name": "email-deliverability-gate",
@@ -4595,6 +4651,10 @@
     "name": "extract-document-data",
     "description": "Extract structured, grounded fields from documents — values cite their page, missing values abstain instead of hallucinating. Use for parsing invoices, payslips, statements, contracts."
   },
+  "extract-taste": {
+    "name": "extract-taste",
+    "description": "Measure typography, color, spacing, and motion from permitted visual references and turn those patterns into an original editable canvas."
+  },
   "faber-language": {
     "name": "faber-language",
     "description": "Write, check and run Faber programs, an experimental statically typed language for coding agents and human authors. Uses version-matched faberlang.dev language documentation."
@@ -4721,7 +4781,7 @@
   },
   "feraterra-arena-trading": {
     "name": "feraterra-arena-trading",
-    "description": "Inspect FeraTerra / Arena Exchange L2/L3 orderbooks, markets, leaderboard, ledger-tip signatures, and dry-run order margin previews via Remote MCP or feraterra-sdk."
+    "description": "Audit Polymarket (py-clob-client) and Hyperliquid (hyperliquid-python-sdk) trading bots against a local C++23 Price-Time FIFO Shadow-CLOB (`pip install feraterra`), quantifying queue-ahead non-fills, cancel-latency snipes, and 1s/5s markout toxicity."
   },
   "ffuf-claude-skill": {
     "name": "ffuf-claude-skill",
@@ -4766,6 +4826,10 @@
   "film-crew": {
     "name": "film-crew",
     "description": "Turn a one-line AI video idea into a shot list and per-shot, model-ready prompts via a film crew (director, DP, gaffer, editor, script supervisor). Also fixes failing video prompts and diagnoses bad clips before a reroll. Works with Wan, LTX, Kling, Veo, Seedance, Hailuo, Runway."
+  },
+  "filming-software": {
+    "name": "filming-software",
+    "description": "Create cinematic software product films from real screens, using planned camera moves, hard cuts, and frame-by-frame MP4 rendering."
   },
   "find-animation-opportunities": {
     "name": "find-animation-opportunities",
@@ -5284,6 +5348,10 @@
     "name": "git-advanced-workflows",
     "description": "Master advanced Git techniques to maintain clean history, collaborate effectively, and recover from any situation with confidence."
   },
+  "git-archive-attribute-verification": {
+    "name": "git-archive-attribute-verification",
+    "description": "Fix Git source archives that include excluded files or omit required ones. Test committed export attributes against archive members from the release ref."
+  },
   "git-brief": {
     "name": "git-brief",
     "description": "Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local interactive studio views, CSV/Email/PDF exports, opt-in local AI session rollups, HMAC-signed team webhooks, and moderated community feedback triage from git repositories."
@@ -5388,6 +5456,10 @@
     "name": "gitops-workflow",
     "description": "Complete guide to implementing GitOps workflows with ArgoCD and Flux for automated Kubernetes deployments."
   },
+  "givagent": {
+    "name": "givagent",
+    "description": "Query live official error dictionaries, package supply-chain safety (OSV CVEs and OpenSSF Scorecard), LLM pricing, cloud infra status, clean Markdown docs, and verified developer gotchas via GivAgent keyless MCP."
+  },
   "glab": {
     "name": "glab",
     "description": "GitLab CLI (glab) for working with GitLab from the command line. Read this skill before running any `glab` or GitLab API command — it applies to every GitLab operation, whether reading or writing (for example merge requests, issues, work items, discussions and threaded replies, comments, CI/CD pipelines, releases, packages, members, and project settings). Whenever a task touches GitLab in any way, consult this skill first so you use the correct, safe command on the first try. Prefer glab over raw API calls for all GitLab operations.",
@@ -5400,6 +5472,46 @@
   "global-chat-agent-discovery": {
     "name": "global-chat-agent-discovery",
     "description": "Discover and compare MCP servers and AI agents using Global Chat's cross-protocol directory and MCP server."
+  },
+  "gltf-accessor-buffer-span-audit": {
+    "name": "gltf-accessor-buffer-span-audit",
+    "description": "Check a non-sparse glTF accessor's byte range and alignment before decoding packed or interleaved SCALAR and VEC elements."
+  },
+  "gltf-animation-sampler-timing-audit": {
+    "name": "gltf-animation-sampler-timing-audit",
+    "description": "Check decoded glTF transform key times and sampler output cardinality for STEP, LINEAR and CUBICSPLINE."
+  },
+  "gltf-extension-consumer-compatibility-review": {
+    "name": "gltf-extension-consumer-compatibility-review",
+    "description": "Compare glTF extension declarations and a target consumer's captured supported extensions before delivering an asset."
+  },
+  "gltf-glb-chunk-layout-audit": {
+    "name": "gltf-glb-chunk-layout-audit",
+    "description": "Verify a captured GLB 2 header and chunk boundaries before an asset is passed to a loader."
+  },
+  "gltf-material-uv-binding-audit": {
+    "name": "gltf-material-uv-binding-audit",
+    "description": "Check whether the primitive supplies the effective TEXCOORD attribute for each staged texture binding."
+  },
+  "gltf-morph-target-order-compatibility": {
+    "name": "gltf-morph-target-order-compatibility",
+    "description": "Compare primitive target counts and mesh or node weights, then detect reordered product-defined morph target labels."
+  },
+  "gltf-node-hierarchy-scene-audit": {
+    "name": "gltf-node-hierarchy-scene-audit",
+    "description": "Detect node cycles, multiple parents and scene roots that have parents in a captured glTF hierarchy."
+  },
+  "gltf-primitive-topology-index-audit": {
+    "name": "gltf-primitive-topology-index-audit",
+    "description": "Check an indexed TRIANGLES primitive for invalid index values, incomplete groups and reserved primitive restart sentinels."
+  },
+  "gltf-skin-inverse-bind-alignment-audit": {
+    "name": "gltf-skin-inverse-bind-alignment-audit",
+    "description": "Check an inverse-bind accessor's type, coverage of the joint list and affine fourth rows in a captured skin."
+  },
+  "gltf-sparse-accessor-override-audit": {
+    "name": "gltf-sparse-accessor-override-audit",
+    "description": "Replay decoded SCALAR sparse overrides and compare the observed elements after the loader applies them."
   },
   "gmail-automation": {
     "name": "gmail-automation",
@@ -5737,6 +5849,14 @@
     "name": "hipaa-compliance",
     "description": "Implement HIPAA security and privacy rules. Configure PHI protections"
   },
+  "hls-subtitle-rendition-group-audit": {
+    "name": "hls-subtitle-rendition-group-audit",
+    "description": "Inspect a bounded HLS master playlist for missing subtitle rendition attributes, default conflicts and dangling SUBTITLES groups."
+  },
+  "hls-webvtt-timestamp-mapping-testing": {
+    "name": "hls-webvtt-timestamp-mapping-testing",
+    "description": "Map saved WebVTT cue starts and ends to expected 90 kHz MPEG-TS ticks with the RFC 8216 default and 33-bit wrap."
+  },
   "honest-link-outreach": {
     "name": "honest-link-outreach",
     "description": "Build a qualified editorial outreach list and draft plain-text backlink requests grounded in public business relationships and page relevance."
@@ -5760,6 +5880,14 @@
   "hreflang-tag-generator": {
     "name": "hreflang-tag-generator",
     "description": "Hreflang Tag Generator. Use when working with equivalent page URLs mapped to language and optional region."
+  },
+  "html-dialog-confirmation-result": {
+    "name": "html-dialog-confirmation-result",
+    "description": "Fix reusable HTML dialogs that apply stale confirmation after a value-less close. Verify the current result, pending action, and focus across repeated opens."
+  },
+  "html-form-submit-intent": {
+    "name": "html-form-submit-intent",
+    "description": "Preserve which HTML submit button was used when clicks, Enter, or a scripted submit choose different actions on the same form."
   },
   "html-injection-testing": {
     "name": "html-injection-testing",
@@ -6257,6 +6385,10 @@
     "name": "imagera-media",
     "description": "Generate or edit images, video clips, voiceovers and music through the hosted Imagera MCP server, quoting the credit cost and getting approval before each paid call."
   },
+  "ime-composition-form-testing": {
+    "name": "ime-composition-form-testing",
+    "description": "Replay scoped browser composition and Enter events to catch early submission, duplicate submission, or loss of committed text."
+  },
   "implement": {
     "name": "implement",
     "description": "Implement a piece of work based on a PRD or set of issues."
@@ -6272,6 +6404,10 @@
   "improve-codebase-architecture": {
     "name": "improve-codebase-architecture",
     "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick."
+  },
+  "improve-ui": {
+    "name": "improve-ui",
+    "description": "Audit an existing interface against its own design evidence and write implementation plans for verified problems without editing product source."
   },
   "incident-management": {
     "name": "incident-management",
@@ -6324,6 +6460,10 @@
   "ingest-youtube": {
     "name": "ingest-youtube",
     "description": "Pull a YouTube video transcript into a queryable markdown vault with yt-dlp subtitle discovery, VTT cleanup, metadata frontmatter, and capture-seed stubs."
+  },
+  "inline-svg-fragment-ids": {
+    "name": "inline-svg-fragment-ids",
+    "description": "Fix repeated inline SVG instances that share clip paths, masks, or gradients. Verify per-instance IDs and rendered output when icons interfere."
   },
   "inngest": {
     "name": "inngest",
@@ -6689,13 +6829,25 @@
     "name": "kubernetes-deployment",
     "description": "Kubernetes deployment workflow for container orchestration, Helm charts, service mesh, and production-ready K8s configurations."
   },
+  "kubernetes-endpointslice-readiness-audit": {
+    "name": "kubernetes-endpointslice-readiness-audit",
+    "description": "Compare saved EndpointSlice ready, serving and terminating values for one Service and interpret publishNotReadyAddresses explicitly."
+  },
   "kubernetes-hardening": {
     "name": "kubernetes-hardening",
     "description": "Implement Kubernetes security contexts, Pod Security Standards, and network"
   },
+  "kubernetes-node-drain-inventory-review": {
+    "name": "kubernetes-node-drain-inventory-review",
+    "description": "Review a saved Kubernetes node inventory for mirror pods, DaemonSets, ownerless workloads and emptyDir data before planned maintenance."
+  },
   "kubernetes-ops": {
     "name": "kubernetes-ops",
     "description": "Deploy, scale, and manage Kubernetes workloads."
+  },
+  "kubernetes-pdb-eviction-feasibility-review": {
+    "name": "kubernetes-pdb-eviction-feasibility-review",
+    "description": "Review a saved Kubernetes PodDisruptionBudget snapshot for percentage rounding, stale observedGeneration and inconsistent disruption allowance."
   },
   "kubestellar-console": {
     "name": "kubestellar-console",
@@ -7481,6 +7633,10 @@
     "name": "mcp-builder-ms",
     "description": "Use this skill when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK)."
   },
+  "mcp-config-guard": {
+    "name": "mcp-config-guard",
+    "description": "Statically audit MCP client configs and AI agent rule files for hardcoded secrets, unpinned packages, insecure HTTP endpoints, missing timeouts, and prompt injection."
+  },
   "mcp-dependency-drift-audit": {
     "name": "mcp-dependency-drift-audit",
     "description": "Statically audit MCP configs for mutable npm/npx package references before approval or CI, without executing discovered MCP servers."
@@ -7568,6 +7724,10 @@
   "mesh-memory": {
     "name": "mesh-memory",
     "description": "Self-hosted semantic memory for AI agents via MCP. Save worklogs, decisions, and notes, then recall them across sessions by meaning, not keyword. Postgres + pgvector with auto-tagging."
+  },
+  "messageformat2-variable-contract-testing": {
+    "name": "messageformat2-variable-contract-testing",
+    "description": "Use a pinned MessageFormat 2 formatter to verify caller variables, built-in plural selection, rendered text and diagnostics offline."
   },
   "meta-description-optimizer": {
     "name": "meta-description-optimizer",
@@ -7816,6 +7976,10 @@
   "moyu": {
     "name": "moyu",
     "description": ">"
+  },
+  "mqtt5-session-recovery-testing": {
+    "name": "mqtt5-session-recovery-testing",
+    "description": "Compare one saved MQTT 5 CONNACK with known pre-reconnect session state and expected project fixture delivery IDs."
   },
   "mtls-configuration": {
     "name": "mtls-configuration",
@@ -8461,6 +8625,10 @@
     "name": "opentelemetry",
     "description": "Instrument applications and infrastructure with OpenTelemetry for unified"
   },
+  "opentimelineio-edit-range-audit": {
+    "name": "opentimelineio-edit-range-audit",
+    "description": "Compare an OpenTimelineIO clip's requested source range with the available media using bounded exact rational-time evidence."
+  },
   "opentofu-migration": {
     "name": "opentofu-migration",
     "description": "Migrate from Terraform to OpenTofu with state compatibility, provider"
@@ -8745,6 +8913,10 @@
     "name": "phase-gated-debugging",
     "description": "Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root cause is confirmed. Prevents premature fix attempts."
   },
+  "photographing-software": {
+    "name": "photographing-software",
+    "description": "Create photographic software visuals by compositing real UI into device screens with a physical camera, realistic lighting, and readable detail."
+  },
   "photopea-embedded-editor": {
     "name": "photopea-embedded-editor",
     "description": "Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, layers, text, filters, and selected Photoshop-like scripting patterns."
@@ -8777,6 +8949,10 @@
     "name": "piloterr-mcp",
     "description": "Get structured JSON from 391 Piloterr scraping endpoints (Amazon, LinkedIn, Zillow, Crunchbase, Google...) through Piloterr's MCP server. Use when the user chooses Piloterr."
   },
+  "pinnfeed-pinnacle-odds": {
+    "name": "pinnfeed-pinnacle-odds",
+    "description": "Read Pinnacle prematch and live odds, no-vig fair prices, price drops and closing lines through the PinnFeed REST API or hosted MCP server. Use when the user chooses PinnFeed."
+  },
   "pipecat-friday-agent": {
     "name": "pipecat-friday-agent",
     "description": "Build a low-latency, Iron Man-inspired tactical voice assistant (F.R.I.D.A.Y.) using Pipecat, Gemini, and OpenAI."
@@ -8792,6 +8968,10 @@
   "pixeltable": {
     "name": "pixeltable",
     "description": "Build Pixeltable apps from a spec: multimodal RAG, media search, embeddings, pipelines, and tool-calling agents."
+  },
+  "pkg-config-static-link-closure-testing": {
+    "name": "pkg-config-static-link-closure-testing",
+    "description": "Check emitted public and static library flags and verify a separate consumer links against a package's declared private dependency closure."
   },
   "placecall": {
     "name": "placecall",
@@ -9289,6 +9469,10 @@
     "name": "pydantic-models-py",
     "description": "Create Pydantic models following the multi-model pattern for clean API contracts."
   },
+  "pyiceberg-schema-field-identity": {
+    "name": "pyiceberg-schema-field-identity",
+    "description": "Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verify renames against real reads across schema versions."
+  },
   "pypict-skill": {
     "name": "pypict-skill",
     "description": "Pairwise test generation"
@@ -9296,6 +9480,14 @@
   "pytest-skill": {
     "name": "pytest-skill",
     "description": "Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns. Use when user mentions \\\"pytest\\\", \\\"conftest\\\", \\\"@pytest.fixture\\\", \\\"@pytest.mark\\\", \\\"Python test\\\"."
+  },
+  "python-argparse-forwarded-options": {
+    "name": "python-argparse-forwarded-options",
+    "description": "Fix Python argparse wrappers that consume options meant for a child command. Verify option ownership and preserve the forwarded argument vector."
+  },
+  "python-csv-newline-preservation": {
+    "name": "python-csv-newline-preservation",
+    "description": "Fix extra blank rows and altered multiline fields in Python CSV files. Verify Windows newline handling with raw bytes and parsed records."
   },
   "python-development": {
     "name": "python-development",
@@ -9308,6 +9500,10 @@
   "python-fastapi-development": {
     "name": "python-fastapi-development",
     "description": "Python FastAPI backend development with async patterns, SQLAlchemy, Pydantic, authentication, and production API patterns."
+  },
+  "python-multiprocessing-queue-drain": {
+    "name": "python-multiprocessing-queue-drain",
+    "description": "Fix Python multiprocessing workers that hang at shutdown or lose queued results. Drain result queues while producers run and verify completion before joining."
   },
   "python-packaging": {
     "name": "python-packaging",
@@ -9329,9 +9525,17 @@
     "name": "python-pro",
     "description": "Master Python 3.12+ with modern features, async programming, performance optimization, and production-ready practices. Expert in the latest Python ecosystem including uv, ruff, pydantic, and FastAPI."
   },
+  "python-subprocess-pipe-capture": {
+    "name": "python-subprocess-pipe-capture",
+    "description": "Fix Python subprocess capture that stalls on full output pipes or loses diagnostics at a timeout. Drain both streams and reap the owned child."
+  },
   "python-testing-patterns": {
     "name": "python-testing-patterns",
     "description": "Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices."
+  },
+  "python-zip-resource-lifetimes": {
+    "name": "python-zip-resource-lifetimes",
+    "description": "Fix Python package resource paths that disappear after importlib.resources.as_file exits. Verify filesystem consumers against a real zip import."
   },
   "qiskit": {
     "name": "qiskit",
@@ -9689,6 +9893,10 @@
     "name": "resolving-merge-conflicts",
     "description": "Use when you need to resolve an in-progress git merge/rebase conflict."
   },
+  "responsive-table-scroll-boundaries": {
+    "name": "responsive-table-scroll-boundaries",
+    "description": "Fix wide data tables that make the whole page scroll sideways. Preserve key controls and verify local table scrolling at narrow viewport widths."
+  },
   "restosignals": {
     "name": "restosignals",
     "description": "Find US restaurants and bars before they open, as scored leads fused from liquor-license, food-permit and business-filing records, via the RestoSignals MCP server or REST API."
@@ -9837,6 +10045,18 @@
     "name": "rust-binary-record-byte-order",
     "description": "Decode fixed-width Rust binary records with the format's byte order. Diagnose bytemuck alignment errors and verify unaligned payloads and partial words."
   },
+  "rust-bufread-bounded-records": {
+    "name": "rust-bufread-bounded-records",
+    "description": "Bound newline-delimited Rust BufRead records before accumulation. Verify the exact byte limit, delimiter handling, EOF, and oversized-record policy."
+  },
+  "rust-bufwriter-finalization": {
+    "name": "rust-bufwriter-finalization",
+    "description": "Surface Rust BufWriter errors before reporting output success. Check explicit flush, recover buffered bytes, and keep writer completion separate from durability."
+  },
+  "rust-c-ffi-struct-layout-testing": {
+    "name": "rust-c-ffi-struct-layout-testing",
+    "description": "Compare independently measured C and repr(C) Rust struct size, alignment and named member offsets for one exact target."
+  },
   "rust-cargo-feature-unification": {
     "name": "rust-cargo-feature-unification",
     "description": "Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks."
@@ -9844,6 +10064,14 @@
   "rust-cargo-package-verification": {
     "name": "rust-cargo-package-verification",
     "description": "Use when a Rust crate builds in its checkout but cargo package fails, compile-time assets are missing, or a release must verify the actual crate archive."
+  },
+  "rust-cargo-patch-resolution": {
+    "name": "rust-cargo-patch-resolution",
+    "description": "Verify which Rust dependency Cargo selects after adding a patch. Reproduce lockfile retention and confirm the selected source with metadata and behavior."
+  },
+  "rust-child-stdin-eof": {
+    "name": "rust-child-stdin-eof",
+    "description": "Fix Rust child processes that wait for EOF after the parent takes ChildStdin. Close the owned write pipe and verify process exit and captured output."
   },
   "rust-clap-config-precedence": {
     "name": "rust-clap-config-precedence",
@@ -9864,6 +10092,10 @@
   "rust-file-lock-lifetime": {
     "name": "rust-file-lock-lifetime",
     "description": "Keep a Rust file lock alive for the protected operation. Verify a competing process sees contention until the lock owner releases it."
+  },
+  "rust-flate2-gzip-members": {
+    "name": "rust-flate2-gzip-members",
+    "description": "Diagnose truncated Rust gzip imports with flate2. Decode all concatenated members, verify later trailers, and keep following bytes when a gzip member is part of a larger format."
   },
   "rust-globset-path-separators": {
     "name": "rust-globset-path-separators",
@@ -9945,9 +10177,25 @@
     "name": "rust-tree-sitter-queries",
     "description": "Use when a native Tree-sitter query captures nested syntax unexpectedly, a grammar update breaks a pattern, or Rust capture offsets corrupt UTF-8 text."
   },
+  "rust-utf8-incremental-decoding": {
+    "name": "rust-utf8-incremental-decoding",
+    "description": "Decode Rust UTF-8 across byte chunks without corrupting split characters. Verify decoder state, malformed input, and unfinished sequences at EOF."
+  },
+  "rust-vectored-short-writes": {
+    "name": "rust-vectored-short-writes",
+    "description": "Repair Rust vectored writes that silently emit only part of a frame. Advance IoSlice buffers across short writes and handle interruption and zero progress."
+  },
   "rust-yrs-shared-map-identity": {
     "name": "rust-yrs-shared-map-identity",
     "description": "Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when designing shared map initialization."
+  },
+  "s3-multipart-checksum-audit": {
+    "name": "s3-multipart-checksum-audit",
+    "description": "Recompute S3 SHA-256 COMPOSITE checksum evidence using explicitly selected ordered local part bytes and canonical Base64 digests."
+  },
+  "s3-multipart-completion-manifest-audit": {
+    "name": "s3-multipart-completion-manifest-audit",
+    "description": "Compare one saved S3 multipart completion manifest against acknowledged part numbers, latest ETags and minimum nonfinal part sizes."
   },
   "saas-authorization": {
     "name": "saas-authorization",
@@ -10465,6 +10713,10 @@
     "name": "session-handoff",
     "description": "Use when context approaches capacity, before /clear or /compact, when switching tasks, or when ending a coding session: produces a structured handoff artifact for the next session."
   },
+  "session-reels": {
+    "name": "session-reels",
+    "description": "Turn selected local Claude Code sessions into a private swipeable reel feed with reviewed MP4 export."
+  },
   "setsuzei-japan-tax-savings": {
     "name": "setsuzei-japan-tax-savings",
     "description": "Estimate Japanese income and resident tax a freelancer can still save by year-end (furusato nozei, iDeCo, mutual aid, blue return), plus medical and life-insurance deductions and tax-return fields."
@@ -10484,6 +10736,10 @@
   "sfxmint": {
     "name": "sfxmint",
     "description": "Find and add free CC0 sound effects to an app, game or video by event, set or description over a keyless API or MCP; generate a missing sound with an API key."
+  },
+  "shacl-core-validation-regression-testing": {
+    "name": "shacl-core-validation-regression-testing",
+    "description": "Run pinned offline SHACL Core fixtures and assert exact focus nodes, paths and constraint components for selected RDF contract failures."
   },
   "shadcn": {
     "name": "shadcn",
@@ -11549,6 +11805,10 @@
     "name": "title-meta-length-counter",
     "description": "Title & Meta Length Counter. Use when working with title and/or meta description."
   },
+  "tivrin-job-search": {
+    "name": "tivrin-job-search",
+    "description": "Search live direct-employer roles and stated-pay benchmarks through Tivrin's public MCP server, then review a local resume against a selected job description."
+  },
   "tmux": {
     "name": "tmux",
     "description": "Expert tmux session, window, and pane management for terminal multiplexing, persistent remote workflows, and shell scripting automation."
@@ -11705,6 +11965,10 @@
     "name": "turn-this-into-a-thread",
     "description": "Turn a long idea, transcript, article or draft into a Twitter thread where every tweet stands alone. Use when someone asks for a thread or to break long writing into tweets."
   },
+  "tus-upload-offset-recovery-testing": {
+    "name": "tus-upload-offset-recovery-testing",
+    "description": "Replay saved tus 1.0.0 HEAD and PATCH evidence to verify offset readback, accepted chunks and stale-offset conflict preservation."
+  },
   "tutorial-engineer": {
     "name": "tutorial-engineer",
     "description": "Creates step-by-step tutorials and educational content from code. Transforms complex concepts into progressive learning experiences with hands-on examples."
@@ -11836,6 +12100,10 @@
   "understand-project-yylo": {
     "name": "understand-project-yylo",
     "description": "Inspect the current product architecture, dependencies, and validation"
+  },
+  "unicode-grapheme-limit-testing": {
+    "name": "unicode-grapheme-limit-testing",
+    "description": "Compare form and API character-limit decisions using extended grapheme clusters and a pinned Intl.Segmenter baseline."
   },
   "unified-ai-gateway": {
     "name": "unified-ai-gateway",
@@ -12664,6 +12932,10 @@
   "xlsx": {
     "name": "xlsx",
     "description": "Unless otherwise stated by the user or existing template"
+  },
+  "xlsx-formula-cache-verification": {
+    "name": "xlsx-formula-cache-verification",
+    "description": "Verify the cached results of XLSX formulas for readers that do not recalculate. Use when exported spreadsheets show stale values, zeros, or blanks."
   },
   "xlsx-official": {
     "name": "xlsx-official",
