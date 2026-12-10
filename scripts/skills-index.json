@@ -743,6 +743,10 @@
     "name": "antigravity-workflows",
     "description": "Use when asked to ship a SaaS MVP, audit application security, build an AI agent, run browser QA, or design a domain model with multiple skills and verified checkpoints."
   },
+  "antislop-prose-supreme": {
+    "name": "antislop-prose-supreme",
+    "description": "Polish Italian or English non-fiction prose without losing meaning: audit AI-slop patterns, build a falsifiable voice profile, run layered edits, and verify changes with a bundled bilingual audit script."
+  },
   "anywrite": {
     "name": "anywrite",
     "description": "Compiled CLI covering all 52 endpoints of the Anytype local API — objects, properties, tags, search, chat, files — one binary, no MCP server needed."
@@ -3074,6 +3078,10 @@
   "competitor-tracking": {
     "name": "competitor-tracking",
     "description": "Systematic competitor analysis for developer tools. Track features, pricing, positioning, content strategy, and community sentiment for direct and indirect competitors."
+  },
+  "compilative-thesis-supreme": {
+    "name": "compilative-thesis-supreme",
+    "description": "Plan, research, synthesize, draft, or review a compilative thesis, literature review, qualitative study, or theoretical thesis: source matrices, thematic synthesis, evidence-backed chapters, voice calibration, and defense preparation."
   },
   "compile-knowledge": {
     "name": "compile-knowledge",
@@ -7476,6 +7484,10 @@
   "mac-api-connection-diagnostics": {
     "name": "mac-api-connection-diagnostics",
     "description": "Diagnose an API or website connection failure from a Mac with Kilobat's read-only JSON probes before changing application code or network settings."
+  },
+  "mac-maintenance": {
+    "name": "mac-maintenance",
+    "description": "Find files and verified duplicates on macOS, diagnose disk growth, audit stale Git worktrees and temporary files, inspect startup and app leftovers, and restore approved Trash moves."
   },
   "mac-mini-llm-lab": {
     "name": "mac-mini-llm-lab",
