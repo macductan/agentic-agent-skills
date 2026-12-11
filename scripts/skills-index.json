@@ -43,6 +43,10 @@
     "name": "a4a",
     "description": "Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK."
   },
+  "a7s-analytics": {
+    "name": "a7s-analytics",
+    "description": "Install A7s (<2 KB web & AI analytics), migrate history from GA4/Plausible/Umami/Fathom/Matomo, or audit traffic, AI crawlers, GSC SEO radars, Cloudflare 4xx/5xx, and revenue via A7s MCP."
+  },
   "aas-compose-stack": {
     "name": "aas-compose-stack",
     "description": "Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence."
@@ -2559,6 +2563,10 @@
     "name": "cc-skill-strategic-compact",
     "description": "Prepare a verified checkpoint before condensing an agent conversation at a phase boundary. Use during long tasks when context is repetitive; preserves constraints, evidence, decisions and the next action."
   },
+  "ccc": {
+    "name": "ccc",
+    "description": "Semantic code search over the current repo with the ccc CLI: AST chunks, local or cloud embeddings, incremental index. Use for 'search the codebase', 'find code related to', 'update the index'."
+  },
   "cdk-patterns": {
     "name": "cdk-patterns",
     "description": "Common AWS CDK patterns and constructs for building cloud infrastructure with TypeScript, Python, or Java. Use when designing reusable CDK stacks and L3 constructs."
@@ -2747,6 +2755,10 @@
     "name": "clean-code-guard",
     "description": "Review generated or changed production code with Clean Code, SOLID, DRY, KISS, YAGNI, and LLM-specific failure-mode checks."
   },
+  "clearstream-sec-edgar-xbrl": {
+    "name": "clearstream-sec-edgar-xbrl",
+    "description": "Fetch SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider XML, XBRL ratios, red flags, and RAG chunks via ClearStream MCP or Apify REST API."
+  },
   "clerk-auth": {
     "name": "clerk-auth",
     "description": "Expert patterns for Clerk auth implementation, middleware,"
@@ -2858,6 +2870,10 @@
   "cockney": {
     "name": "cockney",
     "description": "Cheeky Cockney coding mode: terse replies, the smallest correct change, plain English for anything risky."
+  },
+  "cocomem": {
+    "name": "cocomem",
+    "description": "Search and read past coding-agent sessions (Claude Code, Codex, Gemini CLI, opencode, Cursor) on this machine with the cocomem CLI: earlier instructions, fixes, decisions and unfinished work."
   },
   "coda-automation": {
     "name": "coda-automation",
@@ -3766,6 +3782,10 @@
   "deja-history": {
     "name": "deja-history",
     "description": "Search this machine's past AI coding sessions across Claude Code, Codex, Cursor, Gemini CLI and thirty-nine other agents before editing, debugging, or denying something exists."
+  },
+  "deja-reflect": {
+    "name": "deja-reflect",
+    "description": "Run an end-of-session reflection with deja-vu: review recurring command friction and corrections, inspect active notes, and store confirmed durable project decisions via deja MCP or CLI."
   },
   "delegate-setup": {
     "name": "delegate-setup",
@@ -4799,6 +4819,10 @@
     "name": "fastapi-templates",
     "description": "Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new FastAPI applications or setting up backend API projects."
   },
+  "faster-whisper-karaoke-silence-cutter": {
+    "name": "faster-whisper-karaoke-silence-cutter",
+    "description": "Trim dead air (>0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke captions locally using faster-whisper (MIT) and FFmpeg."
+  },
   "favicon": {
     "name": "favicon",
     "description": "Generate favicons from a source image"
@@ -4806,6 +4830,10 @@
   "fda-483-readiness": {
     "name": "fda-483-readiness",
     "description": "Plan a voluntary FDA Form 483 response, estimate the 15-business-day FDA review window, and organize an evidence-based corrective action response."
+  },
+  "fda-crl-pai-cmc-readiness": {
+    "name": "fda-crl-pai-cmc-readiness",
+    "description": "Benchmark FDA Pre-Approval Inspection (PAI) and CMC rejection risks against 467 official openFDA NDA and BLA Complete Response Letters to prepare QA, CMC, and MSAT teams before filing."
   },
   "fda-food-safety-auditor": {
     "name": "fda-food-safety-auditor",
@@ -5809,6 +5837,10 @@
     "name": "guest-posting-opportunity-finder",
     "description": "Guest Posting Opportunity Finder. Use when working with topic, audience and optional prospect list."
   },
+  "gxp-validation-csa": {
+    "name": "gxp-validation-csa",
+    "description": "Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validation strategies with traceable testing requirements and audit-ready checklists."
+  },
   "handoff": {
     "name": "handoff",
     "description": "Compact the current conversation into a handoff document for another agent to pick up."
@@ -5880,6 +5912,10 @@
   "helpdesk-automation": {
     "name": "helpdesk-automation",
     "description": "Automate HelpDesk tasks via Rube MCP (Composio): list tickets, manage views, use canned responses, and configure custom fields. Always search tools first for current schemas."
+  },
+  "hermes-blind": {
+    "name": "hermes-blind",
+    "description": "Recover the original user request from a selected local Claude Code or Codex session log using Hermes Blind."
   },
   "hf-cli": {
     "name": "hf-cli",
@@ -7220,6 +7256,10 @@
   "linux-troubleshooting": {
     "name": "linux-troubleshooting",
     "description": "Linux system troubleshooting workflow for diagnosing and resolving system issues, performance problems, and service failures."
+  },
+  "little-canary": {
+    "name": "little-canary",
+    "description": "Screen inbound untrusted text with Little Canary and interpret routing decisions separately from behavioral coverage."
   },
   "liuguang-banlan-ui": {
     "name": "liuguang-banlan-ui",
@@ -9977,6 +10017,10 @@
     "name": "redteam-report-template",
     "description": "Client-facing red-team deliverable format"
   },
+  "reelcue": {
+    "name": "reelcue",
+    "description": "Score a video from a music reference: original score in that style, sound effects timed to on-screen actions, dialogue kept. Local Python and FFmpeg, no generation account. Use for 'score my video'."
+  },
   "reference-builder": {
     "name": "reference-builder",
     "description": "Creates exhaustive technical references and API documentation. Generates comprehensive parameter listings, configuration guides, and searchable reference materials."
@@ -10353,6 +10397,10 @@
     "name": "rust-sqlx-nullable-scalar-lookups",
     "description": "Preserve missing rows, SQL NULL, and concrete values in Rust SQLx scalar lookups. Trace nested Option through SQLite queries and test the caller's decisions."
   },
+  "rust-tokio-broadcast-lag": {
+    "name": "rust-tokio-broadcast-lag",
+    "description": "Recover a Tokio broadcast receiver after Lagged. Verify retained messages, resynchronize revisioned state, and avoid duplicate updates after a snapshot refresh."
+  },
   "rust-tokio-cancellation-safe-io": {
     "name": "rust-tokio-cancellation-safe-io",
     "description": "Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes."
@@ -10360,6 +10408,22 @@
   "rust-tokio-child-timeout-cleanup": {
     "name": "rust-tokio-child-timeout-cleanup",
     "description": "Clean up a Tokio child process after an elapsed wait. Preserve ownership, request termination, and verify exit with a local Windows fixture."
+  },
+  "rust-tokio-interval-missed-ticks": {
+    "name": "rust-tokio-interval-missed-ticks",
+    "description": "Choose and test Tokio interval behavior after missed ticks. Prevent unintended catch-up bursts and preserve the schedule required by the caller."
+  },
+  "rust-tokio-mpsc-send-cancellation": {
+    "name": "rust-tokio-mpsc-send-cancellation",
+    "description": "Keep an owned message when a Tokio mpsc send loses a select race. Reserve capacity first and verify retry and receiver closure behavior."
+  },
+  "rust-tokio-notify-waiter-registration": {
+    "name": "rust-tokio-notify-waiter-registration",
+    "description": "Prevent stranded Tokio Notify waiters in a multi-consumer queue. Register before checking state and verify coalesced notifications deterministically."
+  },
+  "rust-tokio-watch-updates": {
+    "name": "rust-tokio-watch-updates",
+    "description": "Fix Tokio watch receivers that apply a state twice or expect every update. Handle initial snapshots, mark the value actually read, and drain a final unseen value."
   },
   "rust-tower-service-readiness": {
     "name": "rust-tower-service-readiness",
@@ -12545,6 +12609,10 @@
     "name": "vector-index-tuning",
     "description": "Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector search infrastructure."
   },
+  "veida-image-studio": {
+    "name": "veida-image-studio",
+    "description": "Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoint for image generation and photo editing."
+  },
   "veille-mcp": {
     "name": "veille-mcp",
     "description": "Check emails, domains, phone numbers and IPs for fraud signals, and validate EU VAT numbers and IBANs, through Veille's MCP server. Use when the user chooses Veille."
@@ -13105,6 +13173,10 @@
     "name": "writing-skills",
     "description": "Use when creating, updating, or improving agent skills."
   },
+  "x-apikey": {
+    "name": "x-apikey",
+    "description": "Discover live models and pricing on x-apikey.com and call unified OpenAI-compatible LLMs, 4K image generation, embeddings, and XVoice Studio TTS via curl or Python SDK."
+  },
   "x-article-publisher-skill": {
     "name": "x-article-publisher-skill",
     "description": "Publish articles to X/Twitter"
@@ -13220,6 +13292,10 @@
   "yield-intelligence": {
     "name": "yield-intelligence",
     "description": "Passive income portfolio analysis — activate when user asks about dividend yields, Treasury rates, REIT income, monthly passive income goals, or portfolio yield optimization. Scans 4 asset classes, ranks by risk-adjusted return, and builds allocations targeting a specific monthly income."
+  },
+  "yir-media": {
+    "name": "yir-media",
+    "description": "Generate images, videos, audio and 3D models through the Yir API: one key for many models, quote first, submit once with an idempotency key, poll and download."
   },
   "youtube-automation": {
     "name": "youtube-automation",
