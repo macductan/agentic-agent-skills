@@ -23,9 +23,17 @@
     "name": "360-feedback-system",
     "description": "360 feedback register: reviewer, subject, review cycle, visibility, due date and score, as CSV, SQL, JSON Schema or Notion on request. Use for 360 reviews or peer feedback cycles."
   },
+  "3d-science-shorts": {
+    "name": "3d-science-shorts",
+    "description": "Create vertical science explainers with living stills or local procedural 3D, timed English narration and captions."
+  },
   "3d-web-experience": {
     "name": "3d-web-experience",
     "description": "Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, React Three Fiber or Spline; review assets, loading, controls, fallbacks and performance."
+  },
+  "60fps-animation": {
+    "name": "60fps-animation",
+    "description": "Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”."
   },
   "SPDD": {
     "name": "SPDD",
@@ -87,6 +95,10 @@
     "name": "accessibility-compliance-accessibility-audit",
     "description": "Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation."
   },
+  "accessible-animation": {
+    "name": "accessible-animation",
+    "description": "Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”."
+  },
   "accessible-list-reordering": {
     "name": "accessible-list-reordering",
     "description": "Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after each move."
@@ -143,6 +155,10 @@
     "name": "ad-creative",
     "description": "Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when generating headlines, descriptions, primary text, or large sets of ad variations for testing and performance optimization."
   },
+  "ad-creative-video": {
+    "name": "ad-creative-video",
+    "description": "Use for ad creative video requests such as “make a video ad”, “create an animated ad”."
+  },
   "add-app-clip": {
     "name": "add-app-clip",
     "description": "Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app."
@@ -178,6 +194,10 @@
   "aegisops-ai": {
     "name": "aegisops-ai",
     "description": "Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configured model."
+  },
+  "after-effects": {
+    "name": "after-effects",
+    "description": "Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”."
   },
   "agent-creator": {
     "name": "agent-creator",
@@ -370,6 +390,10 @@
   "ai-audiobook-narration": {
     "name": "ai-audiobook-narration",
     "description": "Install and use the official AI Audiobook Generator package, pinned by digest, for paid hosted work on the Beatra service."
+  },
+  "ai-behavior-trees-utility-ai": {
+    "name": "ai-behavior-trees-utility-ai",
+    "description": "Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring."
   },
   "ai-blog-intro-writer": {
     "name": "ai-blog-intro-writer",
@@ -575,6 +599,10 @@
     "name": "algorithmic-art",
     "description": "Algorithmic philosophies are computational aesthetic movements that are then expressed through code. Output .md files (philosophy), .html files (interactive viewer), and .js files (generative algorithms)."
   },
+  "alpha-cutout": {
+    "name": "alpha-cutout",
+    "description": "Turns an AI-generated (or filmed) clip of a character or product into a transparent, web-ready animation by shooting it on a flat chroma plate and keying it with per-frame plate measurement and edge unmixing."
+  },
   "alpha-vantage": {
     "name": "alpha-vantage",
     "description": "Access 20+ years of global financial data: equities, options, forex, crypto, commodities, economic indicators, and 50+ technical indicators."
@@ -691,9 +719,17 @@
     "name": "animated-github-profile",
     "description": "Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, and SMIL animations. Covers dark/light theme switching, swinging lanyard ID badges, tech orbits, local stat cards, and automated contribution graphs."
   },
+  "animated-infographic": {
+    "name": "animated-infographic",
+    "description": "Use for animated infographic requests such as “make an animated infographic”, “create an infographic video”."
+  },
   "animation-performance": {
     "name": "animation-performance",
     "description": "Diagnose dropped animation frames and choose properties, rendering paths, and profiling checks for smooth web motion."
+  },
+  "animation-principles": {
+    "name": "animation-principles",
+    "description": "Use for animation principles requests such as “make this animation feel natural”, “fix motion that feels stiff/floaty/cheap”."
   },
   "animation-vocabulary": {
     "name": "animation-vocabulary",
@@ -1027,6 +1063,10 @@
     "name": "asana-automation",
     "description": "Automate Asana tasks via Rube MCP (Composio): tasks, projects, sections, teams, workspaces. Always search tools first for current schemas."
   },
+  "ascii-animation": {
+    "name": "ascii-animation",
+    "description": "Use for ascii animation requests such as “make an ASCII animation”, “build a terminal/CLI intro or loader”."
+  },
   "asin-mcp": {
     "name": "asin-mcp",
     "description": "Find Amazon ASINs, read current offers and price history, and manage a price watchlist with target-price alerts through Asin's MCP server. Use when the user chooses Asin."
@@ -1111,9 +1151,17 @@
     "name": "attendance",
     "description": "Daily attendance register: check-in and check-out, hours worked, work mode, late minutes, leave and regularisation flags, as CSV, SQL, JSON Schema or Notion on request. Use for payroll input."
   },
+  "audio-design": {
+    "name": "audio-design",
+    "description": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings."
+  },
   "audio-transcriber": {
     "name": "audio-transcriber",
     "description": "Transform audio recordings into professional Markdown documentation with intelligent summaries using LLM integration"
+  },
+  "audiogram": {
+    "name": "audiogram",
+    "description": "Use for audiogram requests such as “make an audiogram”, “turn a podcast into a video”."
   },
   "audit-agent-run-evidence": {
     "name": "audit-agent-run-evidence",
@@ -1935,6 +1983,10 @@
     "name": "beachhead-segment",
     "description": "Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, winnable share and referrals."
   },
+  "beat-sync-editing": {
+    "name": "beat-sync-editing",
+    "description": "Use for beat sync editing requests such as “cut to the beat”, “fix the pacing”."
+  },
   "beatra": {
     "name": "beatra",
     "description": "Install and use the official AI Media Generator package, pinned by digest, for paid hosted work on the Beatra service."
@@ -1983,6 +2035,10 @@
     "name": "better-writing",
     "description": "Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next."
   },
+  "bevy-ecs": {
+    "name": "bevy-ecs",
+    "description": "Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless tests."
+  },
   "bevy-ecs-expert": {
     "name": "bevy-ecs-expert",
     "description": "Master Bevy's Entity Component System (ECS) in Rust, covering Systems, Queries, Resources, and parallel scheduling."
@@ -2022,6 +2078,386 @@
   "bitbucket-automation": {
     "name": "bitbucket-automation",
     "description": "Automate Bitbucket repositories, pull requests, branches, issues, and workspace management via Rube MCP (Composio). Always search tools first for current schemas."
+  },
+  "blender-analog-found-footage-horror": {
+    "name": "blender-analog-found-footage-horror",
+    "description": "Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing."
+  },
+  "blender-animation": {
+    "name": "blender-animation",
+    "description": "Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP."
+  },
+  "blender-anime-style": {
+    "name": "blender-anime-style",
+    "description": "Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime proportion language."
+  },
+  "blender-apocalypse-worlds": {
+    "name": "blender-apocalypse-worlds",
+    "description": "Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien invasion, post-human, dystopian, and utopian contrast sets."
+  },
+  "blender-archviz": {
+    "name": "blender-archviz",
+    "description": "Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composition, PBR materials, and still/animation delivery via MCP."
+  },
+  "blender-asset-optimization": {
+    "name": "blender-asset-optimization",
+    "description": "Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance. Use before export on all production assets via MCP."
+  },
+  "blender-biome-worlds": {
+    "name": "blender-biome-worlds",
+    "description": "Biome and setting art direction for Blender covering underwater, desert, arctic, jungle, underground, and floating-island environments."
+  },
+  "blender-body-horror-style": {
+    "name": "blender-body-horror-style",
+    "description": "Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling."
+  },
+  "blender-brutalist-mood": {
+    "name": "blender-brutalist-mood",
+    "description": "Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete, monumental scale, and austere composition."
+  },
+  "blender-camera-cinematography": {
+    "name": "blender-camera-cinematography",
+    "description": "Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP."
+  },
+  "blender-cartoon-style": {
+    "name": "blender-cartoon-style",
+    "description": "Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silhouettes for games and animation."
+  },
+  "blender-character-archetypes": {
+    "name": "blender-character-archetypes",
+    "description": "Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knight, assassin, detective), and body types (mecha, android, chibi, etc.)."
+  },
+  "blender-character-artist": {
+    "name": "blender-character-artist",
+    "description": "AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. Use for game characters, facial expressions, and production character assets in Blender via MCP."
+  },
+  "blender-chibi-style": {
+    "name": "blender-chibi-style",
+    "description": "Chibi and SD proportion art direction for Blender characters with oversized heads, simplified anatomy, and cute silhouette rules."
+  },
+  "blender-cloth-sim": {
+    "name": "blender-cloth-sim",
+    "description": "Garment blockout, cloth simulation, pin groups, and bake to shape keys or caches for characters and props in Blender via MCP."
+  },
+  "blender-collision-proxy": {
+    "name": "blender-collision-proxy",
+    "description": "Collision proxy authoring for games including UCX/UHX naming, convex hulls, capsules, and simple collider meshes in Blender via MCP."
+  },
+  "blender-comic-book-style": {
+    "name": "blender-comic-book-style",
+    "description": "Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and high-contrast framing."
+  },
+  "blender-compositing": {
+    "name": "blender-compositing",
+    "description": "Blender compositor workflows for beauty stacks, render passes, color grade, glare, and delivery outputs via MCP."
+  },
+  "blender-cosmic-eldritch-horror": {
+    "name": "blender-cosmic-eldritch-horror",
+    "description": "Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossible scale, and incomprehensible forms."
+  },
+  "blender-cozy-wholesome-mood": {
+    "name": "blender-cozy-wholesome-mood",
+    "description": "Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes."
+  },
+  "blender-creature-artist": {
+    "name": "blender-creature-artist",
+    "description": "AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement. Use for creature blockouts, muscle flow, bone structure, and animation-ready creature assets in Blender via MCP."
+  },
+  "blender-dark-gritty-mood": {
+    "name": "blender-dark-gritty-mood",
+    "description": "Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender."
+  },
+  "blender-director": {
+    "name": "blender-director",
+    "description": "Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disciplines, or matching a reference photo/concept art."
+  },
+  "blender-dream-surreal-mood": {
+    "name": "blender-dream-surreal-mood",
+    "description": "Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood direction for Blender scenes."
+  },
+  "blender-dream-weirdcore-style": {
+    "name": "blender-dream-weirdcore-style",
+    "description": "Dreamcore, weirdcore, and traumacore-inspired art direction for Blender with nostalgic wrongness, liminal nostalgia, and surreal childhood spaces."
+  },
+  "blender-environment-artist": {
+    "name": "blender-environment-artist",
+    "description": "AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene composition. Use for game-optimized environments, storytelling through space, and modular asset pipelines in Blender via MCP."
+  },
+  "blender-export-pipeline": {
+    "name": "blender-export-pipeline",
+    "description": "Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MCP."
+  },
+  "blender-fantasy-worlds": {
+    "name": "blender-fantasy-worlds",
+    "description": "Fantasy world-building art direction for Blender covering medieval, high fantasy, dark fantasy, and urban fantasy asset language."
+  },
+  "blender-folk-horror-style": {
+    "name": "blender-folk-horror-style",
+    "description": "Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and community-wrongness storytelling."
+  },
+  "blender-frutiger-aero-style": {
+    "name": "blender-frutiger-aero-style",
+    "description": "Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism."
+  },
+  "blender-genre-action-combat": {
+    "name": "blender-genre-action-combat",
+    "description": "Art direction for action, hack-and-slash, beat 'em up, and fighting-game readable combat spaces and prop language in Blender."
+  },
+  "blender-genre-card-party-idle": {
+    "name": "blender-genre-card-party-idle",
+    "description": "Art direction for card games, deck builders, party games, idle/incremental, educational, and rhythm game presentational spaces in Blender."
+  },
+  "blender-genre-metroidvania-roguelike": {
+    "name": "blender-genre-metroidvania-roguelike",
+    "description": "Art direction for metroidvania, roguelike, and roguelite games in Blender with biome gates, room modules, and run-readable props."
+  },
+  "blender-genre-narrative-vn": {
+    "name": "blender-genre-narrative-vn",
+    "description": "Art direction for visual novel, interactive movie, walking simulator, and story-driven presentation spaces in Blender."
+  },
+  "blender-genre-open-world-sandbox": {
+    "name": "blender-genre-open-world-sandbox",
+    "description": "Art direction for open world and sandbox games in Blender with biome landmarks, traversable scale, and discovery props."
+  },
+  "blender-genre-puzzle-platformer": {
+    "name": "blender-genre-puzzle-platformer",
+    "description": "Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, and clear hazard language."
+  },
+  "blender-genre-racing-sports": {
+    "name": "blender-genre-racing-sports",
+    "description": "Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-speed readability."
+  },
+  "blender-genre-rpg": {
+    "name": "blender-genre-rpg",
+    "description": "Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blender including loot rarity reads and region identity."
+  },
+  "blender-genre-shooter": {
+    "name": "blender-genre-shooter",
+    "description": "Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender with sightline and cover language."
+  },
+  "blender-genre-soulslike": {
+    "name": "blender-genre-soulslike",
+    "description": "Art direction for soulslike games in Blender with monumental melancholy spaces, fog gates, bonfire landmarks, and lethal readability."
+  },
+  "blender-genre-stealth": {
+    "name": "blender-genre-stealth",
+    "description": "Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials."
+  },
+  "blender-genre-strategy-sim": {
+    "name": "blender-genre-strategy-sim",
+    "description": "Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender."
+  },
+  "blender-genre-survival": {
+    "name": "blender-genre-survival",
+    "description": "Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props, crafting readability, and tension routes."
+  },
+  "blender-geometry-nodes": {
+    "name": "blender-geometry-nodes",
+    "description": "Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable node groups. Use for procedural asset generation and instancing pipelines via MCP."
+  },
+  "blender-godot-export": {
+    "name": "blender-godot-export",
+    "description": "Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and collision shapes via MCP."
+  },
+  "blender-hair-groom": {
+    "name": "blender-hair-groom",
+    "description": "Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card workflows. Use for characters, creatures, and real-time hair cards via MCP."
+  },
+  "blender-hand-painted-style": {
+    "name": "blender-hand-painted-style",
+    "description": "Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restraint."
+  },
+  "blender-hard-surface": {
+    "name": "blender-hard-surface",
+    "description": "AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechanical props. Use for boolean/bevel workflows, panel lines, greebles, chamfers, and manufacturing-accurate surfaces in Blender via MCP."
+  },
+  "blender-hd-2d-style": {
+    "name": "blender-hd-2d-style",
+    "description": "HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and theatrical lighting."
+  },
+  "blender-historical-worlds": {
+    "name": "blender-historical-worlds",
+    "description": "Historical and period world art direction for Blender including Western, pirate, samurai/ninja, Viking, ancient Egypt/Greece/Rome, Victorian, modern, and military eras."
+  },
+  "blender-horror-style": {
+    "name": "blender-horror-style",
+    "description": "Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, and Iron Lung. Use for sparse industrial environments, analog aesthetics, and tension-driven lighting."
+  },
+  "blender-indie-horror-aesthetics": {
+    "name": "blender-indie-horror-aesthetics",
+    "description": "Indie horror aesthetic pack for Blender covering Silent Hill, Fear to Fathom, Puppet Combo, corporate horror, cabin/forest/hospital horror, and related looks."
+  },
+  "blender-isometric-style": {
+    "name": "blender-isometric-style",
+    "description": "Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera setup, readable silhouettes, and tile asset rules."
+  },
+  "blender-lighting": {
+    "name": "blender-lighting",
+    "description": "Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination. Use for look development and scene atmosphere via MCP."
+  },
+  "blender-liminal-space-style": {
+    "name": "blender-liminal-space-style",
+    "description": "Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong familiarity, and endless repetition."
+  },
+  "blender-lod-pipeline": {
+    "name": "blender-lod-pipeline",
+    "description": "Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via MCP."
+  },
+  "blender-lookdev": {
+    "name": "blender-lookdev",
+    "description": "Look development loop for Blender assets combining materials, lighting, camera, and screenshot comparison until shading reads correctly via MCP."
+  },
+  "blender-lowpoly-style": {
+    "name": "blender-lowpoly-style",
+    "description": "Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom. Use for readable silhouettes, minimal polygons, simple materials, and strong atmosphere."
+  },
+  "blender-manga-style": {
+    "name": "blender-manga-style",
+    "description": "Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screentone feel, and manga panel staging."
+  },
+  "blender-mascot-puppet-horror": {
+    "name": "blender-mascot-puppet-horror",
+    "description": "Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance."
+  },
+  "blender-materials": {
+    "name": "blender-materials",
+    "description": "Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production shading in Blender via MCP."
+  },
+  "blender-meshy-3d": {
+    "name": "blender-meshy-3d",
+    "description": "Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for Meshy, text-to-3D, image-to-3D, multi-image-to-3D, and Meshy retexture."
+  },
+  "blender-minimalist-style": {
+    "name": "blender-minimalist-style",
+    "description": "Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and negative space."
+  },
+  "blender-modeler": {
+    "name": "blender-modeler",
+    "description": "Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. Use for general 3D modeling, blockouts, cleanup, non-destructive workflows, and scene structure in Blender via MCP."
+  },
+  "blender-neon-retrofuturism": {
+    "name": "blender-neon-retrofuturism",
+    "description": "Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk palettes."
+  },
+  "blender-noir-style": {
+    "name": "blender-noir-style",
+    "description": "Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading."
+  },
+  "blender-painterly-style": {
+    "name": "blender-painterly-style",
+    "description": "Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pigment texture, and illustrative lighting."
+  },
+  "blender-physics-sim": {
+    "name": "blender-physics-sim",
+    "description": "Rigid body, soft body, and destruction setups in Blender including constraints, cell fracture debris, and baked caches via MCP."
+  },
+  "blender-pixel-art-style": {
+    "name": "blender-pixel-art-style",
+    "description": "Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-res textures, or HD-2D-adjacent pixel reads."
+  },
+  "blender-procedural-modeling": {
+    "name": "blender-procedural-modeling",
+    "description": "Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-fi panels using Geometry Nodes and modifier-based workflows in Blender via MCP."
+  },
+  "blender-prop-artist": {
+    "name": "blender-prop-artist",
+    "description": "Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable game props. Use when hard-surface is too sci-fi/mechanical and the asset is a grounded prop."
+  },
+  "blender-psx-horror-style": {
+    "name": "blender-psx-horror-style",
+    "description": "PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and psychological horror staging for Blender assets."
+  },
+  "blender-qa-review": {
+    "name": "blender-qa-review",
+    "description": "Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP."
+  },
+  "blender-realistic-style": {
+    "name": "blender-realistic-style",
+    "description": "Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows, PBR accuracy, and scan optimization. Use for cinematic and AAA game realism."
+  },
+  "blender-rendering": {
+    "name": "blender-rendering",
+    "description": "Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization. Use for final output and look validation via MCP."
+  },
+  "blender-retopology": {
+    "name": "blender-retopology",
+    "description": "Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and efficient polygon flow. Use after sculpting or high-poly modeling before rigging and UV work in Blender via MCP."
+  },
+  "blender-retro-16bit-style": {
+    "name": "blender-retro-16bit-style",
+    "description": "Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sprite-like clarity."
+  },
+  "blender-retro-8bit-style": {
+    "name": "blender-retro-8bit-style",
+    "description": "Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constraints."
+  },
+  "blender-rigging": {
+    "name": "blender-rigging",
+    "description": "Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and drivers. Use before animation on deforming assets via MCP."
+  },
+  "blender-scene-assembly": {
+    "name": "blender-scene-assembly",
+    "description": "Large scene layout in Blender with collections, linking, overrides, streaming-friendly organization, and set assembly via MCP."
+  },
+  "blender-sci-fi-punk-worlds": {
+    "name": "blender-sci-fi-punk-worlds",
+    "description": "Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, dieselpunk, atompunk, solarpunk, biopunk, and clockpunk."
+  },
+  "blender-sculpting": {
+    "name": "blender-sculpting",
+    "description": "Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use when high-frequency surface detail is needed before retopology in Blender via MCP."
+  },
+  "blender-set-dressing": {
+    "name": "blender-set-dressing",
+    "description": "Set dressing and environmental storytelling placement for interiors and exteriors using prop density, narrative clusters, and readability rules via MCP."
+  },
+  "blender-stop-motion-craft-style": {
+    "name": "blender-stop-motion-craft-style",
+    "description": "Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues."
+  },
+  "blender-stylized-style": {
+    "name": "blender-stylized-style",
+    "description": "Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use for non-photorealistic game and animation projects."
+  },
+  "blender-texture-workflow": {
+    "name": "blender-texture-workflow",
+    "description": "Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization. Use for game-ready texture pipelines in Blender via MCP."
+  },
+  "blender-unity-export": {
+    "name": "blender-unity-export",
+    "description": "Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision import via MCP."
+  },
+  "blender-unreal-export": {
+    "name": "blender-unreal-export",
+    "description": "Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP."
+  },
+  "blender-uv-workflow": {
+    "name": "blender-uv-workflow",
+    "description": "Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts. Use when preparing meshes for texturing and engine export in Blender via MCP."
+  },
+  "blender-vector-style": {
+    "name": "blender-vector-style",
+    "description": "Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clarity."
+  },
+  "blender-vegetation-artist": {
+    "name": "blender-vegetation-artist",
+    "description": "Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and game-friendly leaf atlases via MCP."
+  },
+  "blender-vehicle-artist": {
+    "name": "blender-vehicle-artist",
+    "description": "Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with proportion, panel flow, and game LOD awareness in Blender via MCP."
+  },
+  "blender-vfx-fx": {
+    "name": "blender-vfx-fx",
+    "description": "Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP."
+  },
+  "blender-visual-console-eras": {
+    "name": "blender-visual-console-eras",
+    "description": "Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain presentation."
+  },
+  "blender-voxel-style": {
+    "name": "blender-voxel-style",
+    "description": "Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets."
   },
   "blitz-copy": {
     "name": "blitz-copy",
@@ -2250,6 +2686,10 @@
   "brand-kit-print-collateral": {
     "name": "brand-kit-print-collateral",
     "description": "Print collateral spec: item, finished/trim size and artwork size including bleed, bleed, colour mode, stock and GSM, finish, safe margin, print method, quantity and unit cost. Use for cards and letterhead."
+  },
+  "brand-motion-guidelines": {
+    "name": "brand-motion-guidelines",
+    "description": "Use for brand motion guidelines requests such as “write motion guidelines”, “create a brand motion system”."
   },
   "brand-perception-psychologist": {
     "name": "brand-perception-psychologist",
@@ -2491,6 +2931,10 @@
     "name": "calibrate-first",
     "description": "Measure a dataset's detection floor before reading any trading-signal result, pre-register every test, and report too-small-to-see as UNDECIDABLE, not 'no effect'."
   },
+  "camera-systems": {
+    "name": "camera-systems",
+    "description": "Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen."
+  },
   "candidate-talent-pool": {
     "name": "candidate-talent-pool",
     "description": "Candidate and prospect pool: contact details, experience, skills, consent status and date, referral source and last contact. Use for talent pipelines and re-engagement."
@@ -2515,6 +2959,10 @@
     "name": "capacity-workload-planner",
     "description": "Weekly capacity and workload register: available and allocated hours, utilisation percentage, over-allocation check and leave days. Use for resource planning."
   },
+  "caption-animation": {
+    "name": "caption-animation",
+    "description": "Use for caption animation requests such as “add animated captions”, “make TikTok captions”."
+  },
   "capturekit-mcp": {
     "name": "capturekit-mcp",
     "description": "Take page screenshots or PDFs, extract page content, metadata and links, or get a page summary through CaptureKit's MCP server. Use when the user chooses CaptureKit."
@@ -2522,6 +2970,10 @@
   "carbonmark-carbon-retirement": {
     "name": "carbonmark-carbon-retirement",
     "description": "Price and retire verified carbon credits on Base through Carbonmark's x402 API. Use when a user asks to offset emissions or buy and retire carbon credits."
+  },
+  "card-game": {
+    "name": "card-game",
+    "description": "Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and seeded shuffles."
   },
   "career-ops": {
     "name": "career-ops",
@@ -2594,6 +3046,10 @@
   "changelog-updates": {
     "name": "changelog-updates",
     "description": "Create release notes and product updates that developers actually read and care about. This skill covers changelog formatting, versioning communication, breaking change announcements, deprecation notices, and building anticipation for new features."
+  },
+  "chart-animation": {
+    "name": "chart-animation",
+    "description": "Use for chart animation requests such as “make a bar chart race”, “turn a CSV into a video”."
   },
   "chartquery-mcp": {
     "name": "chartquery-mcp",
@@ -2774,6 +3230,10 @@
   "clickup-automation": {
     "name": "clickup-automation",
     "description": "Automate ClickUp project management including tasks, spaces, folders, lists, comments, and team operations via Rube MCP (Composio). Always search tools first for current schemas."
+  },
+  "client-revisions": {
+    "name": "client-revisions",
+    "description": "Use for client revisions requests such as “stop scope creep”, “limit revision rounds”."
   },
   "client-secret-exposure-audit": {
     "name": "client-secret-exposure-audit",
@@ -2967,6 +3427,10 @@
     "name": "code-simplifier",
     "description": "Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Use when asked to \"simplify code\", \"clean up code\", \"refactor for clarity\", \"improve readability\", or review recently modified code for elegance. Focuses on project-specific best practices."
   },
+  "code-to-video-cpp": {
+    "name": "code-to-video-cpp",
+    "description": "Find a C++ 3D Styles recipe or working example. Direct, animate, render and review original C++ films, including performance, camera, lighting, sound and shot revisions."
+  },
   "codebase-audit-pre-push": {
     "name": "codebase-audit-pre-push",
     "description": "Deep audit before GitHub push: removes junk files, dead code, security holes, and optimization issues. Checks every file line-by-line for production readiness."
@@ -3030,6 +3494,10 @@
   "cold-email": {
     "name": "cold-email",
     "description": "Write B2B cold emails and follow-up sequences that earn replies. Use when creating outbound prospecting emails, SDR outreach, personalized opening lines, subject lines, CTAs, and multi-touch follow-up sequences."
+  },
+  "color-motion": {
+    "name": "color-motion",
+    "description": "Use for color motion requests such as “build a color palette for a motion piece”, “make a gradient background”."
   },
   "comfyui-gateway": {
     "name": "comfyui-gateway",
@@ -3335,6 +3803,10 @@
     "name": "cost-optimization",
     "description": "Strategies and patterns for optimizing cloud costs across AWS, Azure, and GCP."
   },
+  "countdown-video": {
+    "name": "countdown-video",
+    "description": "Render an accurate countdown video with a frame-based clock, readable digits and a clear final beat."
+  },
   "coupler-marketing-analytics": {
     "name": "coupler-marketing-analytics",
     "description": "Analyze cross-channel marketing performance from live Coupler.io data through its hosted MCP server: channel and campaign comparison, ROI, anomalies and budget insights."
@@ -3371,6 +3843,10 @@
     "name": "create-design-md",
     "description": "Create or update DESIGN.md from an existing product repository or public site, grounding design tokens and guidance in observed evidence."
   },
+  "create-game-assets": {
+    "name": "create-game-assets",
+    "description": "Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records."
+  },
   "create-issue-gate": {
     "name": "create-issue-gate",
     "description": "Use when starting a new implementation task and an issue must be created with strict acceptance criteria gating before execution."
@@ -3378,6 +3854,10 @@
   "create-pr": {
     "name": "create-pr",
     "description": "Alias for pr-writer. Use when users explicitly ask for \"create-pr\" or reference the legacy skill name. Redirects to the canonical PR writing workflow."
+  },
+  "creative-brief": {
+    "name": "creative-brief",
+    "description": "Use for creative brief requests such as “write a creative brief”, “build a motion brief”."
   },
   "creative-psychology-hooks": {
     "name": "creative-psychology-hooks",
@@ -3502,6 +3982,10 @@
   "cursor-delegate": {
     "name": "cursor-delegate",
     "description": "Delegate coding tasks to the Cursor Agent CLI (`cursor-agent`) only when"
+  },
+  "cursor-rig": {
+    "name": "cursor-rig",
+    "description": "Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like one continuous painting that moves, without a 3D model or face tracking."
   },
   "customer-journey": {
     "name": "customer-journey",
@@ -3779,6 +4263,10 @@
     "name": "define-my-content-pillars",
     "description": "Find the three to five subjects someone can post about repeatedly, from what they have published and know first-hand. Use when someone asks what to post about or has run out of ideas."
   },
+  "defold-core": {
+    "name": "defold-core",
+    "description": "Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds."
+  },
   "defuddle": {
     "name": "defuddle",
     "description": "Extract clean markdown content from web pages using Defuddle CLI, removing clutter and navigation to save tokens. Use instead of WebFetch when the user provides a URL to read or analyze, for online documentation, articles, blog posts, or any standard web page."
@@ -4047,6 +4535,10 @@
     "name": "diagnosing-bugs",
     "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow."
   },
+  "diagram-animation": {
+    "name": "diagram-animation",
+    "description": "Use for diagram animation requests such as “animate this diagram”, “build a flowchart that reveals step by step”."
+  },
   "diagram-generator": {
     "name": "diagram-generator",
     "description": "Generate, refine, validate, and render diagrams from natural language, notes, code, schemas, or existing diagram sources: flowcharts, swimlanes, attack-path graphs, data-flow diagrams, architecture, and state machines."
@@ -4054,6 +4546,10 @@
   "dialectic-citation-guard": {
     "name": "dialectic-citation-guard",
     "description": "Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line numbers and sycophancy."
+  },
+  "dialogue-systems": {
+    "name": "dialogue-systems",
+    "description": "Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines, choices, conditions, variables and localization IDs."
   },
   "diary": {
     "name": "diary",
@@ -4358,6 +4854,10 @@
   "eas-workflows": {
     "name": "eas-workflows",
     "description": "Use when writing or reviewing Expo EAS workflow YAML: inspect current schema and job syntax, validate configuration, and separate draft edits from launching builds or submissions."
+  },
+  "ebitengine-game": {
+    "name": "ebitengine-game",
+    "description": "Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WASM or mobile builds."
   },
   "ebpf-observability": {
     "name": "ebpf-observability",
@@ -4702,6 +5202,14 @@
   "explain-like-socrates": {
     "name": "explain-like-socrates",
     "description": ">"
+  },
+  "explainer-video": {
+    "name": "explainer-video",
+    "description": "Use for explainer video requests such as “make an explainer video”, “a 30-second explainer”."
+  },
+  "exploded-view": {
+    "name": "exploded-view",
+    "description": "Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven by a slider or scroll, x-ray shells, a section cut through the casing."
   },
   "expo-animation": {
     "name": "expo-animation",
@@ -5155,6 +5663,14 @@
     "name": "fp-types-ref",
     "description": "Quick reference for fp-ts types. Use when user asks which type to use, needs Option/Either/Task decision help, or wants fp-ts imports."
   },
+  "fps-shooter": {
+    "name": "fps-shooter",
+    "description": "Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits."
+  },
+  "frame-capture": {
+    "name": "frame-capture",
+    "description": "Records any web page (three.js, WebGL, canvas, GSAP, CSS animation, scroll-driven video) to a perfectly smooth 60 fps MP4 by running the page on a virtual clock, one exact frame at a time."
+  },
   "framework-migration-code-migrate": {
     "name": "framework-migration-code-migrate",
     "description": "You are a code migration expert specializing in transitioning codebases between frameworks, languages, versions, and platforms. Generate comprehensive migration plans, automated migration scripts, and"
@@ -5271,9 +5787,37 @@
     "name": "fxmacrodata",
     "description": "Query FXMacroData for official-source macro indicators, release calendars, central-bank policy rates, FX rates and CFTC positioning across 22 currencies."
   },
+  "game-ai": {
+    "name": "game-ai",
+    "description": "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding."
+  },
   "game-development": {
     "name": "game-development",
     "description": ">-"
+  },
+  "game-docs": {
+    "name": "game-docs",
+    "description": "Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and status checker."
+  },
+  "game-feel": {
+    "name": "game-feel",
+    "description": "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback."
+  },
+  "game-jam": {
+    "name": "game-jam",
+    "description": "Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list and checks the build before submitting."
+  },
+  "game-ui-ux": {
+    "name": "game-ui-ux",
+    "description": "Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility minimums."
+  },
+  "gamedev-performance-optimization": {
+    "name": "gamedev-performance-optimization",
+    "description": "Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spikes)."
+  },
+  "gamedev-router": {
+    "name": "gamedev-router",
+    "description": "Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.js, Defold, LÖVE, pygame, Roblox) and the task, then reads the chosen skill."
   },
   "gamification-engine": {
     "name": "gamification-engine",
@@ -5367,6 +5911,10 @@
   "generate-nanobanana": {
     "name": "generate-nanobanana",
     "description": "Generate and edit images/video with Google's Gemini media models (Nano Banana 2/Pro, Gemini Omni Flash), with cost-approval gates, reference-image support, and a prompt/output log per call."
+  },
+  "generative-illustration": {
+    "name": "generative-illustration",
+    "description": "Animate an original illustration with procedural shapes and layered motion while keeping its composition legible."
   },
   "geo-audit": {
     "name": "geo-audit",
@@ -5733,13 +6281,85 @@
     "name": "goal-loop",
     "description": "Draft and explain persistent goal-loop prompts for long-running agent work with clear stop conditions."
   },
+  "godogen-asset-gen": {
+    "name": "godogen-asset-gen",
+    "description": "Generate assets for a game, a video or any other project: images, transparent sprites and animated GIF sprites (GPT-Image-2.6, batched at half price), textured GLB models, rigged humanoids with generated moves."
+  },
+  "godogen-engine-guide": {
+    "name": "godogen-engine-guide",
+    "description": "Building on Godot 4 (C# or GDScript), Bevy, Babylon.js, three.js or HTML: which to choose, installing its toolchain, the project sketch, build commands, headless capture to screenshots and video, and the traps that fail silently."
+  },
+  "godot-2d-movement": {
+    "name": "godot-2d-movement",
+    "description": "Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test."
+  },
+  "godot-3d-essentials": {
+    "name": "godot-3d-essentials",
+    "description": "Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check."
+  },
   "godot-4-migration": {
     "name": "godot-4-migration",
     "description": "Specialized guide for migrating Godot 3.x projects to Godot 4 (GDScript 2.0), covering syntax changes, Tweens, and exports."
   },
+  "godot-animation": {
+    "name": "godot-animation",
+    "description": "Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, with a headless state test."
+  },
+  "godot-audio": {
+    "name": "godot-audio",
+    "description": "Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, looping imports and playback position for beat sync."
+  },
+  "godot-csharp": {
+    "name": "godot-csharp",
+    "description": "C# and .NET in Godot 4.7: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C# events, the .csproj and calling GDScript."
+  },
+  "godot-export": {
+    "name": "godot-export",
+    "description": "Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers."
+  },
+  "godot-gdscript": {
+    "name": "godot-gdscript",
+    "description": "GDScript 2.0 for Godot 4.7: static typing, @export and @onready, await and coroutines, and porting 3.x code."
+  },
+  "godot-gdscript-headless-testing": {
+    "name": "godot-gdscript-headless-testing",
+    "description": "Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so CI can gate merges."
+  },
   "godot-gdscript-patterns": {
     "name": "godot-gdscript-patterns",
     "description": "Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot games, implementing game systems, or learning GDScript best practices."
+  },
+  "godot-multiplayer": {
+    "name": "godot-multiplayer",
+    "description": "Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a two-instance headless test."
+  },
+  "godot-nodes-scenes": {
+    "name": "godot-nodes-scenes",
+    "description": "Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths and uids."
+  },
+  "godot-physics": {
+    "name": "godot-physics",
+    "description": "Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D default since 4.6)."
+  },
+  "godot-resources": {
+    "name": "godot-resources",
+    "description": "Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs duplicate_deep(), uids and threaded loading."
+  },
+  "godot-shaders": {
+    "name": "godot-shaders",
+    "description": "Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial wiring, a headless compile check and 3.x porting."
+  },
+  "godot-signals-groups": {
+    "name": "godot-signals-groups",
+    "description": "Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-bus autoloads and call_group broadcasts."
+  },
+  "godot-tilemap": {
+    "name": "godot-tilemap",
+    "description": "Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime."
+  },
+  "godot-ui-control": {
+    "name": "godot-ui-control",
+    "description": "Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings, with a headless layout check."
   },
   "golang-pro": {
     "name": "golang-pro",
@@ -5860,6 +6480,10 @@
   "grpc-golang": {
     "name": "grpc-golang",
     "description": "Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designing Protobuf contracts with Buf or implementing secure service-to-service transport."
+  },
+  "gsap-web": {
+    "name": "gsap-web",
+    "description": "Use for gsap web requests such as “build a scroll animation”, “add ScrollTrigger”."
   },
   "guardrail-hooks": {
     "name": "guardrail-hooks",
@@ -6661,6 +7285,10 @@
     "name": "inngest",
     "description": "Inngest expert for serverless-first background jobs, event-driven"
   },
+  "input-systems": {
+    "name": "input-systems",
+    "description": "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks."
+  },
   "instagram": {
     "name": "instagram",
     "description": "Integracao completa com Instagram via Graph API. Publicacao, analytics, comentarios, DMs, hashtags, agendamento, templates e gestao de contas Business/Creator."
@@ -6781,9 +7409,17 @@
     "name": "ios-screens",
     "description": "Build iPhone app screens that feel native: navigation, sheets, Dynamic Type, dark mode, permissions and paywalls, checked on small and large iPhones."
   },
+  "iskillz": {
+    "name": "iskillz",
+    "description": "Turn API docs (markdown, e.g. a mkdocs site, from a git repo or a local folder) into an installable tree of agent skills: a root SKILL.md with the API's core concepts and linked subskills for each task."
+  },
   "iso27001-compliance": {
     "name": "iso27001-compliance",
     "description": "Implement ISO 27001 Information Security Management System. Configure"
+  },
+  "isometric-animation": {
+    "name": "isometric-animation",
+    "description": "Use for isometric animation requests such as “make an isometric animation”, “build a 2.5D isometric scene”."
   },
   "issue-grievance-tracker": {
     "name": "issue-grievance-tracker",
@@ -6805,6 +7441,10 @@
     "name": "it-manager-pro",
     "description": "Elite IT Management Advisor specializing in data-driven strategy, executive communication, and human-centric leadership for the 2026 digital era."
   },
+  "itch-publish": {
+    "name": "itch-publish",
+    "description": "Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags, HTML5 builds, --userversion and CI uploads."
+  },
   "iterate-pr": {
     "name": "iterate-pr",
     "description": "Iterate on a PR until CI passes. Use when you need to fix CI failures, address review feedback, or continuously push fixes until all checks are green. Automates the feedback-fix-push-wait cycle."
@@ -6816,6 +7456,10 @@
   "java-pro": {
     "name": "java-pro",
     "description": "Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Expert in the latest Java ecosystem including GraalVM, Project Loom, and cloud-native patterns."
+  },
+  "javascript-animation": {
+    "name": "javascript-animation",
+    "description": "Use for javascript animation requests such as “draw every frame in JavaScript”, “make an animation with no image assets”."
   },
   "javascript-mastery": {
     "name": "javascript-mastery",
@@ -6977,6 +7621,10 @@
     "name": "kimi-delegate",
     "description": "Delegate coding tasks to the Kimi Code CLI (`kimi`) only when the user"
   },
+  "kinetic-typography": {
+    "name": "kinetic-typography",
+    "description": "Use for kinetic typography requests such as “animate a headline”, “make a kinetic typography video”."
+  },
   "klaviyo-automation": {
     "name": "klaviyo-automation",
     "description": "Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign messages, track tags, and monitor send jobs. Always search tools first for current schemas."
@@ -7113,6 +7761,130 @@
     "name": "launch-strategy",
     "description": "You are an expert in SaaS product launches and feature announcements. Your goal is to help users plan launches that build momentum, capture attention, and convert interest into users."
   },
+  "launch-video": {
+    "name": "launch-video",
+    "description": "Use for launch video requests such as “make a launch video”, “create a product hype/sizzle film”."
+  },
+  "ldraw-aircraft": {
+    "name": "ldraw-aircraft",
+    "description": "Builds aircraft in any style: brief and datums, choosing a style, airframe topology (fuselage, wings, tail), moving features such as hinged surfaces, doors and gear, build order with the mandatory silhouette pass."
+  },
+  "ldraw-animals-and-objects": {
+    "name": "ldraw-animals-and-objects",
+    "description": "Design recognizable LDraw animals and objects from silhouette, joint placement and distinctive small details."
+  },
+  "ldraw-buildings": {
+    "name": "ldraw-buildings",
+    "description": "Builds buildings and streetscapes: the Copper Lane parameterized bookshop and house (storeys, roofs, reusable windows, doors, awnings, generate.py with includes) and its visual review."
+  },
+  "ldraw-cli-contracts": {
+    "name": "ldraw-cli-contracts",
+    "description": "CLI and output contracts: setup, review artifacts and failure behaviour, construction manuals (manual prepare/export), reviewed real-set submodels, mechanism studies, discovery and inspection, studying."
+  },
+  "ldraw-commands": {
+    "name": "ldraw-commands",
+    "description": "Choose an LDraw Nova command to find parts, inspect colors, build, validate or finalize a model."
+  },
+  "ldraw-connectors-and-snapping": {
+    "name": "ldraw-connectors-and-snapping",
+    "description": "Connector evidence and snapping: LDCad shadow-library connectors loaded through pyldraw3, discovering and previewing connector IDs and occupancy, snap and connectors commands, applying a snap to an MPD copy."
+  },
+  "ldraw-design-models": {
+    "name": "ldraw-design-models",
+    "description": "Designs recognizable, varied models from a brief: silhouette and defining parts first, dedicated parts over substitutes, build from the inside out, then revise from the renders."
+  },
+  "ldraw-engines": {
+    "name": "ldraw-engines",
+    "description": "Model piston and crank motion in a brick engine and check alignment through a full cycle."
+  },
+  "ldraw-find-constructions-and-parts": {
+    "name": "ldraw-find-constructions-and-parts",
+    "description": "Research before and during planning: find construction lessons with knowledge search and knowledge show, browse reviewed real-set examples (examples --family, --details), inspect a reference's evidence and adapt its principle."
+  },
+  "ldraw-fix-build-errors": {
+    "name": "ldraw-fix-build-errors",
+    "description": "Reads and acts on build, review and validate diagnostics: checks_passed, errors with their placement paths, warnings by code, next."
+  },
+  "ldraw-flexible-parts": {
+    "name": "ldraw-flexible-parts",
+    "description": "Builds and repairs mounted flexible parts with LSynth: hoses, pneumatic tubes, cables, bands, chains and treads, routed between named rigid fittings or wrapped around mounted wheels."
+  },
+  "ldraw-format": {
+    "name": "ldraw-format",
+    "description": "LDraw records, transforms and specification sources: line types 0-5 syntax, transform matrices and coordinates, colours, MPD structure (0 FILE, 0 NOFILE), BFC and other metadata, dimensions and origins."
+  },
+  "ldraw-inspection-boards": {
+    "name": "ldraw-inspection-boards",
+    "description": "Lay out multiple LDraw inspection views on a consistent board to compare pivots, colors and assemblies."
+  },
+  "ldraw-lifts-and-linkages": {
+    "name": "ldraw-lifts-and-linkages",
+    "description": "Technic lifts, links and indexed controls: orientation-preserving (parallelogram) lifts, paddles, pawls and indexing, and the surroundings a mechanism needs. Use when building a lifting arm, linkage, lever, ratchet or indexed control."
+  },
+  "ldraw-motion-studies": {
+    "name": "ldraw-motion-studies",
+    "description": "Mechanism relations and the optional motion study: interface graphs, partitioning by rigidity, choosing inputs, gear and joint relations in the correct frame, technic trace, and the separate ldraw-mecha animation project."
+  },
+  "ldraw-nova": {
+    "name": "ldraw-nova",
+    "description": "Build and visually check a brick model from a brief with LDraw Nova, including a parts list, assembly checks and the final MPD."
+  },
+  "ldraw-pivots-and-connections": {
+    "name": "ldraw-pivots-and-connections",
+    "description": "Inspect brick connections and test candidate pivots with fixed-camera images at several angles."
+  },
+  "ldraw-ports-and-contracts": {
+    "name": "ldraw-ports-and-contracts",
+    "description": "Define mechanical interfaces for Technic modules and verify their joint contracts during assembly."
+  },
+  "ldraw-recipes-and-python": {
+    "name": "ldraw-recipes-and-python",
+    "description": "Use Python and LDraw Xray recipes to highlight parts, ghost assemblies and inspect build steps."
+  },
+  "ldraw-reference": {
+    "name": "ldraw-reference",
+    "description": "Reference for the ldraw-nova command line and file formats: every ./ldraw-agent command and option, CLI output and artifact contracts, LDraw line records, transforms, colours and MPD structure, and connector evidence and snapping."
+  },
+  "ldraw-render-views": {
+    "name": "ldraw-render-views",
+    "description": "Renders a model or section with ldraw-xray render: --section, --view (home front back left right top bottom), --parent to see where a section is mounted, --highlight and --ghost to pick out parts, --xray to see through a shell."
+  },
+  "ldraw-review-and-deliver": {
+    "name": "ldraw-review-and-deliver",
+    "description": "Reviews a built model visually and delivers it: review PLAN --outdir (BOM, previews, --views, --draft), opening and comparing images with the brief, the mandatory before/after silhouette boards for vehicles."
+  },
+  "ldraw-snot-construction": {
+    "name": "ldraw-snot-construction",
+    "description": "Builds sideways (SNOT, studs not on top), the default construction for new models: choose a support with side studs (87087, 30414, 52107, 67329, 99780, 4070, brackets, clips), seat parts."
+  },
+  "ldraw-spacecraft": {
+    "name": "ldraw-spacecraft",
+    "description": "Design an LDraw spacecraft around its silhouette, engine placement, cockpit and modular hull."
+  },
+  "ldraw-suspension-steering": {
+    "name": "ldraw-suspension-steering",
+    "description": "Check the motion of a brick steering rack or suspension through its range of travel."
+  },
+  "ldraw-technic": {
+    "name": "ldraw-technic",
+    "description": "Builds Technic models (beams, liftarms, pins, axles, gears, wheels) by naming ports: frame first, then shafts, gears and links, wheels, cladding."
+  },
+  "ldraw-transmissions": {
+    "name": "ldraw-transmissions",
+    "description": "Design and check a Technic gear train, including shaft spacing, ratios and support for worm drives."
+  },
+  "ldraw-vehicles": {
+    "name": "ldraw-vehicles",
+    "description": "Plan an LDraw vehicle around the wheelbase and body outline, then review the proportions and dedicated fittings."
+  },
+  "ldraw-write-plans": {
+    "name": "ldraw-write-plans",
+    "description": "Writes model.plan.json (or a generate.py that emits it): sections, steps and placements with id, ref, colour and one position mode (at, on, on {to, face, stud, socket}, under, join, attach), plus orient, yaw, roll, repeat."
+  },
+  "ldraw-xray": {
+    "name": "ldraw-xray",
+    "description": "Inspect a brick model in LeoCAD with cutaways, stud maps, exploded views and pose comparisons."
+  },
   "lead-magnets": {
     "name": "lead-magnets",
     "description": "Plan and optimize lead magnets for email capture and lead generation. Use when designing gated content, checklists, templates, downloadable resources, or other offers that convert visitors into subscribers."
@@ -7184,6 +7956,10 @@
   "lesson-generator": {
     "name": "lesson-generator",
     "description": "Build compact, standalone multi-lesson course artifacts with lesson navigation, objectives, flashcards, quizzes, and source links."
+  },
+  "level-design": {
+    "name": "level-design",
+    "description": "Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing."
   },
   "lex": {
     "name": "lex",
@@ -7449,6 +8225,10 @@
     "name": "lognorm",
     "description": "Work a site's SEO and AI-visibility (GEO) backlog through the hosted LogNorm MCP server: audits, fixes, content, AI-answer tracking."
   },
+  "logo-animation": {
+    "name": "logo-animation",
+    "description": "Use for logo animation requests such as “animate our logo”, “make a logo intro/stinger”."
+  },
   "logo-image-design": {
     "name": "logo-image-design",
     "description": "Brand asset register: asset type, format, dimensions and aspect ratio, colour mode, background variant, clear space, approved and prohibited uses, rights owner and licence. Use for brand control."
@@ -7525,9 +8305,21 @@
     "name": "loss-aversion-designer",
     "description": "Compare gain and loss framing and describe credible costs of inaction when an offer needs urgency without fearmongering."
   },
+  "lottie-animation": {
+    "name": "lottie-animation",
+    "description": "Use for lottie animation requests such as “add a Lottie animation”, “play a .lottie or .json animation”."
+  },
   "lovable-cleanup": {
     "name": "lovable-cleanup",
     "description": "Audits and strips Lovable scaffolding from Vite + React projects — removes lovable-tagger, swaps placeholder assets, prunes unused Radix deps, cleans generated docs, and neutralizes stale favicon/CDN caching so the codebase ships as yours."
+  },
+  "love2d-core": {
+    "name": "love2d-core",
+    "description": "Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a scripted run."
+  },
+  "lower-thirds": {
+    "name": "lower-thirds",
+    "description": "Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminders, scripture or song titles) as transparent video files, drawn frame by frame in JavaScript on a canvas."
   },
   "luci": {
     "name": "luci",
@@ -7720,6 +8512,14 @@
   "manifest": {
     "name": "manifest",
     "description": "Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring API keys, or troubleshooting the plugin."
+  },
+  "manim": {
+    "name": "manim",
+    "description": "Use for manim requests such as “make a math animation”, “animate an equation”."
+  },
+  "map-animation": {
+    "name": "map-animation",
+    "description": "Use for map animation requests such as “make a Vox-style map animation”, “animate a map zoom”."
   },
   "markdown-rendering": {
     "name": "markdown-rendering",
@@ -7961,6 +8761,10 @@
     "name": "meteora-dlmm-pool-screening",
     "description": ">"
   },
+  "micro-interaction": {
+    "name": "micro-interaction",
+    "description": "Use for micro interaction requests such as “add a hover/press effect”, “animate a toggle or switch”."
+  },
   "micro-saas-launcher": {
     "name": "micro-saas-launcher",
     "description": "Expert in launching small, focused SaaS products fast - the indie"
@@ -8176,6 +8980,22 @@
   "moodle-external-api-development": {
     "name": "moodle-external-api-development",
     "description": "This skill guides you through creating custom external web service APIs for Moodle LMS, following Moodle's external API framework and coding standards."
+  },
+  "motion-art-direction": {
+    "name": "motion-art-direction",
+    "description": "Use for motion art direction requests such as “direct a motion graphics video”, “do creative/art direction for a video”."
+  },
+  "motion-assets": {
+    "name": "motion-assets",
+    "description": "Plans and generates the images and video clips an animated website needs with AI image and video models, without wasting money."
+  },
+  "motion-background": {
+    "name": "motion-background",
+    "description": "Use for motion background requests such as “add an animated background”, “build a mesh/gradient background”."
+  },
+  "motion-pricing": {
+    "name": "motion-pricing",
+    "description": "Use for motion pricing requests such as “quote a motion project”, “estimate this animation job”."
   },
   "movekit": {
     "name": "movekit",
@@ -9001,6 +9821,10 @@
     "name": "page-speed-score-simulator",
     "description": "Page Speed Score Simulator. Use when working with performance report or explicit hypothetical performance inputs."
   },
+  "page-transition-animation": {
+    "name": "page-transition-animation",
+    "description": "Use for page transition animation requests such as “animate page or route transitions”, “add a page transition or crossfade between views”."
+  },
   "pagerduty-automation": {
     "name": "pagerduty-automation",
     "description": "Automate PagerDuty tasks via Rube MCP (Composio): manage incidents, services, schedules, escalation policies, and on-call rotations. Always search tools first for current schemas."
@@ -9044,6 +9868,10 @@
   "parcel-coupon": {
     "name": "parcel-coupon",
     "description": "Call parcel/courier coupon API to fetch one-stop logistics service coupons, including smart shipping and smart price matching. Returns coupon links and QR code images for users to redeem via WeChat."
+  },
+  "particle-system": {
+    "name": "particle-system",
+    "description": "Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks”."
   },
   "party-ledger-reconciliation": {
     "name": "party-ledger-reconciliation",
@@ -9189,6 +10017,18 @@
     "name": "phase-gated-debugging",
     "description": "Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root cause is confirmed. Prevents premature fix attempts."
   },
+  "phaser-arcade-physics": {
+    "name": "phaser-arcade-physics",
+    "description": "Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups and bullet pools."
+  },
+  "phaser-core": {
+    "name": "phaser-core",
+    "description": "Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 migration."
+  },
+  "photo-slideshow": {
+    "name": "photo-slideshow",
+    "description": "Use for photo slideshow requests such as “make a photo slideshow”, “turn photos into a video”."
+  },
   "photographing-software": {
     "name": "photographing-software",
     "description": "Create photographic software visuals by compositing real UI into device screens with a physical camera, realistic lighting, and readable detail."
@@ -9200,6 +10040,10 @@
   "php-pro": {
     "name": "php-pro",
     "description": "Write idiomatic PHP code with generators, iterators, SPL data"
+  },
+  "physics-tuning": {
+    "name": "physics-tuning",
+    "description": "Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and collision layer matrices."
   },
   "pi-custom-model": {
     "name": "pi-custom-model",
@@ -9245,6 +10089,10 @@
     "name": "pixeltable",
     "description": "Build Pixeltable apps from a spec: multimodal RAG, media search, embeddings, pipelines, and tool-calling agents."
   },
+  "pixijs-rendering": {
+    "name": "pixijs-rendering",
+    "description": "Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph, pointer dragging and v7-to-v8 migration."
+  },
   "pkg-config-static-link-closure-testing": {
     "name": "pkg-config-static-link-closure-testing",
     "description": "Check emitted public and static library flags and verify a separate consumer links against a package's declared private dependency closure."
@@ -9284,6 +10132,10 @@
   "platform-engineering": {
     "name": "platform-engineering",
     "description": "Build internal developer platforms (IDPs) with self-service infrastructure,"
+  },
+  "platformer": {
+    "name": "platformer",
+    "description": "Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoints and one-way platforms."
   },
   "playwright-java": {
     "name": "playwright-java",
@@ -9469,6 +10321,10 @@
     "name": "presentation-deck",
     "description": "Build an evidence-linked slide register after context-first intake. Use when an SME needs a presentation deck, speaker notes, or a structured business story."
   },
+  "presentation-video": {
+    "name": "presentation-video",
+    "description": "Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into a video”."
+  },
   "price-psychology-strategist": {
     "name": "price-psychology-strategist",
     "description": "Design pricing presentation, anchors, and tiers when an offer needs clearer value and fairness without misleading comparisons."
@@ -9509,6 +10365,10 @@
     "name": "probation-tracker",
     "description": "Probation register: employee, start and end dates, 30, 60 and 90-day review scores, overall score and confirmation letter. Use for probation tracking."
   },
+  "procedural-gen": {
+    "name": "procedural-gen",
+    "description": "Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, wave function collapse, noise terrain and loot tables."
+  },
   "product-analytics": {
     "name": "product-analytics",
     "description": "Adding analytics, session recordings, heatmaps, ''what did users do'', Clarity or PostHog: behaviour analytics without analytics cookies, read back by the agent."
@@ -9516,6 +10376,10 @@
   "product-decision-agent": {
     "name": "product-decision-agent",
     "description": "中文产品决策 Agent。用于需求优先级、Roadmap、增长、留存、运营、数据异常、A/B Test、项目延期和跨团队协作；先判断事实、阶段、核心阻塞与主导机制，再给出下一步、停止清单和切换条件。默认中文，不引用原文或讲历史。"
+  },
+  "product-demo-video": {
+    "name": "product-demo-video",
+    "description": "Use for product demo video requests such as “make a product demo video”, “create an app demo video”."
   },
   "product-description-generator": {
     "name": "product-description-generator",
@@ -9645,6 +10509,10 @@
     "name": "prometheus-grafana",
     "description": "Set up metrics collection and visualization with Prometheus and Grafana."
   },
+  "promo-video": {
+    "name": "promo-video",
+    "description": "Use for promo video requests such as “make a sale video”, “create a promo video”."
+  },
   "promotion-upgrade-requests": {
     "name": "promotion-upgrade-requests",
     "description": "Promotion register: current and requested role and grade, justification, OKR and behaviour scores, time in role, salary proposal and decision. Use for upgrade requests."
@@ -9701,6 +10569,10 @@
     "name": "prototype",
     "description": "Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one route."
   },
+  "prototype-fast": {
+    "name": "prototype-fast",
+    "description": "Builds a throwaway playable prototype in about an hour to answer one question, usually \\\"is this mechanic fun?\\\": a one-question brief, a greybox, a debug HUD, a playtest and a keep, kill or retune call."
+  },
   "public-relations": {
     "name": "public-relations",
     "description": "When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests)."
@@ -9729,6 +10601,10 @@
     "name": "push-skill-to-github",
     "description": "Commit and push skill changes to the configured skills repository after review and validation."
   },
+  "puzzle": {
+    "name": "puzzle",
+    "description": "Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels."
+  },
   "puzzle-activity-planner": {
     "name": "puzzle-activity-planner",
     "description": "Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links"
@@ -9748,6 +10624,10 @@
   "pydantic-models-py": {
     "name": "pydantic-models-py",
     "description": "Create Pydantic models following the multi-model pattern for clean API contracts."
+  },
+  "pygame-core": {
+    "name": "pygame-core",
+    "description": "Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and Rects, Sprite groups and headless tests."
   },
   "pyiceberg-schema-field-identity": {
     "name": "pyiceberg-schema-field-identity",
@@ -9921,6 +10801,10 @@
     "name": "rea-growth",
     "description": "Analyze a company’s public growth and content through Treg, distinguish observations from hypotheses, and produce an evidence-linked playbook within an approved budget."
   },
+  "rea-video": {
+    "name": "rea-video",
+    "description": "Analyze an authorized reference video shot by shot, separating likely footage, effects, overlays, audio cues and uncertain production methods."
+  },
   "react-best-practices": {
     "name": "react-best-practices",
     "description": "Comprehensive performance optimization guide for React and Next.js applications, adapted from Vercel’s published guidance. Use when writing new React components or Next.js pages, implementing data fetching (client or server-side), or reviewing code for performance issues."
@@ -10069,6 +10953,50 @@
     "name": "redteam-report-template",
     "description": "Client-facing red-team deliverable format"
   },
+  "reel-breakdown": {
+    "name": "reel-breakdown",
+    "description": "Makes a 3D exploded-view animation for a reel."
+  },
+  "reel-dan-koe": {
+    "name": "reel-dan-koe",
+    "description": "Makes Dan Koe style minimal black-and-white line art for a reel."
+  },
+  "reel-graph": {
+    "name": "reel-graph",
+    "description": "Makes a minimal line-graph animation for a reel."
+  },
+  "reel-kurzgesagt": {
+    "name": "reel-kurzgesagt",
+    "description": "Makes a Kurzgesagt style flat-vector space explainer shot for a reel."
+  },
+  "reel-low-poly": {
+    "name": "reel-low-poly",
+    "description": "Makes a PS1/N64-era low-poly 3D animation for a reel, in the style of \\\"low poly shorts\\\"."
+  },
+  "reel-map-route": {
+    "name": "reel-map-route",
+    "description": "Makes a 3D map animation for a reel."
+  },
+  "reel-minecraft": {
+    "name": "reel-minecraft",
+    "description": "Makes a Minecraft-style blocky voxel animation for a reel."
+  },
+  "reel-minimalistic-graphics": {
+    "name": "reel-minimalistic-graphics",
+    "description": "Makes a minimal black-and-white line-art animation for a reel."
+  },
+  "reel-stick-figure": {
+    "name": "reel-stick-figure",
+    "description": "Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic."
+  },
+  "reel-zach-3d-films": {
+    "name": "reel-zach-3d-films",
+    "description": "Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed captions."
+  },
+  "reel-zach-d-films": {
+    "name": "reel-zach-d-films",
+    "description": "Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed captions."
+  },
   "reelcue": {
     "name": "reelcue",
     "description": "Score a video from a music reference: original score in that style, sound effects timed to on-screen actions, dialogue kept. Local Python and FFmpeg, no generation account. Use for 'score my video'."
@@ -10129,6 +11057,10 @@
     "name": "remotion-to-hyperframes",
     "description": "Migrate Remotion or other animation code and footage into HyperFrames, recording editability and frame comparison limits."
   },
+  "remotion-video": {
+    "name": "remotion-video",
+    "description": "Use for remotion video requests such as “make a video with Remotion”, “create a programmatic/data-driven video in React”."
+  },
   "remove-animations": {
     "name": "remove-animations",
     "description": "Remove unnecessary interface motion while preserving final states, focus, layout, and animation-dependent behavior."
@@ -10137,6 +11069,10 @@
     "name": "render-automation",
     "description": "Automate Render tasks via Rube MCP (Composio): services, deployments, projects. Always search tools first for current schemas."
   },
+  "render-reel": {
+    "name": "render-reel",
+    "description": "Render a product turntable or short showcase reel with controlled lighting, floor reflections and timed callouts."
+  },
   "renhua": {
     "name": "renhua",
     "description": "Write Chinese social posts and product copy in a real person's voice, removing AI tells. Use for 小红书, X 帖子, 日记, 朋友圈, 产品介绍, 去 AI 味, 说人话."
@@ -10144,6 +11080,10 @@
   "repo-foundation": {
     "name": "repo-foundation",
     "description": "Implement features, fixes, modules, contract migrations, and resumed work while preserving user edits and authorized public contracts."
+  },
+  "repo-launch-video": {
+    "name": "repo-launch-video",
+    "description": "Make a short launch or release video for a software project from its own repository."
   },
   "repo-maintainer": {
     "name": "repo-maintainer",
@@ -10289,6 +11229,38 @@
     "name": "robius-widget-patterns",
     "description": "|"
   },
+  "roblox-characters": {
+    "name": "roblox-characters",
+    "description": "Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs, respawn and Tools."
+  },
+  "roblox-datastores": {
+    "name": "roblox-datastores",
+    "description": "Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, session locking and OrderedDataStore leaderboards."
+  },
+  "roblox-luau": {
+    "name": "roblox-luau",
+    "description": "Roblox Luau scripting and code structure: services, Instances, Script vs LocalScript vs ModuleScript, the task library and typed Luau, with selene and luau-lsp checks."
+  },
+  "roblox-networking": {
+    "name": "roblox-networking",
+    "description": "Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authority, rate limits, hit validation and replication."
+  },
+  "roblox-physics": {
+    "name": "roblox-physics",
+    "description": "Roblox physics and spatial queries: assemblies, constraints, collision groups, Raycast and Shapecast, and network ownership."
+  },
+  "roblox-simulator-economy": {
+    "name": "roblox-simulator-economy",
+    "description": "Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth pacing, big-number formatting and paid-egg odds, with a Lune calculator."
+  },
+  "roblox-studio-workflow": {
+    "name": "roblox-studio-workflow",
+    "description": "Safely edits an existing Roblox place or Rojo project: finds the source of truth and proves changes with the right test mode or Studio MCP (execute_luau)."
+  },
+  "roblox-ui": {
+    "name": "roblox-ui",
+    "description": "Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad selection and touch controls."
+  },
   "robot-framework-skill": {
     "name": "robot-framework-skill",
     "description": "Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and custom keywords. Use when user mentions \\\"Robot Framework\\\", \\\"*** Test Cases ***\\\", \\\"SeleniumLibrary\\\", \\\".robot file\\\"."
@@ -10301,9 +11273,17 @@
     "name": "robots-txt-validator",
     "description": "Robots.txt Validator. Use when working with robots.txt text, crawler and URLs to test."
   },
+  "roguelike": {
+    "name": "roguelike",
+    "description": "Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view."
+  },
   "routerbase-model-gateway": {
     "name": "routerbase-model-gateway",
     "description": "Integrate RouterBase as an OpenAI-compatible model gateway for routing GPT, Claude, Gemini, media, audio, and embedding requests."
+  },
+  "rpg": {
+    "name": "rpg",
+    "description": "Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests."
   },
   "ruby-pro": {
     "name": "ruby-pro",
@@ -10601,6 +11581,10 @@
     "name": "satori",
     "description": "Use supportive, non-diagnostic reflection informed by Satori's philosophical and psychological lenses."
   },
+  "save-systems": {
+    "name": "save-systems",
+    "description": "Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration."
+  },
   "sbom-supply-chain": {
     "name": "sbom-supply-chain",
     "description": "Generate, sign, and verify SBOMs and provenance attestations to secure"
@@ -10680,6 +11664,14 @@
   "scroll-experience": {
     "name": "scroll-experience",
     "description": "Expert in building immersive scroll-driven experiences - parallax"
+  },
+  "scroll-film": {
+    "name": "scroll-film",
+    "description": "Builds scroll-scrubbed film sections, where scrolling plays a pre-rendered camera move, a product turning, a liquid pour or a fly-through one exact frame at a time, from AI-generated or rendered clips."
+  },
+  "sculta": {
+    "name": "sculta",
+    "description": "Use Sculta to model, inspect and export a parametric 3D part, check watertight geometry and produce dimensioned previews."
   },
   "sdk-dx": {
     "name": "sdk-dx",
@@ -11061,6 +12053,14 @@
     "name": "shadcn",
     "description": "Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems."
   },
+  "shader-glsl": {
+    "name": "shader-glsl",
+    "description": "Use for shader glsl requests such as “write a fragment shader”, “make a GLSL gradient/noise/plasma background”."
+  },
+  "shader-programming": {
+    "name": "shader-programming",
+    "description": "Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and porting GLSL to HLSL."
+  },
   "shader-programming-glsl": {
     "name": "shader-programming-glsl",
     "description": "Expert guide for writing efficient GLSL shaders (Vertex/Fragment) for web and game engines, covering syntax, uniforms, and common effects."
@@ -11129,6 +12129,14 @@
     "name": "short",
     "description": "Rewrite the previous response more briefly while preserving the substance."
   },
+  "short-form-video": {
+    "name": "short-form-video",
+    "description": "Use for short form video requests such as “make a Reels/TikTok/YouTube Shorts video”, “build a short-form video template”."
+  },
+  "shot-composition": {
+    "name": "shot-composition",
+    "description": "Use for shot composition requests such as “compose a frame”, “set up a grid”."
+  },
   "show-the-change": {
     "name": "show-the-change",
     "description": "Explain a specific project change to non-programmers, with evidence and practical checks."
@@ -11156,6 +12164,10 @@
   "site-architecture": {
     "name": "site-architecture",
     "description": "Plan or restructure website hierarchy, navigation, URL patterns, breadcrumbs, and internal linking. Use when mapping pages, sections, and site structure, but not for XML sitemap auditing or schema markup."
+  },
+  "site-check": {
+    "name": "site-check",
+    "description": "Verifies a 3D or animated web page in real headless browsers before anyone else sees it."
   },
   "site-comparison-report-generator": {
     "name": "site-comparison-report-generator",
@@ -11389,6 +12401,10 @@
     "name": "soroban-token-minter",
     "description": "Soroban SEP-41 token contract architecture register: admin control, supply caps, metadata standard, and transfer event emissions on Stellar."
   },
+  "soundtrack": {
+    "name": "soundtrack",
+    "description": "Use for soundtrack requests such as “add music to the animation”, “make the music in code”."
+  },
   "soundza": {
     "name": "soundza",
     "description": "Find, audition and add free sound effects, ambience or music to a game, video or app with Soundza, or generate a new sound effect from a prompt, over MCP or a REST API."
@@ -11569,6 +12585,10 @@
     "name": "statsmodels",
     "description": "Statsmodels is Python's premier library for statistical modeling, providing tools for estimation, inference, and diagnostics across a wide range of statistical methods."
   },
+  "steam-publish": {
+    "name": "steam-publish",
+    "description": "Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive, store review and Coming Soon."
+  },
   "stellar-anchor-integration": {
     "name": "stellar-anchor-integration",
     "description": "Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit and withdrawal, and KYC lifecycle."
@@ -11709,6 +12729,10 @@
     "name": "survey-generator",
     "description": "Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi HTML rendering."
   },
+  "survival-crafting": {
+    "name": "survival-crafting",
+    "description": "Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building."
+  },
   "suzhe-ui": {
     "name": "suzhe-ui",
     "description": "Build restrained commerce and editorial web UIs with CJK/Latin tokens, one signature visual per page, device-tiered motion, and 16 rejected anti-patterns."
@@ -11716,6 +12740,10 @@
   "sveltekit": {
     "name": "sveltekit",
     "description": "Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and form actions in one framework."
+  },
+  "svg-animation": {
+    "name": "svg-animation",
+    "description": "Use for svg animation requests such as “animate an SVG”, “make a line draw itself on”."
   },
   "swift-concurrency-expert": {
     "name": "swift-concurrency-expert",
@@ -11820,6 +12848,14 @@
   "talking-avatar-video": {
     "name": "talking-avatar-video",
     "description": "Install and use the official Talking Avatar Video package, pinned by digest, for paid hosted work on the Beatra service."
+  },
+  "talking-head": {
+    "name": "talking-head",
+    "description": "Create an AI talking head from the user's own photos plus a voice sample, or from a self-recorded video by extracting face frames and speech."
+  },
+  "talking-head-b-roll": {
+    "name": "talking-head-b-roll",
+    "description": "Add b-roll motion graphics to a talking-head video."
   },
   "tanstack-query-expert": {
     "name": "tanstack-query-expert",
@@ -12037,6 +13073,10 @@
     "name": "testdriver-e2e-testing",
     "description": "Build E2E tests with TestDriver.ai, the AI code reviewer that runs every pull request in a real desktop sandbox, finds bugs, and builds regression tests"
   },
+  "testimonial-video": {
+    "name": "testimonial-video",
+    "description": "Use for testimonial video requests such as “make an animated testimonial”, “create a quote video”."
+  },
   "testing-patterns": {
     "name": "testing-patterns",
     "description": "Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle."
@@ -12048,6 +13088,10 @@
   "testng-skill": {
     "name": "testng-skill",
     "description": "Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configuration, and listeners. Use when user mentions \"TestNG\", \"@DataProvider\", \"testng.xml\", \"groups\". Triggers on: \"TestNG\", \"@DataProvider\", \"testng.xml\", \"TestNG suite\", \"parallel tests Java\"."
+  },
+  "text-message-animation": {
+    "name": "text-message-animation",
+    "description": "Use for text message animation requests such as “make a fake text message video”, “animate an iMessage conversation”."
   },
   "text-to-html-converter": {
     "name": "text-to-html-converter",
@@ -12105,6 +13149,10 @@
     "name": "threejs-geometry",
     "description": "Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes, working with vertices, building custom meshes, or optimizing with instanced rendering."
   },
+  "threejs-gltf-loading": {
+    "name": "threejs-gltf-loading",
+    "description": "Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones."
+  },
   "threejs-interaction": {
     "name": "threejs-interaction",
     "description": "Three.js interaction - raycasting, controls, mouse/touch input, object selection. Use when handling user input, implementing click detection, adding camera controls, or creating interactive 3D experiences."
@@ -12121,9 +13169,21 @@
     "name": "threejs-materials",
     "description": "Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling meshes, working with textures, creating custom shaders, or optimizing material performance."
   },
+  "threejs-materials-lighting": {
+    "name": "threejs-materials-lighting",
+    "description": "Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping."
+  },
   "threejs-postprocessing": {
     "name": "threejs-postprocessing",
     "description": "Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, blur, glow, or creating custom screen-space shaders."
+  },
+  "threejs-scene": {
+    "name": "threejs-scene",
+    "description": "Builds real-time 3D websites in three.js from code alone, with no model files."
+  },
+  "threejs-scene-setup": {
+    "name": "threejs-scene-setup",
+    "description": "Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer."
   },
   "threejs-shaders": {
     "name": "threejs-shaders",
@@ -12144,6 +13204,10 @@
   "tiktok-slideshows": {
     "name": "tiktok-slideshows",
     "description": "Plan TikTok and Instagram photo slideshows that bring users to an app: hooks, slide-by-slide recipes, picture briefs, captions and a read-the-numbers loop."
+  },
+  "tiktok-video-lower-thirds": {
+    "name": "tiktok-video-lower-thirds",
+    "description": "Use for tiktok video lower thirds requests such as “make an animated lower third”, “add lower thirds”."
   },
   "time-ledger": {
     "name": "time-ledger",
@@ -12208,6 +13272,10 @@
   "top-web-vulnerabilities": {
     "name": "top-web-vulnerabilities",
     "description": "Provide an illustrative, overlapping reference for common web application vulnerability patterns organized by category. This skill enables systematic vulnerability identification, impact assessment, and remediation guidance across the full spectrum of web security threats."
+  },
+  "tower-defense": {
+    "name": "tower-defense",
+    "description": "Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker."
   },
   "track-management": {
     "name": "track-management",
@@ -12537,6 +13605,22 @@
     "name": "unity-ai-game-creator",
     "description": "Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX prompts, and step-by-step development procedures using Unity 6+ and modern AI tools."
   },
+  "unity-animation": {
+    "name": "unity-animation",
+    "description": "Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK."
+  },
+  "unity-build-pipeline": {
+    "name": "unity-build-pipeline",
+    "description": "Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted BuildPlayer, Addressables and CI or headless builds."
+  },
+  "unity-build-size": {
+    "name": "unity-build-size",
+    "description": "Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed textures, glTFast models, PCM audio and per-platform levers."
+  },
+  "unity-csharp-scripting": {
+    "name": "unity-csharp-scripting",
+    "description": "Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GUID discipline and command-line tests."
+  },
   "unity-developer": {
     "name": "unity-developer",
     "description": "Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Masters Unity 6 LTS, URP/HDRP pipelines, and cross-platform deployment."
@@ -12544,6 +13628,26 @@
   "unity-ecs-patterns": {
     "name": "unity-ecs-patterns",
     "description": "Production patterns for Unity's Data-Oriented Technology Stack (DOTS) including Entity Component System, Job System, and Burst Compiler."
+  },
+  "unity-input-system": {
+    "name": "unity-input-system",
+    "description": "Wires Unity 6.3 LTS player input with the Input System package: .inputactions assets, action maps, PlayerInput and control schemes."
+  },
+  "unity-navmesh": {
+    "name": "unity-navmesh",
+    "description": "Unity 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMeshLink jumps and runtime rebakes."
+  },
+  "unity-physics": {
+    "name": "unity-physics",
+    "description": "Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts."
+  },
+  "unity-scriptableobjects": {
+    "name": "unity-scriptableobjects",
+    "description": "Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, event channels and .asset files made from code."
+  },
+  "unity-tilemap-2d": {
+    "name": "unity-tilemap-2d",
+    "description": "Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Tiles and runtime SetTile."
   },
   "unpaid-intern": {
     "name": "unpaid-intern",
@@ -12553,9 +13657,33 @@
     "name": "unpolish-ai-writing",
     "description": "Strip AI writing tells from a draft, then optionally add sparse seeded typos at researched human error rates. Use for deslop, imperfections, or both."
   },
+  "unreal-behavior-trees": {
+    "name": "unreal-behavior-trees",
+    "description": "Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an AIController."
+  },
+  "unreal-blueprints": {
+    "name": "unreal-blueprints",
+    "description": "Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers."
+  },
+  "unreal-cpp-gameplay": {
+    "name": "unreal-cpp-gameplay",
+    "description": "Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs and command-line builds."
+  },
   "unreal-engine-cpp-pro": {
     "name": "unreal-engine-cpp-pro",
     "description": "Expert guide for Unreal Engine 5.x C++ development, covering UObject hygiene, performance patterns, and best practices."
+  },
+  "unreal-enhanced-input": {
+    "name": "unreal-enhanced-input",
+    "description": "Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings and remappable keys."
+  },
+  "unreal-niagara": {
+    "name": "unreal-niagara",
+    "description": "Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim."
+  },
+  "unreal-packaging": {
+    "name": "unreal-packaging",
+    "description": "Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading."
   },
   "unship": {
     "name": "unship",
@@ -12865,6 +13993,10 @@
     "name": "video-content-extractor",
     "description": "Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadata and timestamped text transcripts."
   },
+  "video-delivery-specs": {
+    "name": "video-delivery-specs",
+    "description": "Use for video delivery specs requests such as “what are the specs for Instagram Reels / TikTok / YouTube / broadcast”, “export settings for social”."
+  },
   "video-router": {
     "name": "video-router",
     "description": "Route a video-production brief to generation, deterministic composition, supplied-footage editing, or an automatic cross-modal plan before production begins."
@@ -12904,6 +14036,10 @@
   "visual-emotion-engineer": {
     "name": "visual-emotion-engineer",
     "description": "Create a visual direction brief for color, typography, imagery, and hierarchy when design must support a defined emotion, culture, and accessibility needs."
+  },
+  "visual-novel": {
+    "name": "visual-novel",
+    "description": "Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, skip-read-only and typewriter text."
   },
   "vitest-skill": {
     "name": "vitest-skill",
@@ -13045,6 +14181,10 @@
     "name": "web-design-system",
     "description": "Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors with roles, type, spacing, radius, shadows and components, in light and dark."
   },
+  "web-glassmorphism": {
+    "name": "web-glassmorphism",
+    "description": "Use for glassmorphism requests such as “add a glassmorphism effect”, “frosted glass UI”."
+  },
   "web-media-getter": {
     "name": "web-media-getter",
     "description": "One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returning normalized, license-tagged results with optional top-K download + attribution sidecar. The retrieval peer to local semantic search and generative media."
@@ -13101,6 +14241,10 @@
     "name": "webflow-automation",
     "description": "Automate Webflow CMS collections, site publishing, page management, asset uploads, and ecommerce orders via Rube MCP (Composio). Always search tools first for current schemas."
   },
+  "webgl-animation-threejs-animation": {
+    "name": "webgl-animation-threejs-animation",
+    "description": "Use for webgl animation threejs animation requests such as “build a 3D hero section or WebGL background”, “animate a Three.js scene”."
+  },
   "webly": {
     "name": "webly",
     "description": "Publish a website or share files at a live URL in seconds with no account, then let the person claim it, edit it over Webly's MCP server, and publish drafts they approve."
@@ -13152,6 +14296,10 @@
   "whisperx-diarized-captions": {
     "name": "whisperx-diarized-captions",
     "description": "Run WhisperX (BSD-2-Clause) locally for forced phoneme word-level alignment and pyannote speaker diarization, generating speaker-labeled 9:16 safe-zone ASS/SRT captions with FFmpeg."
+  },
+  "whiteboard-animation": {
+    "name": "whiteboard-animation",
+    "description": "Use for whiteboard animation requests such as “make a whiteboard animation”, “draw-on explainer”."
   },
   "why-did-this-post-flop": {
     "name": "why-did-this-post-flop",
@@ -13304,6 +14452,10 @@
   "wp-site-health-auditor": {
     "name": "wp-site-health-auditor",
     "description": "Turns a WordPress Site Health report into a risk-tiered, backup-first fix plan with exact WP-CLI/PHP snippets. Use for site health, recommended improvements, or critical issue reports."
+  },
+  "wrapped-video": {
+    "name": "wrapped-video",
+    "description": "Use for wrapped video requests such as “make a Spotify Wrapped style video”, “build a year in review / year-in-review video”."
   },
   "wrike-automation": {
     "name": "wrike-automation",
@@ -13468,6 +14620,10 @@
   "youtube-full": {
     "name": "youtube-full",
     "description": "Fetch YouTube transcripts, search videos, browse channels, and extract playlists via TranscriptAPI — no yt-dlp, no Google API key, works from any cloud server."
+  },
+  "youtube-intro-outro": {
+    "name": "youtube-intro-outro",
+    "description": "Use for youtube intro outro requests such as “make a YouTube intro”, “create a channel intro”."
   },
   "youtube-notetaker": {
     "name": "youtube-notetaker",
