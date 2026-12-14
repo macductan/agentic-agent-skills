@@ -1979,6 +1979,10 @@
     "name": "bdistill-knowledge-extraction",
     "description": "Extract structured domain knowledge from AI models in-session or from local open-source models via Ollama. No API key needed."
   },
+  "be-delusional": {
+    "name": "be-delusional",
+    "description": "Rewrite a prompt around a measurable stretch goal, a hard constraint and a verification plan when the user asks to push a target 10x or 100x."
+  },
   "beachhead-segment": {
     "name": "beachhead-segment",
     "description": "Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, winnable share and referrals."
@@ -3215,6 +3219,10 @@
     "name": "clean-code-guard",
     "description": "Review generated or changed production code with Clean Code, SOLID, DRY, KISS, YAGNI, and LLM-specific failure-mode checks."
   },
+  "clearprose-editorial": {
+    "name": "clearprose-editorial",
+    "description": "Review English prose with ClearProse MCP, compare paragraph edits and verify names, numbers, dates and quotes against the original."
+  },
   "clearstream-sec-edgar-xbrl": {
     "name": "clearstream-sec-edgar-xbrl",
     "description": "Fetch SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider XML, XBRL ratios, red flags, and RAG chunks via ClearStream MCP or Apify REST API."
@@ -3803,6 +3811,10 @@
     "name": "cost-optimization",
     "description": "Strategies and patterns for optimizing cloud costs across AWS, Azure, and GCP."
   },
+  "council": {
+    "name": "council",
+    "description": "Use for Council of High Intelligence deliberations, structured decision triads, opposing viewpoints and confidence-weighted votes on complex tradeoffs."
+  },
   "countdown-video": {
     "name": "countdown-video",
     "description": "Render an accurate countdown video with a frame-based clock, readable digits and a clear final beat."
@@ -3882,6 +3894,10 @@
   "cron-doctor": {
     "name": "cron-doctor",
     "description": "Diagnose and validate cron expressions before they ship. Catches the five silent death-traps: impossible dates that never fire, OR-semantics that fire too often, midnight spikes, uneven step drift, and leap-year February 29."
+  },
+  "cross-border-landed-cost-2026": {
+    "name": "cross-border-landed-cost-2026",
+    "description": "Estimate parcel landed cost and DDP price from dated duty, handling and tax inputs. Compare thresholds and flag infeasible margins."
   },
   "cross-chain-relayer-audit": {
     "name": "cross-chain-relayer-audit",
@@ -6092,6 +6108,10 @@
     "name": "git-lfs-pointer-payload-audit",
     "description": "Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local payload without fetching it."
   },
+  "git-name-status-path-parsing": {
+    "name": "git-name-status-path-parsing",
+    "description": "Read Git changed paths without losing quoted names or rename endpoints. Use for CI routing, change reports, and tools that consume git diff output."
+  },
   "git-pr-review": {
     "name": "git-pr-review",
     "description": "Generate a concise and structured PR description from commit history with minimal token usage"
@@ -7617,6 +7637,10 @@
     "name": "keyword-suggestion-tool",
     "description": "Keyword Suggestion Tool. Use when working with seed topic."
   },
+  "kickinpon": {
+    "name": "kickinpon",
+    "description": "Compare public Kickinpon workflows by phase, check reported compatibility and prepare a local plan before optional saves or reports."
+  },
   "kimi-delegate": {
     "name": "kimi-delegate",
     "description": "Delegate coding tasks to the Kimi Code CLI (`kimi`) only when the user"
@@ -7764,6 +7788,10 @@
   "launch-video": {
     "name": "launch-video",
     "description": "Use for launch video requests such as “make a launch video”, “create a product hype/sizzle film”."
+  },
+  "layer-guard": {
+    "name": "layer-guard",
+    "description": "Set up Layer Guard for AI coding tools when the user wants to reject misplaced new files before a write. Verify the local rules, MCP receipts and the host’s pre-write hook."
   },
   "ldraw-aircraft": {
     "name": "ldraw-aircraft",
@@ -8649,6 +8677,10 @@
     "name": "mcp-dependency-drift-audit",
     "description": "Statically audit MCP configs for mutable npm/npx package references before approval or CI, without executing discovered MCP servers."
   },
+  "mcp-ledger-blitz": {
+    "name": "mcp-ledger-blitz",
+    "description": "Audit MCP and agent skill manifests, check directory listings for duplicates and prepare a per-destination submission plan."
+  },
   "mcp-registry-lint": {
     "name": "mcp-registry-lint",
     "description": "Lint an MCP Registry manifest before publication."
@@ -8668,6 +8700,10 @@
   "mcp-wire-check": {
     "name": "mcp-wire-check",
     "description": "Check MCP initialization and tool listing before integrating an endpoint."
+  },
+  "mcpmails-physical": {
+    "name": "mcpmails-physical",
+    "description": "Quote USPS routes, verify addresses, proof designs, and mail physical postcards, letters, Certified Mail, checks, and EDDM via MCPMails MCP."
   },
   "md2video-audio": {
     "name": "md2video-audio",
@@ -9012,6 +9048,10 @@
   "mqtt5-session-recovery-testing": {
     "name": "mqtt5-session-recovery-testing",
     "description": "Compare one saved MQTT 5 CONNACK with known pre-reconnect session state and expected project fixture delivery IDs."
+  },
+  "mt5-backtest-ecn-auditor": {
+    "name": "mt5-backtest-ecn-auditor",
+    "description": "Audit local MetaTrader 5 Strategy Tester HTML reports for zero-commission bias, ECN fee drag, martingale lot ratios, and Ex-Top-5 dependency."
   },
   "mtls-configuration": {
     "name": "mtls-configuration",
@@ -10272,6 +10312,22 @@
   "power-user-cultivation": {
     "name": "power-user-cultivation",
     "description": "When the user wants to identify and nurture developer advocates, build champion programs, or turn active users into contributors and evangelists."
+  },
+  "powershell-json-timestamp-roundtrip": {
+    "name": "powershell-json-timestamp-roundtrip",
+    "description": "Preserve timestamp strings in PowerShell JSON round trips. Choose ConvertFrom-Json DateKind explicitly and verify offsets, precision, and string types."
+  },
+  "powershell-native-exit-propagation": {
+    "name": "powershell-native-exit-propagation",
+    "description": "Fix PowerShell CI wrappers that hide a failed native command after logging or post-processing. Preserve its exit code and verify the caller result."
+  },
+  "powershell-process-argument-list": {
+    "name": "powershell-process-argument-list",
+    "description": "Preserve native argv when PowerShell launches a child process. Diagnose flattened Start-Process arguments and verify spaces, empty values, and embedded quotes."
+  },
+  "powershell-whatif-child-process": {
+    "name": "powershell-whatif-child-process",
+    "description": "Fix PowerShell commands whose -WhatIf preview still writes through a child process. Gate child execution and verify preview and apply effects."
   },
   "powershell-windows": {
     "name": "powershell-windows",
@@ -14077,6 +14133,10 @@
     "name": "voiceover-narration-studio",
     "description": "Install and use the official AI Voiceover Generator package, pinned by digest, for paid hosted work on the Beatra service."
   },
+  "voxcpm-local-voice-design-clone": {
+    "name": "voxcpm-local-voice-design-clone",
+    "description": "Run OpenBMB/VoxCPM (Apache-2.0) and VoxCPM2 locally for 48 kHz multilingual Voice Design, controllable voice cloning, optional word timestamps, and FFmpeg loudness-ready narration export."
+  },
   "vpn-setup": {
     "name": "vpn-setup",
     "description": "Configure WireGuard, OpenVPN, and cloud VPNs. Implement secure remote"
@@ -14636,6 +14696,10 @@
   "youtube-seo-optimizer": {
     "name": "youtube-seo-optimizer",
     "description": ">"
+  },
+  "youtube-sponsor-discovery": {
+    "name": "youtube-sponsor-discovery",
+    "description": "Find brands that likely sponsored a YouTube video, channel's recent uploads, or niche, using the paid-promotion flag and description text via the Fetchproof API."
   },
   "youtube-summarizer": {
     "name": "youtube-summarizer",
