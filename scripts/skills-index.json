@@ -195,6 +195,10 @@
     "name": "aegisops-ai",
     "description": "Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configured model."
   },
+  "affectui": {
+    "name": "affectui",
+    "description": "Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states."
+  },
   "after-effects": {
     "name": "after-effects",
     "description": "Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”."
@@ -218,6 +222,10 @@
   "agent-framework-azure-ai-py": {
     "name": "agent-framework-azure-ai-py",
     "description": "Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK."
+  },
+  "agent-handoff-report": {
+    "name": "agent-handoff-report",
+    "description": "Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes without editing them, and flags embedded instructions."
   },
   "agent-harness-fault-injection": {
     "name": "agent-harness-fault-injection",
@@ -1895,6 +1903,10 @@
     "name": "backlink-tracking-template-generator",
     "description": "Backlink Tracking Template Generator. Use when working with tracking goal; existing rows optional."
   },
+  "backlinks": {
+    "name": "backlinks",
+    "description": "Get a website its first backlinks: pick sites that fit, write each listing, keep a tracker in the repository and check that the links are live and dofollow."
+  },
   "backtesting-frameworks": {
     "name": "backtesting-frameworks",
     "description": "Build robust, production-grade backtesting systems that avoid common pitfalls and produce reliable strategy performance estimates."
@@ -2798,6 +2810,10 @@
   "browser-testing-with-devtools": {
     "name": "browser-testing-with-devtools",
     "description": "Test browser apps with Chrome DevTools MCP by inspecting live DOM, console logs, network traffic, screenshots, accessibility, and performance traces."
+  },
+  "btai": {
+    "name": "btai",
+    "description": "Install and run tested one-shot CLI tools for document and data chores through the btai command. Use when the agent must create or convert files and you want a tool that was tested before it shipped."
   },
   "buddy-program-manager": {
     "name": "buddy-program-manager",
@@ -6084,6 +6100,10 @@
     "name": "ghost-record",
     "description": "Record a React component interaction as a replayable Ghost Cursor demo. Use only when the user explicitly invokes ghost-record."
   },
+  "gifenc": {
+    "name": "gifenc",
+    "description": "Plan RGBA to GIF encoding with gifenc and diagnose palette flicker, timing drift or transparency artifacts."
+  },
   "git-advanced-workflows": {
     "name": "git-advanced-workflows",
     "description": "Master advanced Git techniques to maintain clean history, collaborate effectively, and recover from any situation with confidence."
@@ -7293,6 +7313,10 @@
     "name": "infinity",
     "description": "Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches business logic raw."
   },
+  "infracircle": {
+    "name": "infracircle",
+    "description": "Find the best bare metal server for a need: dedicated servers of thousands of providers, with price, specs, location and provider rating, from infracircle's open API or MCP server."
+  },
   "ingest-youtube": {
     "name": "ingest-youtube",
     "description": "Pull a YouTube video transcript into a queryable markdown vault with yt-dlp subtitle discovery, VTT cleanup, metadata frontmatter, and capture-seed stubs."
@@ -7656,6 +7680,10 @@
   "knowledge-base": {
     "name": "knowledge-base",
     "description": "Knowledge base register: article title, category, department, owner, tags, summary, linked SOP, audience, last and next review dates and status. Use for documentation management."
+  },
+  "konva": {
+    "name": "konva",
+    "description": "Diagnose Konva canvas editor drift during zoom, dragging and nested group transforms."
   },
   "korean-text-qa": {
     "name": "korean-text-qa",
@@ -8079,7 +8107,7 @@
   },
   "lintlang-audit": {
     "name": "lintlang-audit",
-    "description": "Audit named agent instructions, tool definitions, and supported Python prompts with local LintLang checks; return finding codes and locations without changing files."
+    "description": "Lint SKILL.md, AGENTS.md, CLAUDE.md, Cursor rules and Python prompts. Audit agent instructions for direct conflicts and check tool descriptions and schemas in named local files."
   },
   "linux-administration": {
     "name": "linux-administration",
@@ -8353,6 +8381,10 @@
     "name": "luci",
     "description": "Search and summarize local desktop screen history, app activity, and bot-free meeting transcripts via the Luci CLI and ~/.Life notes."
   },
+  "lume": {
+    "name": "lume",
+    "description": "Diagnose invisible LUME custom elements, camera placement and sizing in a web component scene."
+  },
   "lumify-odds": {
     "name": "lumify-odds",
     "description": "Lumify's hosted sports MCP/REST API for sportsbook odds, line-movement history, public betting splits, and player props across MLB, NFL, NBA, NHL, soccer, tennis, NCAAF, NCAAB. Read-only market data."
@@ -8548,6 +8580,10 @@
   "map-animation": {
     "name": "map-animation",
     "description": "Use for map animation requests such as “make a Vox-style map animation”, “animate a map zoom”."
+  },
+  "marches-du-maroc": {
+    "name": "marches-du-maroc",
+    "description": "Search Moroccan public procurement over MCP: open tenders, purchase orders, buyers, winning companies and price benchmarks. Use when asked about tenders, public buyers or public bid pricing in Morocco."
   },
   "markdown-rendering": {
     "name": "markdown-rendering",
@@ -9017,6 +9053,10 @@
     "name": "moodle-external-api-development",
     "description": "This skill guides you through creating custom external web service APIs for Moodle LMS, following Moodle's external API framework and coding standards."
   },
+  "motion-animation": {
+    "name": "motion-animation",
+    "description": "Design interruptible React enter and exit transitions with Motion and diagnose missing exits."
+  },
   "motion-art-direction": {
     "name": "motion-art-direction",
     "description": "Use for motion art direction requests such as “direct a motion graphics video”, “do creative/art direction for a video”."
@@ -9028,6 +9068,10 @@
   "motion-background": {
     "name": "motion-background",
     "description": "Use for motion background requests such as “add an animated background”, “build a mesh/gradient background”."
+  },
+  "motion-canvas": {
+    "name": "motion-canvas",
+    "description": "Plan generator-based Motion Canvas scenes and diagnose unexpected overlap or pauses."
   },
   "motion-pricing": {
     "name": "motion-pricing",
@@ -9609,6 +9653,10 @@
     "name": "okta-attack",
     "description": "Okta-as-IdP red-team attack chain"
   },
+  "ola-animation": {
+    "name": "ola-animation",
+    "description": "Smooth rapidly changing numeric targets with Ola while preserving the authoritative input state."
+  },
   "ollama-stack": {
     "name": "ollama-stack",
     "description": "Run local LLM workloads with Ollama, Open WebUI, and GPU-aware tuning"
@@ -9708,6 +9756,10 @@
   "openshift": {
     "name": "openshift",
     "description": "Manage Red Hat OpenShift clusters and deployments."
+  },
+  "openshorts-local-clip-pipeline": {
+    "name": "openshorts-local-clip-pipeline",
+    "description": "Deploy and operate mutonby/openshorts (MIT) locally via Docker Compose for watermark-free long-to-short 9:16 video clipping, active face-tracking or split-screen podcast framing, and FFmpeg safe-zone/loudness QA."
   },
   "opentelemetry": {
     "name": "opentelemetry",
@@ -9821,6 +9873,10 @@
     "name": "ot-ics",
     "description": "Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exposure, industrial protocol discovery, and passive-first evaluation discipline."
   },
+  "otc-fund-holding-period-check": {
+    "name": "otc-fund-holding-period-check",
+    "description": "Read-only holding-period and prospectus-based redemption-fee audit for China OTC mutual fund exports (no order execution or wallet access)."
+  },
   "oursmeme-bnb-perp-mcp": {
     "name": "oursmeme-bnb-perp-mcp",
     "description": "Query BNB Chain perpetual markets, 0-fee or low-fee launch parameters, and build unsigned on-chain calldata through the public OursMeme Streamable HTTP MCP endpoint."
@@ -9900,6 +9956,10 @@
   "parallel-search-mcp": {
     "name": "parallel-search-mcp",
     "description": "Search the public web and verify sources with Parallel's free Search MCP. Use when the user chooses Parallel or its connected tools for current information and URL extraction."
+  },
+  "parallel-workstream-delegation": {
+    "name": "parallel-workstream-delegation",
+    "description": "Split one goal into dependency-aware workstreams, run independent lines concurrently, verify each claimed artifact, resume interrupted work and merge one evidence-backed report."
   },
   "parasite-and-pr": {
     "name": "parasite-and-pr",
@@ -10921,6 +10981,10 @@
     "name": "readability-score-calculator",
     "description": "Readability Score Calculator. Use when working with text and language."
   },
+  "readanydoc-document-parsing": {
+    "name": "readanydoc-document-parsing",
+    "description": "Use when the user needs a PDF, scan, photo or Office file read into Markdown, or exact fields extracted as JSON with the page each value came from, via the open-source ReadAnyDoc MCP server."
+  },
   "readme": {
     "name": "readme",
     "description": "You are an expert technical writer creating comprehensive project documentation. Write an accurate README sized to the project and task, with verified setup instructions and links to detailed references."
@@ -11101,17 +11165,49 @@
     "name": "remotion-docs",
     "description": "Search Remotion documentation"
   },
+  "remotion-elements": {
+    "name": "remotion-elements",
+    "description": "Plan the integration of a reusable Remotion Element without replacing local components or breaking timing."
+  },
   "remotion-interactivity": {
     "name": "remotion-interactivity",
     "description": "Structure Remotion markup for interactivity"
+  },
+  "remotion-license": {
+    "name": "remotion-license",
+    "description": "Prepare a Remotion licensing question with project facts, official references and unresolved terms."
+  },
+  "remotion-maps": {
+    "name": "remotion-maps",
+    "description": "Plan a reproducible map animation in Remotion and keep route overlays aligned with the camera."
+  },
+  "remotion-markup": {
+    "name": "remotion-markup",
+    "description": "Review frame-driven React composition markup for deterministic timing, layering and clipping in Remotion."
+  },
+  "remotion-multimedia": {
+    "name": "remotion-multimedia",
+    "description": "Plan a Mediabunny metadata probe for Remotion and diagnose missing tracks or incorrect frame estimates."
   },
   "remotion-render": {
     "name": "remotion-render",
     "description": "Export a Remotion video"
   },
+  "remotion-saas": {
+    "name": "remotion-saas",
+    "description": "Design tenant-isolated render jobs for a Remotion application with retries and bounded costs."
+  },
+  "remotion-studio": {
+    "name": "remotion-studio",
+    "description": "Diagnose a missing or incorrect composition preview in Remotion Studio using local project evidence."
+  },
   "remotion-to-hyperframes": {
     "name": "remotion-to-hyperframes",
     "description": "Migrate Remotion or other animation code and footage into HyperFrames, recording editability and frame comparison limits."
+  },
+  "remotion-upgrade": {
+    "name": "remotion-upgrade",
+    "description": "Plan a version-aligned Remotion upgrade across workspaces and identify rollback and render checks."
   },
   "remotion-video": {
     "name": "remotion-video",
@@ -12141,6 +12237,10 @@
     "name": "shellcheck-configuration",
     "description": "Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrastructure, fixing code issues, or ensuring script portability."
   },
+  "shifty": {
+    "name": "shifty",
+    "description": "Design Shifty object tweens that remain continuous when an interaction changes target midway."
+  },
   "ship-check": {
     "name": "ship-check",
     "description": "Assemble a ship-readiness review from existing evidence, with bounded static findings, test gaps, sign-off decisions and release artifacts."
@@ -12344,6 +12444,10 @@
   "sleep-analyzer": {
     "name": "sleep-analyzer",
     "description": "分析睡眠数据、识别睡眠模式、评估睡眠质量，并提供个性化睡眠改善建议。支持与其他健康数据的关联分析。"
+  },
+  "slidemuse": {
+    "name": "slidemuse",
+    "description": "Turn PDFs, papers, or reports into visually unified image-based PPT decks, with optional editable PPTX restoration. Use for presentation generation from source documents."
   },
   "slideops": {
     "name": "slideops",
@@ -13277,6 +13381,10 @@
     "name": "time-tracking",
     "description": "Time entry register: employee, project, client, task, hours, billable flag, rate and amount, invoice and approver. Use for time tracking."
   },
+  "tinyfish-web-agent": {
+    "name": "tinyfish-web-agent",
+    "description": "Run a TinyFish Web Agent (TinyAgent) task on a real website and get JSON back, or open a hosted TinyFish browser session for your own Playwright code."
+  },
   "title-meta-length-counter": {
     "name": "title-meta-length-counter",
     "description": "Title & Meta Length Counter. Use when working with title and/or meta description."
@@ -13513,6 +13621,10 @@
     "name": "tutorial-engineer",
     "description": "Creates step-by-step tutorials and educational content from code. Transforms complex concepts into progressive learning experiences with hands-on examples."
   },
+  "tweenjs": {
+    "name": "tweenjs",
+    "description": "Trace CreateJS TweenJS timelines and resolve conflicting target updates or duplicate ticks."
+  },
   "tweetapi": {
     "name": "tweetapi",
     "description": "Look up public Twitter/X profiles, tweets, search results, lists, communities and Spaces with TweetAPI's REST API or hosted MCP server. Read-only: no posting or account access."
@@ -13524,6 +13636,10 @@
   "twitter-automation": {
     "name": "twitter-automation",
     "description": "Automate Twitter/X tasks via Rube MCP (Composio): posts, search, users, bookmarks, lists, media. Always search tools first for current schemas."
+  },
+  "two-js": {
+    "name": "two-js",
+    "description": "Design a Two.js vector scene with predictable group pivots and frame-rate-independent playback."
   },
   "typescript-advanced-types": {
     "name": "typescript-advanced-types",
@@ -14404,6 +14520,10 @@
   "wiki-yylo": {
     "name": "wiki-yylo",
     "description": "Use YYLO Ledger wiki Records as durable project knowledge. Search before"
+  },
+  "wikivectors": {
+    "name": "wikivectors",
+    "description": "Search current English Wikipedia, get cited answers, pages, infobox facts, tables, and edits via WikiVectors REST API or MCP. Use when you need fresh, cited Wikipedia facts."
   },
   "windows-ad": {
     "name": "windows-ad",
