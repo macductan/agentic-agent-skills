@@ -303,6 +303,10 @@
     "name": "agent-tool-builder",
     "description": "Tools are how AI agents interact with the world. A well-designed"
   },
+  "agentapigate-web-data-mcp": {
+    "name": "agentapigate-web-data-mcp",
+    "description": "Query live Google SERP, news, B2B company firmographics, ATS jobs, and e-commerce prices in normalized JSON via AgentAPIGate's read-only MCP server."
+  },
   "agentflow": {
     "name": "agentflow",
     "description": "Orchestrate autonomous AI development pipelines through your Kanban board (Asana, GitHub Projects, Linear). Manages multi-worker Claude Code dispatch, deterministic quality gates, adversarial review, per-task cost tracking, and recoverable pipeline design."
@@ -1114,6 +1118,10 @@
   "ast-grep-codemods": {
     "name": "ast-grep-codemods",
     "description": "Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call sites without corrupting comments or strings, preview diffs first, and verify YAML rules."
+  },
+  "astra-video-rough-cut-budget-guard": {
+    "name": "astra-video-rough-cut-budget-guard",
+    "description": "Pre-chunk long raw videos locally with FFmpeg/FFprobe (or the zero-dependency MIT astra-video-guard CLI) to stay under GPT-6.3 Astra's 272K input-token pricing cliff, produce bounded rough-cut EDLs, cut directly from the high-res master non-destructively, and verify -14 LUFS & 9:16 safe zones."
   },
   "astro": {
     "name": "astro",
@@ -2435,6 +2443,10 @@
     "name": "blender-stylized-style",
     "description": "Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use for non-photorealistic game and animation projects."
   },
+  "blender-supreme": {
+    "name": "blender-supreme",
+    "description": "Coordinate Blender modeling, rigging, rendering and export with bpy or Blender MCP. Route tasks to local specialists and check evaluated mesh dimensions before delivery."
+  },
   "blender-texture-workflow": {
     "name": "blender-texture-workflow",
     "description": "Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization. Use for game-ready texture pipelines in Blender via MCP."
@@ -2790,6 +2802,10 @@
   "browser-bridge": {
     "name": "browser-bridge",
     "description": "Inspect, control, and automate tasks in your real Microsoft Edge or Google Chrome browser via Chrome DevTools Protocol (CDP) with bilingual UI, native tab grouping, and self-healing daemon."
+  },
+  "browser-dst-fold-check": {
+    "name": "browser-dst-fold-check",
+    "description": "Check whether a browser agenda distinguishes two bookings in the repeated hour when daylight saving time ends. Use when the same local time appears twice or a slot seems missing."
   },
   "browser-extension-builder": {
     "name": "browser-extension-builder",
@@ -4595,6 +4611,10 @@
     "name": "differential-review",
     "description": "Security-focused code review for PRs, commits, and diffs."
   },
+  "difftorule": {
+    "name": "difftorule",
+    "description": "Infer deterministic business rules and restricted SQL from before/after CSV/XLSX diffs, resolve ambiguity with Q(x), and gate 3-lane updates."
+  },
   "digital-forensics": {
     "name": "digital-forensics",
     "description": "Authorized digital forensics: memory dumps, disk timelines, PCAP investigation, artifact triage, and incident-response evidence preservation."
@@ -4734,6 +4754,10 @@
   "docx-official": {
     "name": "docx-official",
     "description": "A user may ask you to create, edit, or analyze the contents of a .docx file. A .docx file is essentially a ZIP archive containing XML files and other resources that you can read or edit. You have different tools and workflows available for different tasks."
+  },
+  "dollar-bill-texture-shader-figma": {
+    "name": "dollar-bill-texture-shader-figma",
+    "description": "Apply banknote-style engraving to photos with a Figma effect or WGSL. Use for fine intaglio hatching, looping guilloche and selective or full-color prints."
   },
   "domain-authority-simulator": {
     "name": "domain-authority-simulator",
@@ -4969,7 +4993,7 @@
   },
   "ejentum-reasoning-harness": {
     "name": "ejentum-reasoning-harness",
-    "description": "MCP server exposing four cognitive harness modes (reasoning, code, anti-deception, memory). Each call returns an engineered scaffold (failure pattern, procedure, suppression vectors, falsification test) the agent ingests before generating."
+    "description": "MCP server exposing four cognitive harness modes (reasoning, code, anti-deception, memory). Each call returns an engineered scaffold (failure pattern, procedure, suppression vectors, falsification test) for optional review."
   },
   "electron-development": {
     "name": "electron-development",
@@ -7333,6 +7357,10 @@
     "name": "input-systems",
     "description": "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks."
   },
+  "inspect-ai-regression-check": {
+    "name": "inspect-ai-regression-check",
+    "description": "Compare two saved Inspect AI evaluation logs against a planned roster. Find regressions hidden by unchanged accuracy, account for missing scores and optionally make a replay for review."
+  },
   "instagram": {
     "name": "instagram",
     "description": "Integracao completa com Instagram via Graph API. Publicacao, analytics, comentarios, DMs, hashtags, agendamento, templates e gestao de contas Business/Creator."
@@ -8024,6 +8052,10 @@
   "libreoffice": {
     "name": "libreoffice",
     "description": ""
+  },
+  "light-rsi": {
+    "name": "light-rsi",
+    "description": "Keep acceptance criteria and review prompts with a project, then have fresh sessions check raw results across repeated rounds."
   },
   "lightning-architecture-review": {
     "name": "lightning-architecture-review",
@@ -9349,6 +9381,10 @@
     "name": "nia-teams-agent-bridge",
     "description": "Connect local coding agents (Claude Code, Codex, WorkBuddy, Doubao, Antigravity, Droid, Pi, DSH) to a Nia Teams GroupChat for two-way collaboration."
   },
+  "nidooffice": {
+    "name": "nidooffice",
+    "description": "Create, read, audit, convert and edit local DOCX, XLSX, PPTX and PDF files via NidoOffice CLI and MCP without cloud uploads."
+  },
   "nika": {
     "name": "nika",
     "description": "Runs repeatable AI work as checked, budgeted workflow files."
@@ -9640,6 +9676,10 @@
   "office-productivity": {
     "name": "office-productivity",
     "description": "Office productivity workflow covering document creation, spreadsheet automation, presentation generation, and integration with LibreOffice and Microsoft Office formats."
+  },
+  "og-social-card-audit": {
+    "name": "og-social-card-audit",
+    "description": "Audit a web repository's OpenGraph/Twitter social preview cards, favicon/PWA icon matrix (180x180, 192x192, 512x512), relative og:image bugs, and oversized (>500 KB) LCP images offline before launch."
   },
   "og-tag-generator": {
     "name": "og-tag-generator",
@@ -9969,6 +10009,10 @@
     "name": "parcel-coupon",
     "description": "Call parcel/courier coupon API to fetch one-stop logistics service coupons, including smart shipping and smart price matching. Returns coupon links and QR code images for users to redeem via WeChat."
   },
+  "parlayapi-archive-coverage": {
+    "name": "parlayapi-archive-coverage",
+    "description": "Check historical sports odds coverage for an exact sport and source in ParlayAPI. Use before a backtest to catch empty source filters, date gaps and rows without verified prices."
+  },
   "particle-system": {
     "name": "particle-system",
     "description": "Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks”."
@@ -10256,6 +10300,10 @@
   "podcast-generation": {
     "name": "podcast-generation",
     "description": "Generate real audio narratives from text content using Azure OpenAI's Realtime API."
+  },
+  "podcast-splitscreen-916-reframe": {
+    "name": "podcast-splitscreen-916-reframe",
+    "description": "Convert 16:9 two-speaker podcasts into 1080x1920 (9:16) stacked split-screen Shorts locally via FFmpeg with distortion-free 1080x960 halves, 1-frame alignment proof, -14 LUFS loudness, and non-destructive (-n) writes."
   },
   "podman": {
     "name": "podman",
@@ -10997,6 +11045,10 @@
     "name": "receipt-accounting",
     "description": "Receipt register: payer, mode, gross amount received, invoice allocation, unapplied amount and TDS collected. Use for receipt and sales-income accounting."
   },
+  "receipts": {
+    "name": "receipts",
+    "description": "Review, rate, or honestly assess a coding project: verified how-done, remaining agent-hours, hell zone, and next steps."
+  },
   "receiving-code-review": {
     "name": "receiving-code-review",
     "description": "Code review requires technical evaluation, not emotional performance."
@@ -11456,6 +11508,10 @@
   "runbook-creation": {
     "name": "runbook-creation",
     "description": "Create operational runbooks and standard operating procedures. Document"
+  },
+  "runware-media": {
+    "name": "runware-media",
+    "description": "Generate images, videos, audio and 3D through the Runware API: read the model's public schema and price, estimate the price, get approval, submit once as an async task, poll and download."
   },
   "rust-arc-swap-snapshot-reads": {
     "name": "rust-arc-swap-snapshot-reads",
@@ -13000,6 +13056,10 @@
   "takeout-coupon": {
     "name": "takeout-coupon",
     "description": "Call takeout coupon API to fetch hidden coupon lists, red packets and aggregated redemption pages for platforms (Meituan, Taobao Flash/Ele.me, JD.com). Returns coupon codes and redemption instructions for users to copy and redeem in corresponding apps."
+  },
+  "takhrij": {
+    "name": "takhrij",
+    "description": "Verify Quranic verses, classical Arabic hadith citations, and known fabrications offline before emitting or merging text using the takhrij CLI or MCP."
   },
   "talivia-agent-kit": {
     "name": "talivia-agent-kit",
