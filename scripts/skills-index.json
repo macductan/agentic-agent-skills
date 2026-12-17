@@ -2347,6 +2347,10 @@
     "name": "blender-materials",
     "description": "Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production shading in Blender via MCP."
   },
+  "blender-medical-animation": {
+    "name": "blender-medical-animation",
+    "description": "Create educational 3D anatomy animations in Blender with Python, including exploded views, tracked labels, anatomical mesh checks and verified FFmpeg exports."
+  },
   "blender-meshy-3d": {
     "name": "blender-meshy-3d",
     "description": "Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for Meshy, text-to-3D, image-to-3D, multi-image-to-3D, and Meshy retexture."
@@ -5936,6 +5940,10 @@
     "name": "gemini-agents",
     "description": "''Ask Gemini'', ''have Gemini build or review this'': Google''s Antigravity CLI as a partner. It may break Google''s terms on a consumer plan, so the user agrees first."
   },
+  "gemini-api-cli": {
+    "name": "gemini-api-cli",
+    "description": "Use the gemini-api shell client to preview Gemini requests, analyze files, transcribe recordings, generate media and inspect managed agent runs."
+  },
   "gemini-api-dev": {
     "name": "gemini-api-dev",
     "description": "Use this skill when building applications with Gemini API hosted models, including Gemini and Gemma 4, working with multimodal content (text, images, audio, video), implementing function calling, using structured outputs, or needing current model specifications."
@@ -5971,6 +5979,10 @@
   "generative-illustration": {
     "name": "generative-illustration",
     "description": "Animate an original illustration with procedural shapes and layered motion while keeping its composition legible."
+  },
+  "genie-4-live-world": {
+    "name": "genie-4-live-world",
+    "description": "Build or migrate interactive Genie 4 worlds using Live Interactions, scoped browser tokens, WebRTC or WebSocket, keyboard controls and explicit session shutdown."
   },
   "geo-audit": {
     "name": "geo-audit",
@@ -7492,6 +7504,10 @@
   "isometric-animation": {
     "name": "isometric-animation",
     "description": "Use for isometric animation requests such as “make an isometric animation”, “build a 2.5D isometric scene”."
+  },
+  "isometric-technical-svg": {
+    "name": "isometric-technical-svg",
+    "description": "Draw dimension-driven isometric SVG diagrams of hardware, stacked modules and exploded assemblies with aligned details, readable outlines and a fitted viewBox."
   },
   "issue-grievance-tracker": {
     "name": "issue-grievance-tracker",
