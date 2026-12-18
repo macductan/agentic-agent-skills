@@ -1167,6 +1167,10 @@
     "name": "attendance",
     "description": "Daily attendance register: check-in and check-out, hours worked, work mode, late minutes, leave and regularisation flags, as CSV, SQL, JSON Schema or Notion on request. Use for payroll input."
   },
+  "au-privacy-adm-compliance": {
+    "name": "au-privacy-adm-compliance",
+    "description": "Audit Australian software, AI workflows, and privacy policies against Privacy Act APP 1.7-1.9 ADM, APP 8 cross-border, ATO ABN/GST, and call-recording rules."
+  },
   "audio-design": {
     "name": "audio-design",
     "description": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings."
@@ -3643,6 +3647,10 @@
     "name": "computer-use-agents",
     "description": "Build AI agents that interact with computers like humans do -"
   },
+  "computer-use-mini": {
+    "name": "computer-use-mini",
+    "description": "Drive a real signed-in Chrome browser, background desktop GUI, persistent PTY shells, and local files via the computer-use-mini (mini-mcpd) Streamable HTTP MCP server."
+  },
   "computer-vision-expert": {
     "name": "computer-vision-expert",
     "description": "Computer vision pipeline design and evaluation. Specialized in YOLO26, Segment Anything 3 (SAM 3), Vision Language Models, and real-time spatial analysis."
@@ -4794,6 +4802,10 @@
   "dopamine-talk": {
     "name": "dopamine-talk",
     "description": "Cut file-path recaps, trailing hedging disclaimers, boilerplate padding, and unasked critic-gates from coding agent replies. Use for direct explanations or architecture ideas."
+  },
+  "dora-metrics": {
+    "name": "dora-metrics",
+    "description": "Compute a repo's five DORA metrics from git history and real deploy records, rate them against DORA 2024 levels, and explain each change failure. Use for delivery metrics questions."
   },
   "dos-verify-done-claims": {
     "name": "dos-verify-done-claims",
@@ -5971,6 +5983,10 @@
   "geminiignore-finops": {
     "name": "geminiignore-finops",
     "description": "Configure and optimize .geminiignore files for AI context window efficiency and token cost reduction (FinOps)."
+  },
+  "gemlatch-delegate": {
+    "name": "gemlatch-delegate",
+    "description": "Delegate read-only repo recon, code review, or second opinions to Gemini Web via GemLatch to preserve scarce host quota."
   },
   "generate-nanobanana": {
     "name": "generate-nanobanana",
@@ -8497,6 +8513,10 @@
     "name": "magic-animator",
     "description": "AI-powered animation tool for creating motion in logos, UI, icons, and social media assets."
   },
+  "magic-hour-image-to-video": {
+    "name": "magic-hour-image-to-video",
+    "description": "Animate a still frame into video with Magic Hour MCP or API: inspect the start frame first, direct subject and camera motion, and verify the rendered clip."
+  },
   "magic-ui-generator": {
     "name": "magic-ui-generator",
     "description": "Utilizes Magic by 21st.dev to generate, compare, and integrate multiple production-ready UI component variations."
@@ -8992,6 +9012,10 @@
   "mock-hunter": {
     "name": "mock-hunter",
     "description": "Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcoded values, LLM-generated metrics, and broken endpoints. Outputs a markdown report with REAL/MOCK/LLM/HARDCODED/BROKEN/UNKNOWN verdicts per visible value."
+  },
+  "model-handoff": {
+    "name": "model-handoff",
+    "description": "Pack a bounded (<1,500 est. tokens) HANDOFF.md snapshot before switching models or sessions without re-reading raw chat logs."
   },
   "model-registry-governance": {
     "name": "model-registry-governance",
@@ -9553,6 +9577,10 @@
     "name": "occupational-health-analyzer",
     "description": "分析职业健康数据、识别工作相关健康风险、评估职业健康状况、提供个性化职业健康建议。支持与睡眠、运动、心理健康等其他健康数据的关联分析。"
   },
+  "oceandive": {
+    "name": "oceandive",
+    "description": "Supervise OceanDive v1.0.1 on macOS/Windows: zero-key desktop control in Antigravity/DSH or Gemini Live voice+screen, Guide annotations, semantic targeting, and a hard local Safety Gate."
+  },
   "ocfl-inventory-content-manifest-audit": {
     "name": "ocfl-inventory-content-manifest-audit",
     "description": "Resolve a selected OCFL version state by digest and detect contradictory logical or manifest path assignments."
@@ -10029,6 +10057,10 @@
     "name": "parlayapi-archive-coverage",
     "description": "Check historical sports odds coverage for an exact sport and source in ParlayAPI. Use before a backtest to catch empty source filters, date gaps and rows without verified prices."
   },
+  "parrotrank": {
+    "name": "parrotrank",
+    "description": "Run offline aeo-lint technical checks and authorized ParrotRank MCP or CLI queries for Google SERP ranks, Core Web Vitals, and 4-engine AI citations."
+  },
   "particle-system": {
     "name": "particle-system",
     "description": "Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks”."
@@ -10316,6 +10348,10 @@
   "podcast-generation": {
     "name": "podcast-generation",
     "description": "Generate real audio narratives from text content using Azure OpenAI's Realtime API."
+  },
+  "podcast-local-notes": {
+    "name": "podcast-local-notes",
+    "description": "Transcribe podcasts locally with zero-HF_TOKEN diarization, synthesize bilingual structured notes in 8 languages, and export to Obsidian, Notion, Readwise, Anki, or SRT."
   },
   "podcast-splitscreen-916-reframe": {
     "name": "podcast-splitscreen-916-reframe",
@@ -10973,6 +11009,10 @@
     "name": "rclone-cli",
     "description": "Use when working with rclone to compare storage backends, interpret flags or plan a transfer. Verify endpoints, direction and deletion risks before running a command."
   },
+  "rds-pg14-audit": {
+    "name": "rds-pg14-audit",
+    "description": "Estimate AWS RDS PostgreSQL 11-14 Extended Support surcharges from Terraform, CDK, CloudFormation or instance JSON. Use when asked what staying on RDS PostgreSQL 14 will cost."
+  },
   "re-create": {
     "name": "re-create",
     "description": "Completely delete and rewrite a file or module from scratch when structural rot makes patching impossible."
@@ -11429,6 +11469,10 @@
     "name": "risk-metrics-calculation",
     "description": "Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use when measuring portfolio risk, implementing risk limits, or building risk monitoring systems."
   },
+  "rizamo-social-publishing": {
+    "name": "rizamo-social-publishing",
+    "description": "Publish, schedule and measure social media posts and answer comments through Rizamo's MCP server or REST API, with the user's yes before anything goes live."
+  },
   "robius-app-architecture": {
     "name": "robius-app-architecture",
     "description": "|"
@@ -11832,6 +11876,10 @@
   "scarf-single-cell": {
     "name": "scarf-single-cell",
     "description": "Analyze single-cell RNA-seq at million-cell scale with Scarf: out-of-core Zarr stores on disk or object storage, provenance-tracked artifacts, audited QC, clustering, markers and donor comparisons."
+  },
+  "scenepond-media": {
+    "name": "scenepond-media",
+    "description": "Generate voiced AI videos (Seedance 2.5, HappyWan 45s lip-sync) and 4K images through Scenepond's asynchronous tasks API with live schema checks and idempotent polling."
   },
   "schema-markup": {
     "name": "schema-markup",
@@ -12348,6 +12396,10 @@
   "shopify-firebase-app": {
     "name": "shopify-firebase-app",
     "description": "Scaffold, extend and deploy Shopify embedded apps on Firebase with Nitrogen. Use for a Shopify app on Cloud Functions, Firestore and Hosting, or inside a Nitrogen project."
+  },
+  "shopify-jan1-audit": {
+    "name": "shopify-jan1-audit",
+    "description": "Audit a Shopify app repo for the January 2027 network access and token deadlines, webhook version and GDPR topics. Use when asked if an app is ready or could be delisted."
   },
   "shopify-review-triage": {
     "name": "shopify-review-triage",
@@ -13321,6 +13373,10 @@
     "name": "testing-qa",
     "description": "Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, browser automation, and quality assurance."
   },
+  "testmu-embody": {
+    "name": "testmu-embody",
+    "description": "Lease a real iPhone, Android phone, iOS Simulator, Android emulator, macOS VM or Linux desktop through the TestMu Embody MCP server to run, debug and check apps."
+  },
   "testng-skill": {
     "name": "testng-skill",
     "description": "Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configuration, and listeners. Use when user mentions \"TestNG\", \"@DataProvider\", \"testng.xml\", \"groups\". Triggers on: \"TestNG\", \"@DataProvider\", \"testng.xml\", \"TestNG suite\", \"parallel tests Java\"."
@@ -14281,6 +14337,10 @@
     "name": "visibility-index-calculator",
     "description": "Visibility Index Calculator. Use when working with keyword weights and rank-to-CTR mapping with rankings."
   },
+  "visual-diff-gate-lite": {
+    "name": "visual-diff-gate-lite",
+    "description": "Verify a visual claim (screen, page, render, image) against a real reference capture across eight defect classes before reporting it matching, correct, or fixed. MATCH, DEFECT, or UNVERIFIED."
+  },
   "visual-emotion-engineer": {
     "name": "visual-emotion-engineer",
     "description": "Create a visual direction brief for color, typography, imagery, and hierarchy when design must support a defined emotion, culture, and accessibility needs."
@@ -14868,6 +14928,10 @@
   "yir-media": {
     "name": "yir-media",
     "description": "Generate images, videos, audio and 3D models through the Yir API: one key for many models, quote first, submit once with an idempotency key, poll and download."
+  },
+  "yolf": {
+    "name": "yolf",
+    "description": "Set up, verify, and use YOLF for training-free adaptive small-object detection on high-resolution, aerial, satellite, and surveillance imagery."
   },
   "youtube-automation": {
     "name": "youtube-automation",
