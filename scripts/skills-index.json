@@ -8293,6 +8293,16 @@
     "name": "local-llm-expert",
     "description": "Master local LLM inference, model selection, VRAM optimization, and local deployment using Ollama, llama.cpp, vLLM, and LM Studio. Expert in quantization formats (GGUF, EXL2) and local AI privacy."
   },
+  "local-plan-orchestrator": {
+    "name": "local-plan-orchestrator",
+    "description": ">-",
+    "path": "skills/custom/local-plan-orchestrator"
+  },
+  "local-problem-workflow": {
+    "name": "local-problem-workflow",
+    "description": ">-",
+    "path": "skills/custom/local-problem-workflow"
+  },
   "local-schema-builder": {
     "name": "local-schema-builder",
     "description": "Local Schema Builder. Use when working with business facts, page URL and actual address or service area."
@@ -8304,6 +8314,11 @@
   "local-skill-installer": {
     "name": "local-skill-installer",
     "description": "Validate and install explicitly selected local skill trees into a workspace, with full-tree Claude registration, backups and ZIP packaging."
+  },
+  "local-system-audit-refactor": {
+    "name": "local-system-audit-refactor",
+    "description": ">-",
+    "path": "skills/custom/local-system-audit-refactor"
   },
   "location-based-content-idea-generator": {
     "name": "location-based-content-idea-generator",
