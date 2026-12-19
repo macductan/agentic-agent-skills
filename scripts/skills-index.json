@@ -359,6 +359,10 @@
     "name": "agenttrace-session-audit",
     "description": "Audit local AI coding-agent sessions with agenttrace for cost, tool failures, latency, anomalies, health, diffs, and CI gates."
   },
+  "aglit": {
+    "name": "aglit",
+    "description": "Set up remote control of Mac and Windows computers with the Aglit CLI, then control one or many of them from a web Console or phone app."
+  },
   "agy-auto": {
     "name": "agy-auto",
     "description": "Configure agy-auto PreToolUse security gate to run Antigravity CLI (agy) unattended with layered policy controls instead of --dangerously-skip-permissions."
@@ -3631,6 +3635,10 @@
     "name": "component-canvas",
     "description": "Build an interactive pan-and-zoom canvas for a project's live UI components and their variants."
   },
+  "compose-migration-preflight": {
+    "name": "compose-migration-preflight",
+    "description": "Compare two secret-stripped normalized Docker Compose JSON snapshots before moving a service, renaming a project, or splitting a stack."
+  },
   "composition-patterns": {
     "name": "composition-patterns",
     "description": "Use when working with composition-patterns tasks or workflows"
@@ -6000,6 +6008,10 @@
     "name": "genie-4-live-world",
     "description": "Build or migrate interactive Genie 4 worlds using Live Interactions, scoped browser tokens, WebRTC or WebSocket, keyboard controls and explicit session shutdown."
   },
+  "genmagic-media": {
+    "name": "genmagic-media",
+    "description": "Generate AI videos, images, music, speech, and vector assets via GenMagic OpenAI-compatible REST API, MCP server, or keyless MPP/x402 endpoints."
+  },
   "geo-audit": {
     "name": "geo-audit",
     "description": "Full website GEO+SEO audit with parallel subagent delegation."
@@ -7617,6 +7629,10 @@
     "name": "jobs-to-be-done-analyst",
     "description": "Uncover the functional, emotional and social jobs a customer hires a product to do: progress state, hiring trigger, alternatives, success criteria, JTBD map. Use when you need to understand why users buy, switch or churn, or to anchor positioning, messaging and onboarding in real jobs."
   },
+  "joinguard": {
+    "name": "joinguard",
+    "description": "Answer data questions from a SQL database with checked SQL. Use for how much, how many, top or trend questions, or to check an analytics query before trusting it."
+  },
   "jq": {
     "name": "jq",
     "description": "Expert jq usage for JSON querying, filtering, transformation, and pipeline integration. Practical patterns for real shell workflows."
@@ -8277,6 +8293,10 @@
     "name": "load-balancing",
     "description": "Configure load balancers and traffic distribution. Implement health checks"
   },
+  "local-business-demo-pitch": {
+    "name": "local-business-demo-pitch",
+    "description": "Run demo-first local business outreach: verify a shop's facts, build a demo site, draft a pitch for human approval, and track follow-ups. Use to find first website clients."
+  },
   "local-citation-finder": {
     "name": "local-citation-finder",
     "description": "Local Citation Finder. Use when working with business category and service location."
@@ -8667,6 +8687,10 @@
   "marches-du-maroc": {
     "name": "marches-du-maroc",
     "description": "Search Moroccan public procurement over MCP: open tenders, purchase orders, buyers, winning companies and price benchmarks. Use when asked about tenders, public buyers or public bid pricing in Morocco."
+  },
+  "mare-liberum": {
+    "name": "mare-liberum",
+    "description": "Ask a public, shared index which source fits a lookup before searching the web. Use for package versions, API docs, law texts, repositories or public data when the user accepts an outside service."
   },
   "markdown-rendering": {
     "name": "markdown-rendering",
@@ -9844,6 +9868,10 @@
     "name": "openclaw-security-hardening",
     "description": "Harden OpenClaw self-hosted environments with baseline host controls,"
   },
+  "openclips-video-ads": {
+    "name": "openclips-video-ads",
+    "description": "Produce brand-consistent AI video ads, short-form reels, thumbnails, and carousels with OpenClips via hosted OAuth MCP or local MIT 9-tool engine with exact upfront Credit quotes."
+  },
   "opencode-delegate": {
     "name": "opencode-delegate",
     "description": "Delegate coding tasks to the OpenCode CLI only when the user explicitly"
@@ -10007,6 +10035,10 @@
   "overleaf-collaboration": {
     "name": "overleaf-collaboration",
     "description": "Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Use when an Overleaf push is refused or the user asks for tracked suggestions or review replies."
+  },
+  "packopt": {
+    "name": "packopt",
+    "description": "Optimize parcel cartonization, estimate carrier DIM weight and pallet Ti-Hi loads, and screen packaging geometry against the EU PPWR Article 24(1) benchmark."
   },
   "page-cro": {
     "name": "page-cro",
@@ -10427,6 +10459,10 @@
   "post-quantum-crypto-research": {
     "name": "post-quantum-crypto-research",
     "description": "Search and verify current post-quantum standards, research, advisories, and library support. Refresh the local post-quantum audit skill with sourced changes."
+  },
+  "postcapy": {
+    "name": "postcapy",
+    "description": "Use Postcapy to draft social posts from release notes, check channel constraints, find open calendar slots, schedule approved posts and review performance."
   },
   "postel-writing": {
     "name": "postel-writing",
@@ -11188,6 +11224,10 @@
     "name": "redis-cli",
     "description": "Redis command-line interface (redis-cli) reference and usage guide. Use this skill whenever the user mentions redis-cli, Redis CLI, or any task involving querying, inspecting, debugging, or managing Redis from the command line."
   },
+  "redock-mobile-workflow": {
+    "name": "redock-mobile-workflow",
+    "description": "Hand off a live coding task to a phone over SSH or Mosh. Verify session continuity, catch wrong-project previews and give a short reconnect plan."
+  },
   "redteam-mindset": {
     "name": "redteam-mindset",
     "description": "Red-team operator discipline"
@@ -11556,6 +11596,10 @@
     "name": "roguelike",
     "description": "Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view."
   },
+  "romania-supplier-due-diligence": {
+    "name": "romania-supplier-due-diligence",
+    "description": "Check Romanian companies by CUI against ANAF status, balance sheets, portal.just.ro court cases and e-Factura invoices via four Apify Actors; one risk verdict per company."
+  },
   "routerbase-model-gateway": {
     "name": "routerbase-model-gateway",
     "description": "Integrate RouterBase as an OpenAI-compatible model gateway for routing GPT, Claude, Gemini, media, audio, and embedding requests."
@@ -11923,6 +11967,10 @@
   "scrapingbee-cli": {
     "name": "scrapingbee-cli",
     "description": "Fetch web pages, crawl sites and get Google, Amazon, Walmart and YouTube data as JSON with the ScrapingBee CLI. Use when a task needs content from a website that plain HTTP returns empty."
+  },
+  "scrapingrabbit": {
+    "name": "scrapingrabbit",
+    "description": "Fetch public web data as JSON (YouTube transcripts, social profiles, Amazon and Walmart products, Google Maps, News and Trends, SEO checks) through the paid ScrapingRabbit API."
   },
   "screen-adverse-media": {
     "name": "screen-adverse-media",
@@ -14971,6 +15019,10 @@
   "youtube-seo-optimizer": {
     "name": "youtube-seo-optimizer",
     "description": ">"
+  },
+  "youtube-shorts-originality-firstframe-audit": {
+    "name": "youtube-shorts-originality-firstframe-audit",
+    "description": "Audit a YouTube Short before upload with local FFmpeg: scan the first 3.2s for black frames and silence, render a 4-frame 0-3s hook strip PNG, then export a 1080x1920 master with source global metadata removed."
   },
   "youtube-sponsor-discovery": {
     "name": "youtube-sponsor-discovery",
