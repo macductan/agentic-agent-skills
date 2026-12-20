@@ -291,6 +291,10 @@
     "name": "agent-self-scheduling",
     "description": "Schedule AI agent runs with cron, loops, or external clocks while avoiding unsafe tight autonomous timers."
   },
+  "agent-skill-guard": {
+    "name": "agent-skill-guard",
+    "description": "Deterministic pre-install security audit for SKILL.md, CLAUDE.md, .cursorrules, and mcp.json: catches hidden Unicode smuggling, exfiltration, and wallet poisoning."
+  },
   "agent-squad": {
     "name": "agent-squad",
     "description": "Main agent orchestrator that coordinates a specialized squad of agents"
@@ -539,6 +543,10 @@
     "name": "ai-schema-markup-generator",
     "description": "Schema Markup Generator. Use when working with entity type or page facts and canonical page URL."
   },
+  "ai-search-visibility-check": {
+    "name": "ai-search-visibility-check",
+    "description": "Free MIT GEO audit & AI search visibility checker for ChatGPT & Google AI Overviews. Tracks brand mentions, #1 picks & citations with no API key, audits sites/GitHub repos, and verifies fixes."
+  },
   "ai-security-hardening": {
     "name": "ai-security-hardening",
     "description": "Harden AI/LLM deployments against prompt injection, data exfiltration,"
@@ -578,6 +586,10 @@
   "ai-wrapper-product": {
     "name": "ai-wrapper-product",
     "description": "Expert in building products that wrap AI APIs (OpenAI, Anthropic,"
+  },
+  "aiboom-ai-studio": {
+    "name": "aiboom-ai-studio",
+    "description": "Generate AI videos, 2K/4K images, 4K upscales, and stereo music via the aiboom.ai remote MCP server with live catalog discovery and upfront credit quotes."
   },
   "aident-loadout": {
     "name": "aident-loadout",
@@ -1987,6 +1999,10 @@
     "name": "bats-testing-patterns",
     "description": "Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing tests for shell scripts, CI/CD pipelines, or requiring test-driven development of shell utilities."
   },
+  "battle-training-compete": {
+    "name": "battle-training-compete",
+    "description": "Enter a bot in the battle.training arena: write a JavaScript controller, test it locally, upload it via REST or MCP, and iterate from ladder results and replays."
+  },
   "bazel-build-optimization": {
     "name": "bazel-build-optimization",
     "description": "Optimize Bazel builds for large-scale monorepos. Use when configuring Bazel, implementing remote execution, or optimizing build performance for enterprise codebases."
@@ -2498,6 +2514,10 @@
   "blender-voxel-style": {
     "name": "blender-voxel-style",
     "description": "Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets."
+  },
+  "blenderapi-cycles-render": {
+    "name": "blenderapi-cycles-render",
+    "description": "Render a Blender .blend scene with Cycles on a remote GPU through the BlenderAPI MCP server, with a quote and hard spend cap approved before any charge."
   },
   "blitz-copy": {
     "name": "blitz-copy",
@@ -4955,6 +4975,10 @@
     "name": "edgrapi",
     "description": "Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.gov, Congress trades, lobbying and EDGAR filings."
   },
+  "editorial-academic-slides": {
+    "name": "editorial-academic-slides",
+    "description": "Design editorial-style academic decks: gradient-scrim photo covers, serif/sans hierarchy, and 10 reusable layouts for papers, lab meetings, and course talks."
+  },
   "edr-bypass-re": {
     "name": "edr-bypass-re",
     "description": "Review EDR telemetry and known defense-evasion classes using offline evidence and controlled defensive coverage assessments."
@@ -7409,6 +7433,10 @@
     "name": "instagram-automation",
     "description": "Automate Instagram tasks via Rube MCP (Composio): create posts, carousels, manage media, get insights, and publishing limits. Always search tools first for current schemas."
   },
+  "instagram-reels-45-loop-packaging": {
+    "name": "instagram-reels-45-loop-packaging",
+    "description": "Package a vertical clip for Instagram Reels locally with FFmpeg: cap at 15s, apply 0.25s start/end micro-fades, normalize to -14 LUFS, strip metadata, and export a 4:5 cover check PNG."
+  },
   "instructree": {
     "name": "instructree",
     "description": "Map, explain, and lint repository-scoped coding-agent instructions before changing code."
@@ -8025,6 +8053,10 @@
     "name": "lead-signals",
     "description": "Find and qualify public buying signals through Treg, rank fitting business accounts and optionally enrich authorized business contact information."
   },
+  "leaflow": {
+    "name": "leaflow",
+    "description": "Deploy and operate workloads on Leaflow with the Leaflow CLI: containers, managed databases, cloud servers, Fleet, Kubernetes, sandboxes, and models."
+  },
   "learn": {
     "name": "learn",
     "description": "Help a user learn a topic through adaptive tutoring, lesson planning, practice, retrieval checks, explanations, study guides, or exercises. Use when the user asks to learn, understand, practice, drill, review, study, or be tutored on something."
@@ -8552,6 +8584,10 @@
     "name": "magic-hour-image-to-video",
     "description": "Animate a still frame into video with Magic Hour MCP or API: inspect the start frame first, direct subject and camera motion, and verify the rendered clip."
   },
+  "magic-ui": {
+    "name": "magic-ui",
+    "description": "Use when adding, customizing or troubleshooting Magic UI components in React or Next.js with the shadcn registry."
+  },
   "magic-ui-generator": {
     "name": "magic-ui-generator",
     "description": "Utilizes Magic by 21st.dev to generate, compare, and integrate multiple production-ready UI component variations."
@@ -8827,6 +8863,10 @@
   "mcp-registry-lint": {
     "name": "mcp-registry-lint",
     "description": "Lint an MCP Registry manifest before publication."
+  },
+  "mcp-security-evidence-audit": {
+    "name": "mcp-security-evidence-audit",
+    "description": "Audit an MCP server or agent skill before trusting it: inventory tools, map capabilities, check pins and egress, verify signed evidence."
   },
   "mcp-server": {
     "name": "mcp-server",
@@ -10196,6 +10236,10 @@
     "name": "people-directory",
     "description": "Employee master record: name, employee id, department, job title, grade, manager, employment type, contact and emergency details, access role, start and end dates, status. Use for people records."
   },
+  "peoplesearch-b2b-enrichment": {
+    "name": "peoplesearch-b2b-enrichment",
+    "description": "Search B2B professionals in plain English, batch-find live SMTP-verified work emails, and fetch live company domain intelligence via PeopleSearch.im MCP."
+  },
   "performance-audit-static": {
     "name": "performance-audit-static",
     "description": "Only when a performance audit is asked for (ship-check asks by name; a release proposes, never runs it): static audit of N+1 queries, over-fetching, indexes, caching."
@@ -10323,6 +10367,10 @@
   "pitch-psychologist": {
     "name": "pitch-psychologist",
     "description": "Structure pitches, decks, and talk tracks around audience beliefs, proof, and a clear decision when presentations need stronger progression."
+  },
+  "pitstop-queue-review": {
+    "name": "pitstop-queue-review",
+    "description": "Check progress on a local Pitstop task queue, distinguish failed work from a waiting handoff, and report what needs attention without advancing the queue."
   },
   "pixeltable": {
     "name": "pixeltable",
@@ -12484,6 +12532,10 @@
     "name": "show-the-change",
     "description": "Explain a specific project change to non-programmers, with evidence and practical checks."
   },
+  "shuffle-social-calendar": {
+    "name": "shuffle-social-calendar",
+    "description": "Find gaps in a business's Shuffle posting calendar across connected social profiles. Use when an owner asks what is scheduled, which days are empty, or which channels need attention next week. Read-only."
+  },
   "signup-flow-cro": {
     "name": "signup-flow-cro",
     "description": "You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion rates, and set users up for successful activation."
@@ -12611,6 +12663,10 @@
   "skin-health-analyzer": {
     "name": "skin-health-analyzer",
     "description": "Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis with nutrition, chronic diseases, and medication data."
+  },
+  "sku-claim-review": {
+    "name": "sku-claim-review",
+    "description": "Check product listing claims against the exact SKU, offer and market. Use before publishing variant copy, bundle counts or captions that suggest what ships in the box."
   },
   "skyvern-browser-automation": {
     "name": "skyvern-browser-automation",
@@ -13551,6 +13607,10 @@
   "threejs-textures": {
     "name": "threejs-textures",
     "description": "Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coordinates, cubemaps, HDR environments, or texture optimization."
+  },
+  "tianji-ziwei": {
+    "name": "tianji-ziwei",
+    "description": "Compute Ziwei Doushu (紫微斗数) natal, decadal and yearly charts, or Tianji Yangzhai 64-hexagram layout lookups, with a pinned local CLI instead of guessing lunar dates and star brightness."
   },
   "tiktok-automation": {
     "name": "tiktok-automation",
