@@ -1123,6 +1123,10 @@
     "name": "assay",
     "description": "Run assay on a web page you just wrote or changed. It opens the page in a real browser, drives every control, and reports where the page contradicts itself. Local browser checks without an LLM API key."
   },
+  "assembly-instructions": {
+    "name": "assembly-instructions",
+    "description": "Plan and verify illustrated furniture assembly instructions from a parts list and model. Turn connections into a numbered sequence with inventory checks and explicit stops for missing hardware."
+  },
   "asset-inventory": {
     "name": "asset-inventory",
     "description": "Build an IT asset inventory or reconcile cloud resources with a CMDB. Use for asset schemas, ownership tags, configuration records and inventory coverage checks."
@@ -2787,6 +2791,10 @@
     "name": "brevo-automation",
     "description": "Automate Brevo (formerly Sendinblue) email marketing operations through Composio's Brevo toolkit via Rube MCP."
   },
+  "bridge-asset-identity": {
+    "name": "bridge-asset-identity",
+    "description": "Check an EVM token contract on each side of a proposed bridge. Use when two assets share a ticker or a destination address may have been copied from the source."
+  },
   "broken-authentication": {
     "name": "broken-authentication",
     "description": "Identify and exploit authentication and session management vulnerabilities in web applications. Broken authentication consistently ranks in the OWASP Top 10 and can lead to account takeover, identity theft, and unauthorized access to sensitive systems."
@@ -3466,6 +3474,10 @@
   "code-review-excellence": {
     "name": "code-review-excellence",
     "description": "Review a defined code diff for correctness, security, performance and maintainability; report evidence-backed findings with severity and actionable feedback."
+  },
+  "code-review-gate": {
+    "name": "code-review-gate",
+    "description": "Run an evidence-based pull request review gate with a P0-P3 severity rubric, DB migration and flaky-test checks, and an APPROVE or REQUEST_CHANGES verdict."
   },
   "code-review-sensei": {
     "name": "code-review-sensei",
@@ -4706,6 +4718,10 @@
   "ditto": {
     "name": "ditto",
     "description": "Use when a user asks to mine or update a private, evidence-backed work profile from local Claude Code, Codex, Copilot CLI, or OpenCode sessions."
+  },
+  "diypets-creator": {
+    "name": "diypets-creator",
+    "description": "Create, rig and animate SVG desktop mascots through the DIYPets MCP server; use when a user wants a custom desktop pet."
   },
   "django-access-review": {
     "name": "django-access-review",
@@ -7293,9 +7309,17 @@
     "name": "idor-testing",
     "description": "Provide systematic methodologies for identifying and exploiting Insecure Direct Object Reference (IDOR) vulnerabilities in web applications."
   },
+  "ignav-flight-search": {
+    "name": "ignav-flight-search",
+    "description": "Search live flight fares, 31-day cheapest-date calendars, IATA airports, and airline booking links via the Ignav REST API or hosted MCP server, or migrate retired Amadeus Self-Service calls."
+  },
   "ii-commons": {
     "name": "ii-commons",
     "description": "Deterministic search across arXiv, PubMed/PMC, and US policy corpora with daily freshness cutoffs."
+  },
+  "ikea-style-manual": {
+    "name": "ikea-style-manual",
+    "description": "Create a printable IKEA-style visual booklet from an approved how-to using offline HTML, inline SVG, large step numbers and paired correct and incorrect examples."
   },
   "illyism-intro": {
     "name": "illyism-intro",
@@ -7424,6 +7448,10 @@
   "inspect-ai-regression-check": {
     "name": "inspect-ai-regression-check",
     "description": "Compare two saved Inspect AI evaluation logs against a planned roster. Find regressions hidden by unchanged accuracy, account for missing scores and optionally make a replay for review."
+  },
+  "inspo-to-design": {
+    "name": "inspo-to-design",
+    "description": "Turn a product description plus optional inspo images and color/theme preferences into structured DESIGN.web.md and/or DESIGN.mobile.md files without MCP."
   },
   "instagram": {
     "name": "instagram",
@@ -8526,7 +8554,7 @@
   },
   "lusor-phone": {
     "name": "lusor-phone",
-    "description": "Pick the right Lusor MCP tool to read app data from, run agent tasks on, or tap and type on the user's iPhone or Android."
+    "description": "Pick the right Lusor MCP tool to read app data, search videos, run agent tasks, check a phone connection, or tap and fill on the user's iPhone or Android."
   },
   "m365-agents-dotnet": {
     "name": "m365-agents-dotnet",
@@ -11556,6 +11584,10 @@
     "name": "revops",
     "description": "Design and improve revenue operations, lead lifecycle rules, scoring, routing, handoffs, and CRM process automation. Use when marketing, sales, and customer success workflows need clearer operational structure."
   },
+  "rexphone": {
+    "name": "rexphone",
+    "description": "Open, view, screenshot, focus, and close live Android, iPhone, Emulator, Simulator, and Lusor Cloud phone panes inside Superlogical Rex on macOS with the rexphone CLI."
+  },
   "rich-elicitation": {
     "name": "rich-elicitation",
     "description": "Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers."
@@ -13744,6 +13776,10 @@
     "name": "transactional-email",
     "description": "Adding transactional or alert email, choosing a provider, ''sent twice'', ''never arrived'': app email sent once, never lost, with one-click unsubscribe."
   },
+  "transcriptfetch": {
+    "name": "transcriptfetch",
+    "description": "Fetch transcripts of YouTube, TikTok and Instagram videos and media file URLs (captions, or AI transcription when none), and find YouTube videos by search, channel or playlist."
+  },
   "transformers-js": {
     "name": "transformers-js",
     "description": "Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript."
@@ -14400,6 +14436,10 @@
     "name": "vibe-shield",
     "description": "Audit Next.js, React, Express, Hono, Supabase SQL, Stripe webhooks, and SKILL.md or MCP configs across 92 static security and prompt-injection rules."
   },
+  "vibecode-launch-audit": {
+    "name": "vibecode-launch-audit",
+    "description": "Audit Next.js, Vite, React, Lovable, Bolt, or Supabase repos offline for secrets, missing RLS, security headers, OG/llms.txt, and JSX bugs."
+  },
   "vibecode-production-qa-validator": {
     "name": "vibecode-production-qa-validator",
     "description": "13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon, route regression, API auth, page speed, lazy load, vulnerability scan, UI/UX cards, error boundaries, database, secure rendering, and cleanup."
@@ -14935,6 +14975,10 @@
   "x-article-publisher-skill": {
     "name": "x-article-publisher-skill",
     "description": "Publish articles to X/Twitter"
+  },
+  "x-phoenix-native-video-packager": {
+    "name": "x-phoenix-native-video-packager",
+    "description": "Package a local video with FFmpeg for X native upload: H.264 High 4.1, yuv420p, 30 fps, Lanczos downscale, -14 LUFS, +faststart, ffprobe 512 MB check, and -n writes."
   },
   "x-twitter-scraper": {
     "name": "x-twitter-scraper",
