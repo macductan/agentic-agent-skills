@@ -36,12 +36,12 @@ Trước khi bắt đầu (hoặc khi resume phiên bị gián đoạn):
 Ở **Chế độ Tương tác** (chưa có artifact chặng nào), dùng `ask_question` với 1 câu hỏi gọn:
 - **Câu hỏi:** *"Bạn muốn bật những bước nào trước khi lập kế hoạch bằng `/local-plan-orchestrator`?"*
 - **Các lựa chọn:**
-  1. `(Recommended) Bật cả /grill-me và /swarm — Phỏng vấn làm rõ yêu cầu -> Điều tra song song -> Lập plan`
-  2. `Chỉ bật /grill-me — Phỏng vấn làm rõ yêu cầu -> Lập plan (bỏ qua /swarm)`
-  3. `Chỉ bật /swarm — Điều tra song song -> Lập plan (bỏ qua /grill-me)`
+  1. `(Recommended) Chỉ bật /grill-me — Phỏng vấn làm rõ yêu cầu -> Tự tra codebase & lập plan (không bật /swarm, tiết kiệm quota/CPU)`
+  2. `Bật cả /grill-me và /swarm (≤ 3 subagent phân vai động) — Cho bài toán lớn, đa phân hệ`
+  3. `Chỉ bật /swarm (≤ 3 subagent phân vai động) — Điều tra song song -> Lập plan`
   4. `Bỏ qua cả hai — Đi thẳng vào /local-plan-orchestrator`
 
-> Lưu ý ngắn với người dùng rằng `/swarm` tiêu tốn nhiều quota (`Preview & Quota Heavy`). Dừng chờ lựa chọn trước khi chạy Bước 2/3/4.
+> Lưu ý: `/swarm` chỉ nên bật cho bài toán đa phân hệ thực sự vì tiêu tốn thêm quota/CPU; luôn khóa trần cứng `≤ 3` subagent phân vai động. Dừng chờ lựa chọn trước khi chạy Bước 2/3/4.
 
 ---
 
@@ -56,6 +56,7 @@ Trước khi bắt đầu (hoặc khi resume phiên bị gián đoạn):
 
 ### Tạo Artifact & Chuyển Tiếp Liền Mạch
 1. Tạo artifact `<Artifact Directory Path>/grill_me_spec.md` (`UserFacing: true`, `RequestFeedback: false`) gồm: mục tiêu & bối cảnh, phạm vi (`In-scope` / `Out-of-scope`), bảng quyết định đã chốt, ràng buộc kỹ thuật/edge cases, tiêu chí nghiệm thu sơ bộ.
+   - **Nếu là task rewrite / migrate / nâng cấp UI lớn:** Bắt buộc ghi rõ **Parity Requirements & Safety Guards** cần bảo toàn (controls, confirmation dialogs, unlock/status gates, sanitizers, cách ly tenant/channel).
 2. **Không dừng lại để `/compact`:** Chuyển thẳng sang Bước 3 hoặc Bước 4.
 
 ---
@@ -65,12 +66,12 @@ Trước khi bắt đầu (hoặc khi resume phiên bị gián đoạn):
 *Bỏ qua bước này nếu không cần điều tra sâu ở Chế độ Tự động hoặc người dùng không chọn `/swarm` ở Bước 1.*
 
 ### Cách thực hiện
-1. Đọc `grill_me_spec.md` (nếu có) để khóa phạm vi điều tra; đồng thời tra `./studio lessons match --text "<lỗi>" --json` / `./studio lessons search --path <module> --json` và đọc `<module>/AGENTS.md` (nếu có) ở các vùng liên quan.
+1. Đọc `grill_me_spec.md` (nếu có) để khóa phạm vi điều tra; đồng thời đọc `AGENTS.md`/`CLAUDE.md` ở root và các module liên quan, và tra lessons/memory-bank nếu repo có (ví dụ `./studio lessons match --text "<lỗi>" --json` / `./studio lessons search --path <module> --json` trên KomaLens).
 2. Đọc hướng dẫn chuẩn của builtin skill `native_swarm_coordination` (`<appDataDir>/builtin/skills/native_swarm_coordination/SKILL.md`) hoặc `native_swarm` và đóng vai trò coordinator duy nhất.
 3. Gọi tool `swarm`:
    - Đặt tên swarm bằng `swarm{action:"title", ...}`.
-   - Chia bài toán gọn (`1–4` mảng điều tra độc lập); chỉ thêm `verifier` khi có `≥ 3` mảng hoặc phát hiện dễ xung đột. Để trống `model` (dùng mặc định theo coordinator) trừ khi người dùng yêu cầu khác.
-   - Chỉ thêm `narrator` / `monitor` nếu các skill tương ứng có trong danh sách skill khả dụng.
+   - Chia bài toán gọn thành **`1–3` vai điều tra động sát domain** (**trần cứng `≤ 3` worker**). Để trống `model` (dùng mặc định `"inherit"`) trừ khi người dùng yêu cầu khác.
+   - **Bỏ `verifier`, `narrator`, và `monitor`** khi swarm có `≤ 2` worker (chỉ thêm `monitor` khi có đủ `3` worker chạy lâu).
    - Điều phối qua `swarm_wait` và `read_board` cho tới khi thu đủ kết quả đã kiểm chứng.
 4. **Đóng hoặc tái sử dụng swarm gọn gàng:**
    - Nếu chạy **Chế độ Tự động** (tiếp tục dùng swarm này để thực thi Bước 4 trong 1 conversation): chỉ `kill` các research worker tạm, giữ lại swarm + `narrator`/`monitor` cho Bước 4.
@@ -80,6 +81,8 @@ Trước khi bắt đầu (hoặc khi resume phiên bị gián đoạn):
 1. Tạo artifact `<Artifact Directory Path>/swarm_research.md` (`UserFacing: true`, `RequestFeedback: false`) gồm:
    - Các mảng đã phân rã cho Swarm & mục tiêu từng mảng
    - Phát hiện kỹ thuật đã xác minh (kèm link `file://...#L...`)
+   - **Caller & Blast-Radius Map (bằng `rg` thật):** Toàn bộ callers/consumers bên ngoài các file sắp sửa, các điểm nối composition root (`create_app()`/router/DI), và ranh giới API ↔ UI ↔ DB/schema
+   - **Parity & Contract Baseline (bắt buộc khi rewrite/migrate/task lớn):** Danh sách tính năng, JSON keys, guards, `ConfirmDialog`, sanitizers, và cách ly tenant/channel không được phép làm rụng
    - **Phân tích Design Patterns phù hợp, luồng AI lặp lại trong hệ thống có thể chuyển thành `/run-workflow`, và ứng viên thư viện sẵn có / thư viện ngoài (7 tiêu chí)**
    - So sánh phương án kiến trúc & Trade-offs (đã qua verifier kiểm chứng)
    - Rủi ro, xung đột tiềm ẩn & đầu vào bắt buộc cho Bước 4
@@ -98,7 +101,7 @@ Trước khi bắt đầu (hoặc khi resume phiên bị gián đoạn):
      3. Lệnh copy-paste sẵn để thực thi artifact sau khi `/compact` (thay `<Artifact Directory Path>` bằng đường dẫn tuyệt đối thật):
 
 ```text
-/goal Đọc và thực thi đầy đủ kế hoạch tại <Artifact Directory Path>/implementation_plan.md (tham khảo thêm <các artifact spec/research nếu có>) theo đúng chế độ Pure Orchestrator của skill .agents/skills/local-plan-orchestrator/SKILL.md: conversation chính chỉ điều phối, bật Watchdog, đạt 100% Verification Plan trước khi bàn giao, và hoàn tất Release Checklist sau khi chốt.
+/goal Đọc và thực thi đầy đủ kế hoạch tại <Artifact Directory Path>/implementation_plan.md (tham khảo thêm <các artifact spec/research nếu có>) theo đúng chế độ Pure Orchestrator của skill .agents/skills/local-plan-orchestrator/SKILL.md: conversation chính chỉ điều phối, giữ kỷ luật phạm vi (không over-refactor ngoài Write Boundary), bật Watchdog, chạy cổng 4-Tier Blind Audit Gate (audit_diff_workflow.py) và bắt buộc đạt PASS (0 BLOCK) trên Final Cumulative Diff Audit + 100% Automated Tests trước khi xuất walkthrough.md và bàn giao, sau đó hoàn tất Release Checklist khi chốt.
 ```
 
 ---
@@ -107,9 +110,10 @@ Trước khi bắt đầu (hoặc khi resume phiên bị gián đoạn):
 
 Áp dụng đồng bộ ở Bước 3 (Research), Bước 4 (Plan & Thực thi) và Review Exit Gate:
 
-1. **Design Patterns Thực Dụng:**
+1. **Design Patterns Thực Dụng & Kỷ Luật Phạm Vi (Diff Discipline):**
    - Ưu tiên đúng chỗ: `Strategy/Policy` (nhiều biến thể/nhánh `if-elif`), `Adapter/Facade` (bọc thư viện ngoài, API/CLI/MCP hoặc tương thích ngược), `Repository/Data Boundary` (tách SQL/I/O khỏi nghiệp vụ), `Factory/Registry` (đăng ký handler theo key/config), `Pipeline/Middleware` (chuỗi xử lý nhiều bước), `DI/Composition Root` (bỏ global mutable state), `State Machine/Observer` (vòng đời nhiều trạng thái / tách side-effect).
    - **Guardrail chống Over-engineering:** Chỉ áp dụng khi có **≥ 2 biến thể thực tế** (hoặc điểm mở rộng rõ) hay để **cách ly ranh giới bên ngoài (Adapter)**; cấm tạo abstract class/interface thừa cho 1 implementation nội bộ; giữ flow tuyến tính dễ đọc cho AI.
+   - **Scope Minimalism / Diff Discipline:** Chỉ áp dụng pattern bên trong Write Boundary của task đang làm; **cấm tiện tay refactor code xung quanh ngoài phạm vi** (nguyên nhân chính gây phình diff và `BLOCK` impact ở task lớn).
 2. **Chuyển Hóa Luồng Dùng AI Lặp Đi Lặp Lại Trong Hệ Thống Thành `/run-workflow`:**
    - Khi trong phạm vi bài toán có **luồng nghiệp vụ/vận hành của hệ thống dùng AI lặp đi lặp lại** (fan-out/map-reduce nhiều item cùng mẫu hoặc pipeline AI nhiều bước cố định), xem xét **chuyển hóa thành workflow script gọi qua `/run-workflow`** (đọc skill `run-workflow`, dùng `ScriptPath`, ép JSON `schema`, gán `role`, phân tầng `model`). *(Đây là chuẩn tối ưu code/luồng AI của hệ thống, không dùng để thay thế điều phối Wave của `/swarm`.)*
 3. **Đánh Giá & Thêm Thư Viện Ngoài (7 Tiêu Chí):**

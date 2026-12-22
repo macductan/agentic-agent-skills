@@ -103,18 +103,18 @@ Tạo artifact `<Artifact Directory Path>/system_audit_refactor_playbook.md` (`U
 
 ### 4.2. Điều Phối `/swarm` 1 Tầng Trong 1 Conversation (Main = Orchestrator Duy Nhất)
 Đọc builtin skill `native_swarm_coordination` (`<appDataDir>/builtin/skills/native_swarm_coordination/SKILL.md`) hoặc `native_swarm` và vận hành trực tiếp 1 tầng:
-1. **Khởi tạo 1 `/swarm` duy nhất:** Gọi `swarm{action:"title", ...}`, thêm `narrator` & `monitor` (khi chạy `2+` worker) nếu có trong skill list. Để trống `model` trừ khi người dùng yêu cầu khác.
-2. **Mở tuần tự từng Đợt (1 -> 5):**
-   - Main `swarm{action:"add"}` trực tiếp các **Task/Part worker** của Đợt hiện tại (không qua `wave-<w>-orch`):
+1. **Khởi tạo 1 `/swarm` duy nhất:** Gọi `swarm{action:"title", ...}`. **Bỏ `narrator` & `monitor`** khi Đợt chỉ có `≤ 2` worker (chỉ thêm `monitor` khi có đủ `3` worker chạy lâu). Để trống `model` (`"inherit"`) trừ khi người dùng yêu cầu khác.
+2. **Mở tuần tự từng Đợt (1 -> 5, trần cứng `≤ 3` worker đồng thời):**
+   - Main `swarm{action:"add"}` trực tiếp **`1–2` Task/Part worker (tối đa `3`)** của Đợt hiện tại (không qua `wave-<w>-orch`); **tái sử dụng worker đang `waiting`** qua các Đợt tuần tự:
      - Đợt tuần tự (Đợt 1, 3, 5): `workspace:"inherit"` trên `<integration_branch>`.
      - Đợt song song (Đợt 2A/2B, Đợt 4): `workspace:"share"` theo Write Boundary MECE.
-     - Brief yêu cầu mỗi Task/Part chạy theo **Chế độ Tự động của `/local-problem-workflow` + `/local-plan-orchestrator`**, bám 4 Trụ cột (Đợt 5 đủ 5 Trụ cột) + 12 Luật, commit đích danh file trong Write Boundary và bàn giao peer-to-peer cho `@wave-<w>-verifier` (không CC `@coordinator`).
-   - Triệu hồi **1 Independent Verifier (`wave-<w>-verifier`)** không sửa code để cross-review diff của Đợt (đối chiếu 12 Luật) và chạy lệnh verify.
+     - Brief yêu cầu mỗi Task/Part chạy theo **Chế độ Tự động của `/local-problem-workflow` + `/local-plan-orchestrator`**, bám 4 Trụ cột (Đợt 5 đủ 5 Trụ cột) + 12 Luật, tự chạy **Tầng 2 Deterministic Gate** (test module + caller/contract, typecheck/lint/schema sync), commit đích danh file trong Write Boundary và báo `@coordinator [done]` (≤ 25 dòng).
+   - **Không double-review:** Thay vì vừa mở `wave-<w>-verifier` vừa chạy Blind Audit, mỗi Đợt Tier M/L dùng thẳng **Blind Audit qua `run_workflow`** (`ScriptPath="<abs-repo>/.agents/skills/local-plan-orchestrator/workflows/audit_diff_workflow.py"`, `mode: "wave"`, truyền **`1–3` vai động `roles`** sát rủi ro của Đợt, model `"inherit"`, read-only không chạy test/build). Với Đợt nhỏ Tier S, chỉ cần `1` vai review gộp.
    - *(Tùy chọn Mega-Wave:)* Chỉ khi 1 Đợt/Part đơn lẻ quá lớn (`≥ 5–6` task con độc lập rõ theo module) mới tách riêng qua `invoke_subagent(TypeName="teamwork", Prompt="[skip-interview] ...")`.
-3. **Ngủ chờ & xử lý `NO-GO`:** Main ngủ bằng `swarm_wait` (không polling). Nếu `wave-<w>-verifier` báo `NO-GO`, trả thẳng `@<task-worker>` sửa tối đa 2 vòng; quá 2 vòng vẫn fail -> báo `@coordinator [blocked]`.
-4. **Khi `wave-<w>-verifier` báo `@coordinator [done]` (`GO`):**
+3. **Ngủ chờ & xử lý `BLOCK`:** Main ngủ bằng `swarm_wait` (không polling). Nếu Blind Audit trả `BLOCK`, giao thẳng findings cho `@<task-worker>` sửa gốc + regression test rồi **re-audit delta-only** (`base_ref: "<pre_fix_commit>"`) tối đa 2 vòng; quá 2 vòng vẫn fail -> dừng theo Mục 4.3.
+4. **Khi Đợt `W` đạt `PASS` (`0 BLOCK`):**
    - Nếu là Đợt song song (`share`): Main merge lần lượt các nhánh của Đợt về `<integration_branch>` và chạy lại verify sau merge (qua worker hoặc verify nhanh).
-   - Chỉ `kill` các Task/Part worker và `wave-<w>-verifier` **SAU KHI** thay đổi đã nằm an toàn trên `<integration_branch>` (hoặc giữ worker `waiting` nếu Đợt sau dùng lại ngay).
+   - Giữ worker `waiting` nếu Đợt sau dùng lại ngay; chỉ `kill` worker hết việc **SAU KHI** thay đổi đã nằm an toàn trên `<integration_branch>`.
    - Cập nhật trạng thái, commit hash, LOC delta, `[UNUSED-CANDIDATE]` & Handoff Notes vào `system_audit_refactor_playbook.md`.
    - In **Báo cáo tổng hợp Đợt `W` (5–10 dòng)** lên Main Conversation và **mở ngay Đợt `W+1` trong cùng lượt** (không dừng hỏi).
 
@@ -128,4 +128,7 @@ Chỉ dừng lượt và hỏi người dùng (báo gọn 3 ý: *Nguyên nhân �
    - **Release Gate sau Đợt 5:** `merge main`, `git push origin main`, redeploy production Docker (trừ khi người dùng đã ủy quyền chạy thẳng tới release ngay từ đầu phiên).
 
 ### 4.4. Hoàn Tất Đợt 5 & Bàn Giao
-Sau khi Đợt 5 (`wave-5-verifier`) đạt `GO`: đăng `[done] <tóm tắt>` (không `@`) lên board để `monitor` dừng theo dõi, xuất `<Artifact Directory Path>/walkthrough.md` (`UserFacing: true`, `RequestFeedback: false`), báo cáo kết quả tổng thể và dừng xin confirm tại **Release Gate** (nếu chưa được ủy quyền trước).
+Sau khi Đợt 5 đạt Tầng 2 + Wave Audit `PASS`:
+1. Main Orchestrator **bắt buộc** chạy **Final Cumulative Blind Audit** qua `run_workflow` với `ScriptPath="<abs-repo>/.agents/skills/local-plan-orchestrator/workflows/audit_diff_workflow.py"` (`mode: "cumulative"`, `tier: "auto"`, `max_reviewers: 3`, `reviewer_model: "inherit"`, `output_path: "<Artifact Directory Path>/audit_final.md"`) trên toàn bộ diff của `<integration_branch>` so với nhánh gốc (`main`/`origin/main`).
+2. Nếu còn bất kỳ `BLOCK` nào -> sửa gốc + thêm regression test -> chạy lại verify + **delta-only re-audit** (`base_ref: "<pre_fix_commit>"`), tối đa 2 vòng; quá 2 vòng -> dừng theo Mục 4.3.
+3. Chỉ khi đạt **`verdict == "PASS"` (`0 BLOCK`, độ phủ file `100%`)**: đăng `[done] <tóm tắt>` (không `@`) lên board để `monitor` dừng theo dõi, xuất `<Artifact Directory Path>/walkthrough.md` (`UserFacing: true`, `RequestFeedback: false`), báo cáo kết quả tổng thể (kèm `audit_final.md`) và dừng xin confirm tại **Release Gate** (nếu chưa được ủy quyền trước).
