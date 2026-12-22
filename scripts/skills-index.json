@@ -819,6 +819,10 @@
     "name": "antislop-prose-supreme",
     "description": "Polish Italian or English non-fiction prose without losing meaning: audit AI-slop patterns, build a falsifiable voice profile, run layered edits, and verify changes with a bundled bilingual audit script."
   },
+  "anyapp-to-personalagents": {
+    "name": "anyapp-to-personalagents",
+    "description": "Rebuild what an app is for as a personal agent loop for one person, run by hand: a language course, a podcast, a training log. Use when someone names an app and wants their own version."
+  },
   "anywrite": {
     "name": "anywrite",
     "description": "Compiled CLI covering all 52 endpoints of the Anytype local API — objects, properties, tags, search, chat, files — one binary, no MCP server needed."
@@ -3267,6 +3271,10 @@
     "name": "claude-monitor",
     "description": "Monitor de performance do Claude Code e sistema local. Diagnostica lentidao, mede CPU/RAM/disco, verifica API latency e gera relatorios de saude do sistema."
   },
+  "claude-motion-mcp": {
+    "name": "claude-motion-mcp",
+    "description": "Plan 60fps code-rendered motion graphics storyboards and HTML/CSS/JS snippets via the zero-auth NENE Video Remote MCP server before exporting 4K/1080p MP4 or VP9 Alpha WebM."
+  },
   "claude-scientific-skills": {
     "name": "claude-scientific-skills",
     "description": "Scientific research and analysis skills"
@@ -4351,6 +4359,10 @@
     "name": "deepapi",
     "description": "Use DeepAPI for supported scraping, research, and email workflows with explicit credentials and approval."
   },
+  "defend-and-log": {
+    "name": "defend-and-log",
+    "description": "Audit IaC and backend code read-only for off-by-default cloud audit logs, defense gaps, and log spend across GCP, AWS, Azure, Cloudflare, and K8s."
+  },
   "defi-protocol-templates": {
     "name": "defi-protocol-templates",
     "description": "Implement DeFi protocols with educational templates for staking, AMMs, governance, and lending systems. Use when building decentralized finance applications or smart contract protocols."
@@ -4889,7 +4901,7 @@
   },
   "drawio-diagrams": {
     "name": "drawio-diagrams",
-    "description": "Use when creating, validating, or re-exporting editable .drawio architecture, DFD, sequence, and slide diagrams with non-crossing orthogonal routing and native CLI export."
+    "description": "Use when creating, validating, or re-exporting editable .drawio C4, DFD, UML sequence, ER/SQL DDL, and slide diagrams with non-crossing routing and native CLI export."
   },
   "drizzle-migration-conflict": {
     "name": "drizzle-migration-conflict",
@@ -6183,6 +6195,10 @@
   "gh-image": {
     "name": "gh-image",
     "description": "Upload local images to GitHub and get canonical user-attachments embed URLs; use when asked to attach a screenshot to a PR, issue, or comment, or to embed before/after images in a README."
+  },
+  "gh-prloop": {
+    "name": "gh-prloop",
+    "description": "Triage bot-filtered GitHub PRs, diagnose flaky vs. real CI failures, protect APPROVED_CI_FAIL PRs, and pack compact follow-up context using gh prloop."
   },
   "gh-review-requests": {
     "name": "gh-review-requests",
@@ -7553,6 +7569,10 @@
     "name": "ios-appstore-preflight",
     "description": "Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2.1, 3.1.1, and 5.1.1 rejections."
   },
+  "ios-build-and-test": {
+    "name": "ios-build-and-test",
+    "description": "Build, test, launch and screenshot an iOS app on a Mac with Xcode, and report the evidence. Use for builds, Simulator tests, crash checks or PR proof."
+  },
   "ios-debugger-agent": {
     "name": "ios-debugger-agent",
     "description": "Debug the current iOS project on a booted simulator with XcodeBuildMCP."
@@ -8400,6 +8420,10 @@
     "description": ">-",
     "path": "skills/custom/local-system-audit-refactor"
   },
+  "local-video-multilang-dub-sync": {
+    "name": "local-video-multilang-dub-sync",
+    "description": "Align dubbed voiceover segments to the original video timeline locally with FFmpeg atempo time-fitting (0.85x-1.25x), adelay cue placement, ducked-bed mixing, and A/V drift and loudness checks."
+  },
   "location-based-content-idea-generator": {
     "name": "location-based-content-idea-generator",
     "description": "Local Content Idea Generator. Use when working with location, audience and business topic."
@@ -8747,6 +8771,10 @@
   "map-animation": {
     "name": "map-animation",
     "description": "Use for map animation requests such as “make a Vox-style map animation”, “animate a map zoom”."
+  },
+  "mapshroom": {
+    "name": "mapshroom",
+    "description": "Plan and verify Mapshroom projection mapping from a photo, select masks or depth for the effect, and preview a shader before sending it to a paired workspace."
   },
   "marches-du-maroc": {
     "name": "marches-du-maroc",
@@ -9119,6 +9147,10 @@
   "mock-hunter": {
     "name": "mock-hunter",
     "description": "Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcoded values, LLM-generated metrics, and broken endpoints. Outputs a markdown report with REAL/MOCK/LLM/HARDCODED/BROKEN/UNKNOWN verdicts per visible value."
+  },
+  "mocktrap": {
+    "name": "mocktrap",
+    "description": "Stop AI coding agents from faking green tests. Diff-scoped Rust Tree-sitter AST gate plus an opt-in sandboxed --mutate check across Python, TypeScript/JS, Go and Rust."
   },
   "model-handoff": {
     "name": "model-handoff",
@@ -10140,6 +10172,10 @@
     "name": "pangolinfo-amazon-data-research",
     "description": "Plan and run read-only Amazon product, review, category, seller, and market research through Pangolinfo's documented MCP bridge."
   },
+  "paper-research": {
+    "name": "paper-research",
+    "description": "Zero-dependency academic literature review, novelty checking, BibTeX/RIS/PRISMA 2020 export, and mechanical draft citation auditing."
+  },
   "papers-skill": {
     "name": "papers-skill",
     "description": "Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-contained Python CLI."
@@ -10180,6 +10216,10 @@
     "name": "particle-system",
     "description": "Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks”."
   },
+  "partspec": {
+    "name": "partspec",
+    "description": "Find, generate, verify, and place mechanical and electronic CAD STEP models via the PartSpec MCP server or REST API for build123d, CadQuery, FreeCAD, and SolidCraft."
+  },
   "party-ledger-reconciliation": {
     "name": "party-ledger-reconciliation",
     "description": "Party ledger reconciliation: party type, name and PAN/VAT, ledger against statement balance, difference and reason, duplicates, confirmation status and adjustment. Use for balance checks."
@@ -10215,6 +10255,10 @@
   "paywall-upgrade-cro": {
     "name": "paywall-upgrade-cro",
     "description": "You are an expert in in-app paywalls and upgrade flows. Your goal is to convert free users to paid, or upgrade users to higher tiers, at moments when they've experienced enough value to justify the commitment."
+  },
+  "pc-parts-sold-prices": {
+    "name": "pc-parts-sold-prices",
+    "description": "Look up what used PC parts (GPU, CPU, RAM, motherboard, PSU) actually sell for from real eBay sold prices in 7 markets via the read-only pcprice.watch MCP server."
   },
   "pci-compliance": {
     "name": "pci-compliance",
@@ -12092,6 +12136,10 @@
     "name": "sdk-dx",
     "description": "Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experiences that reduce friction. This skill covers creating SDKs that drive adoption through exceptional developer experience rather than aggressive marketing."
   },
+  "sea-legal-citation-research": {
+    "name": "sea-legal-citation-research",
+    "description": "Verify statutes, exact article citations, amendment status, and court decisions across Indonesia, Singapore, Malaysia, Brunei, and Sri Lanka using primary-source legal MCP readers."
+  },
   "seaborn": {
     "name": "seaborn",
     "description": "Seaborn is a Python visualization library for creating publication-quality statistical graphics. Use this skill for dataset-oriented plotting, multivariate analysis, automatic statistical estimation, and complex multi-panel figures with minimal code."
@@ -12748,6 +12796,10 @@
     "name": "smart-git-automation",
     "description": "Smart change detection, auto branch naming, and streamlined commit/PR workflow"
   },
+  "smart-voice": {
+    "name": "smart-voice",
+    "description": "Use for replies the user will hear through text-to-speech: brief, no filler, one-word confirmations, words spelled so they're pronounced right, and silence while the user thinks aloud."
+  },
   "smartui-skill": {
     "name": "smartui-skill",
     "description": "Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud. Framework-agnostic — works with Playwright, Selenium, Cypress, Puppeteer. Use when user mentions \\\"SmartUI\\\", \\\"visual regression\\\", \\\"screenshot comparison\\\", \\\"visual testing\\\"."
@@ -13016,6 +13068,10 @@
     "name": "state-machine",
     "description": "Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state."
   },
+  "staticbox": {
+    "name": "staticbox",
+    "description": "Use StaticBox's persistent cloud Chrome over MCP, REST, or ticket-based CDP for authorized page QA, screenshots, and live browser handoffs across sessions."
+  },
   "statsmodels": {
     "name": "statsmodels",
     "description": "Statsmodels is Python's premier library for statistical modeling, providing tools for estimation, inference, and diagnostics across a wide range of statistical methods."
@@ -13043,6 +13099,10 @@
   "steve-jobs": {
     "name": "steve-jobs",
     "description": "Agente que simula Steve Jobs — cofundador da Apple, CEO da Pixar, fundador da NeXT, o maior designer de produtos tecnologicos da historia e o mais influente apresentador de produtos do mundo."
+  },
+  "stir-check": {
+    "name": "stir-check",
+    "description": "Review a built web page for what makes it look AI-made: ranked findings, each with its place, its evidence (measured, seen or to check) and the exact fix."
   },
   "stitch-design-taste": {
     "name": "stitch-design-taste",
@@ -13543,6 +13603,10 @@
   "text-translator": {
     "name": "text-translator",
     "description": "Text Translator. Use when working with source text and target language or locale."
+  },
+  "textured-gradients": {
+    "name": "textured-gradients",
+    "description": "Choose one of Damir's 20 textured gradients for a product brand identity and translate it into color tokens, texture settings, placement and legibility checks."
   },
   "the-honoured-one": {
     "name": "the-honoured-one",
