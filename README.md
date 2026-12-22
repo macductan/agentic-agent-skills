@@ -10,6 +10,7 @@ Kho lưu trữ và bộ công cụ tuyển chọn, cài đặt và đồng bộ 
 agentic-agent-skills/
 ├── skills/
 │   ├── custom/                    # Kho custom skills nội bộ (ví dụ: gchat-thread-exporter, glab...)
+│   ├── pstack/                    # Bộ skills pstack từ cursor/plugins
 │   └── agentic-awesome-skills/    # Kho skills public tổng hợp từ cộng đồng
 ├── scripts/
 │   ├── build_index.py             # Script tự động đánh index danh mục skills
@@ -37,9 +38,13 @@ curl -sLO https://raw.githubusercontent.com/macductan/agentic-agent-skills/main/
 
 # Tìm kiếm và tải skill theo keyword
 ./skill-cli.sh download "react, state, gchat"
+
+# Hoặc tải trọn bộ skills pstack
+./skill-cli.sh download "pstack"
 ```
 Cấu trúc được bảo toàn tại thư mục dự án:
 - `skills/custom/<skill-name>`
+- `skills/pstack/<skill-name>`
 - `skills/agentic-awesome-skills/<skill-name>`
 
 ### 2. Lọc & Chuẩn bị Script Symlink

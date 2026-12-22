@@ -12,7 +12,8 @@
 # 2. Hoặc Agent có thể truyền tham số qua dòng lệnh:
 #    ./scripts/symlink-skills.sh skills/custom/glab skills/agentic-awesome-skills/react-pro
 # 3. Nếu để trống và không truyền tham số, script sẽ tự động tìm kiếm tất cả các
-#    thư mục có chứa SKILL.md trong thư mục skills/ để symlink.
+#    thư mục có chứa SKILL.md trong thư mục skills/ để symlink theo thứ tự ưu tiên:
+#    custom > pstack > agentic-awesome-skills (khi trùng tên, nguồn ưu tiên cao hơn sẽ ghi đè).
 # ==============================================================================
 
 set -e
@@ -41,13 +42,21 @@ if [ "$#" -gt 0 ]; then
 fi
 
 # 2. Nếu mảng SKILL_DIRS rỗng, tự động tìm các folder chứa SKILL.md trong skills/
+#    Sắp xếp từ ưu tiên thấp -> cao để ln -sfn đảm bảo: custom > pstack > agentic-awesome-skills
 if [ "${#SKILL_DIRS[@]}" -eq 0 ]; then
-    echo ">> Chưa chỉ định folder cụ thể. Đang quét tự động các skill có trong 'skills/'..."
+    echo ">> Chưa chỉ định folder cụ thể. Đang quét tự động các skill có trong 'skills/' (ưu tiên: custom > pstack > agentic-awesome-skills)..."
     if [ -d "skills" ]; then
         while IFS= read -r skill_file; do
             [ -z "$skill_file" ] && continue
             SKILL_DIRS+=("$(dirname "$skill_file")")
-        done < <(find skills -type f -name "SKILL.md" 2>/dev/null | sort -u)
+        done < <(
+            find skills -type f -name "SKILL.md" 2>/dev/null | awk '
+                /^skills\/agentic-awesome-skills\// { print "1\t" $0; next }
+                /^skills\/pstack\//                 { print "3\t" $0; next }
+                /^skills\/custom\//                 { print "4\t" $0; next }
+                                                    { print "2\t" $0 }
+            ' | sort -t$'\t' -k1,1n -k2,2 -u | cut -f2-
+        )
     fi
 fi
 

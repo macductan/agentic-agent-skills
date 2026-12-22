@@ -321,7 +321,7 @@
   },
   "agentic-actions-auditor": {
     "name": "agentic-actions-auditor",
-    "description": ">"
+    "description": "Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and GitHub AI Inference. Detects attack vectors where attacker-controlled input reaches AI agents running in CI/CD pipelines."
   },
   "agentic-test-audit": {
     "name": "agentic-test-audit",
@@ -3229,7 +3229,7 @@
   },
   "clarity-gate": {
     "name": "clarity-gate",
-    "description": ">"
+    "description": "Pre-ingestion verification for epistemic quality in RAG systems. Ensures documents are properly qualified before entering knowledge bases. Produces CGD (Clarity-Gated Documents) and validates SOT (Source of Truth) files."
   },
   "clarvia-aeo-check": {
     "name": "clarvia-aeo-check",
@@ -3337,7 +3337,7 @@
   },
   "cline-pilot": {
     "name": "cline-pilot",
-    "description": ">-"
+    "description": "Proxy Cline CLI coding tasks: dispatch, monitor background runs via hard evidence, relay decision points in a fixed format, verify against a checklist, and learn per-tag preferences over time."
   },
   "cloro-mcp": {
     "name": "cloro-mcp",
@@ -3689,7 +3689,7 @@
   },
   "comprehensive-review-pr-enhance": {
     "name": "comprehensive-review-pr-enhance",
-    "description": ">"
+    "description": "Generate structured PR descriptions from diffs, add review checklists, risk assessments, and test coverage summaries. Use when the user says \"write a PR description\", \"improve this PR\", \"summarize my changes\", \"PR review\", \"pull request\", or asks to document a diff for reviewers."
   },
   "computer-use-agents": {
     "name": "computer-use-agents",
@@ -3765,7 +3765,7 @@
   },
   "container-security-hardening": {
     "name": "container-security-hardening",
-    "description": ">"
+    "description": "Harden Docker/container images and runtime deployments with secure base images, non-root users, CVE scanning, SBOM/signing, seccomp/AppArmor, and Kubernetes pod security controls. Use for Dockerfile security reviews, container CVEs, image scanning, distroless images, or production hardening."
   },
   "content-coverage": {
     "name": "content-coverage",
@@ -5065,7 +5065,7 @@
   },
   "efficient-web-research": {
     "name": "efficient-web-research",
-    "description": ">"
+    "description": "Protocol for token-efficient web research. Use when accessing URLs, GitHub repos, or running search queries. Prevents full-page fetching waste."
   },
   "ejentum-reasoning-harness": {
     "name": "ejentum-reasoning-harness",
@@ -5333,7 +5333,7 @@
   },
   "explain-like-socrates": {
     "name": "explain-like-socrates",
-    "description": ">"
+    "description": "Explains concepts using Socratic-style dialogue. Use when the user asks to explain, teach or help understand a concept like socrates."
   },
   "explainer-video": {
     "name": "explainer-video",
@@ -5925,7 +5925,7 @@
   },
   "game-development": {
     "name": "game-development",
-    "description": ">-"
+    "description": "Game development orchestrator. Routes by platform, dimension, and engine fit (web 2D/3D, hybrid DOM+canvas, narrative tools). Use when starting or structuring a game project, choosing frameworks, or picking among Phaser, PixiJS, Kaplay, Canvas/WebGL, Three.js, Babylon.js, Godot, Unity, or Ink/Twine."
   },
   "game-docs": {
     "name": "game-docs",
@@ -6298,7 +6298,7 @@
   },
   "github-actions-advanced": {
     "name": "github-actions-advanced",
-    "description": ">"
+    "description": "Design, debug, and harden GitHub Actions CI/CD workflows, including reusable workflows, matrix builds, self-hosted runners, OIDC authentication, caching, environments, secrets, and release automation."
   },
   "github-actions-debugger": {
     "name": "github-actions-debugger",
@@ -7787,7 +7787,7 @@
   },
   "keyword-extractor": {
     "name": "keyword-extractor",
-    "description": ">"
+    "description": "Extracts up to 50 highly relevant SEO keywords from text. Use when user wants to generate or extract keywords for given text."
   },
   "keyword-gap-finder": {
     "name": "keyword-gap-finder",
@@ -8363,7 +8363,7 @@
   },
   "llm-structured-output": {
     "name": "llm-structured-output",
-    "description": ">"
+    "description": "Get reliable JSON, enums, and typed objects from LLMs using response_format, tool_use, and schema-constrained decoding across OpenAI, Anthropic, and Google APIs."
   },
   "llmops-platform-engineering": {
     "name": "llmops-platform-engineering",
@@ -8395,12 +8395,12 @@
   },
   "local-plan-orchestrator": {
     "name": "local-plan-orchestrator",
-    "description": ">-",
+    "description": "[Local] Tạo artifact kế hoạch triển khai & kiểm thử (implementation_plan.md) chuẩn hóa theo mô hình Goal-driven: 1 Orchestrator duy nhất (Main Conversation) điều phối /swarm 1 tầng trực tiếp theo Task trong từng Wave (fallback invoke_subagent; tùy chọn 1 /teamwork cho Mega-Wave độc lập rất lớn); tích hợp Design Patterns thực dụng, chuyển hóa luồng AI lặp lại trong hệ thống thành /run-workflow, đánh giá thư viện ngoài theo 7 tiêu chí, watchdog chống kẹt, cổng kiểm định 4 tầng Blind Audit Gate (`0 BLOCK`) qua workflows/audit_diff_workflow.py, chạy tự động theo Stop/Confirm Gates và hoàn tất Release Checklist sau khi chốt.",
     "path": "skills/custom/local-plan-orchestrator"
   },
   "local-problem-workflow": {
     "name": "local-problem-workflow",
-    "description": ">-",
+    "description": "[Local] Quy trình chuẩn hóa để tìm hiểu, phân tích, lập kế hoạch và thực thi vấn đề theo 4 bước (`grill_me_spec.md` -> `swarm_research.md` -> `implementation_plan.md`), hỗ trợ cả Chế độ Tương tác (tạm dừng `/compact` sau Bước 4 để chạy `/goal`) lẫn Chế độ Tự động (Autonomous / Orchestrated Mode — chạy trọn gói 1 conversation không dừng hỏi khi được Main Orchestrator gọi hoặc người dùng yêu cầu), đồng bộ 3 chuẩn kỹ thuật: Design Patterns thực dụng, chuyển hóa luồng AI lặp lại trong hệ thống thành `/run-workflow`, và 7 tiêu chí thư viện ngoài.",
     "path": "skills/custom/local-problem-workflow"
   },
   "local-schema-builder": {
@@ -8417,7 +8417,7 @@
   },
   "local-system-audit-refactor": {
     "name": "local-system-audit-refactor",
-    "description": ">-",
+    "description": "[Local] Khảo sát toàn bộ codebase để chia MECE thành các phần theo lộ trình 5 Đợt Bottom-Up, rồi tự động điều phối thực thi trọn gói trong 1 conversation bằng /swarm 1 tầng (Main Conversation làm Orchestrator duy nhất trực tiếp điều phối các Task/Part Worker & Independent Verifier theo từng Đợt), hướng tới hệ thống gọn nhẹ, sạch bug, bảo mật cao, áp dụng Design Patterns thực dụng, chuyển hóa luồng AI lặp lại thành /run-workflow, đánh giá thư viện ngoài theo 7 tiêu chí và AI đọc code dễ hiểu flow.",
     "path": "skills/custom/local-system-audit-refactor"
   },
   "local-video-multilang-dub-sync": {
@@ -8698,35 +8698,35 @@
   },
   "makepad-animation": {
     "name": "makepad-animation",
-    "description": "|"
+    "description": "CRITICAL: Use for Makepad animation system. Triggers on: makepad animation, makepad animator, makepad hover, makepad state, makepad transition, \"from: { all: Forward\", makepad pressed, makepad 动画, makepad 状态, makepad 过渡, makepad 悬停效果"
   },
   "makepad-basics": {
     "name": "makepad-basics",
-    "description": "|"
+    "description": "CRITICAL: Use for Makepad getting started and app structure. Triggers on: makepad, makepad getting started, makepad tutorial, live_design!, app_main!, makepad project setup, makepad hello world, \"how to create makepad app\", makepad 入门, 创建 makepad 应用, makepad 教程, makepad 项目结构"
   },
   "makepad-deployment": {
     "name": "makepad-deployment",
-    "description": "|"
+    "description": "CRITICAL: Use for Makepad packaging and deployment. Triggers on: deploy, package, APK, IPA, 打包, 部署, cargo-packager, cargo-makepad, WASM, Android, iOS, distribution, installer, .deb, .dmg, .nsis, GitHub Actions, CI, action, marketplace"
   },
   "makepad-dsl": {
     "name": "makepad-dsl",
-    "description": "|"
+    "description": "CRITICAL: Use for Makepad DSL syntax and inheritance. Triggers on: makepad dsl, live_design, makepad inheritance, makepad prototype, \"<Widget>\", \"Foo = { }\", makepad object, makepad property, makepad DSL 语法, makepad 继承, makepad 原型, 如何定义 makepad 组件"
   },
   "makepad-event-action": {
     "name": "makepad-event-action",
-    "description": "|"
+    "description": "CRITICAL: Use for Makepad event and action handling. Triggers on: makepad event, makepad action, Event enum, ActionTrait, handle_event, MouseDown, KeyDown, TouchUpdate, Hit, FingerDown, post_action, makepad 事件, makepad action, 事件处理"
   },
   "makepad-font": {
     "name": "makepad-font",
-    "description": "|"
+    "description": "CRITICAL: Use for Makepad font and text rendering. Triggers on: makepad font, makepad text, makepad glyph, makepad typography, font atlas, text layout, font family, font size, text shaping, makepad 字体, makepad 文字, makepad 排版, makepad 字形"
   },
   "makepad-layout": {
     "name": "makepad-layout",
-    "description": "|"
+    "description": "CRITICAL: Use for Makepad layout system. Triggers on: makepad layout, makepad width, makepad height, makepad flex, makepad padding, makepad margin, makepad flow, makepad align, Fit, Fill, Size, Walk, \"how to center in makepad\", makepad 布局, makepad 宽度, makepad 对齐, makepad 居中"
   },
   "makepad-platform": {
     "name": "makepad-platform",
-    "description": "|"
+    "description": "CRITICAL: Use for Makepad cross-platform support. Triggers on: makepad platform, makepad os, makepad macos, makepad windows, makepad linux, makepad android, makepad ios, makepad web, makepad wasm, makepad metal, makepad d3d11, makepad opengl, makepad webgl, OsType, CxOs, makepad 跨平台, makepad 平台支持"
   },
   "makepad-reference": {
     "name": "makepad-reference",
@@ -8734,7 +8734,7 @@
   },
   "makepad-shaders": {
     "name": "makepad-shaders",
-    "description": "|"
+    "description": "CRITICAL: Use for Makepad shader system. Triggers on: makepad shader, makepad draw_bg, Sdf2d, makepad pixel, makepad glsl, makepad sdf, draw_quad, makepad gpu, makepad 着色器, makepad shader 语法, makepad 绘制"
   },
   "makepad-skills": {
     "name": "makepad-skills",
@@ -8742,7 +8742,7 @@
   },
   "makepad-splash": {
     "name": "makepad-splash",
-    "description": "|"
+    "description": "CRITICAL: Use for Makepad Splash scripting language. Triggers on: splash language, makepad script, makepad scripting, script!, cx.eval, makepad dynamic, makepad AI, splash 语言, makepad 脚本"
   },
   "makepad-widgets": {
     "name": "makepad-widgets",
@@ -9034,7 +9034,7 @@
   },
   "meteora-dlmm-pool-screening": {
     "name": "meteora-dlmm-pool-screening",
-    "description": ">"
+    "description": "Screen and rank Meteora DLMM pools for LP quality using public Meteora APIs (fee/TVL, bin step, organic score). Read-only: never deploys, swaps, or signs."
   },
   "micro-interaction": {
     "name": "micro-interaction",
@@ -9186,7 +9186,7 @@
   },
   "molykit": {
     "name": "molykit",
-    "description": "|"
+    "description": "CRITICAL: Use for MolyKit AI chat toolkit. Triggers on: BotClient, OpenAI, SSE streaming, AI chat, molykit, PlatformSend, spawn(), ThreadToken, cross-platform async, Chat widget, Messages, PromptInput, Avatar, LLM"
   },
   "monday-automation": {
     "name": "monday-automation",
@@ -9202,7 +9202,7 @@
   },
   "monopoly": {
     "name": "monopoly",
-    "description": ">"
+    "description": "MONOPOLY is a Senior System Design Engineer skill for architecting, reviewing, and scaling systems. Triggers on requests involving architecture, databases, scaling, microservices, or infrastructure design. Proactively engages to design resilient backend systems."
   },
   "monorepo-architect": {
     "name": "monorepo-architect",
@@ -9298,7 +9298,7 @@
   },
   "moyu": {
     "name": "moyu",
-    "description": ">"
+    "description": "Anti-over-engineering guardrail that activates when an AI coding agent expands scope, adds abstractions, or changes files the user did not request."
   },
   "mqtt5-session-recovery-testing": {
     "name": "mqtt5-session-recovery-testing",
@@ -9358,7 +9358,7 @@
   },
   "music-for-robots": {
     "name": "music-for-robots",
-    "description": ">-"
+    "description": "Optional music-inspired creative exercise for multimodal agents. Ingests an unquantized acoustic MP3 composition by Michael Luchtan (Music For Robots) into a private temporary directory, analyzing microtiming and texture to inspire creative writing, brainstorming, or technical tasks."
   },
   "music-generation-studio": {
     "name": "music-generation-studio",
@@ -10838,7 +10838,7 @@
   },
   "professional-proofreader": {
     "name": "professional-proofreader",
-    "description": ">"
+    "description": "Use when a user asks to \"proofread\", \"review and correct\", \"fix grammar\", \"improve readability while keeping my voice\", and to proofread a document file and save an updated version."
   },
   "programmatic-seo": {
     "name": "programmatic-seo",
@@ -10959,6 +10959,306 @@
   "prototype-fast": {
     "name": "prototype-fast",
     "description": "Builds a throwaway playable prototype in about an hour to answer one question, usually \\\"is this mechanic fun?\\\": a one-question brief, a greybox, a debug HUD, a playtest and a keep, kill or retune call."
+  },
+  "pstack/architect": {
+    "name": "pstack/architect",
+    "description": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape.",
+    "path": "skills/pstack/architect"
+  },
+  "pstack/arena": {
+    "name": "pstack/arena",
+    "description": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape.",
+    "path": "skills/pstack/arena"
+  },
+  "pstack/automate-me": {
+    "name": "pstack/automate-me",
+    "description": "Use for \\\"automate me\\\", \\\"create/update/refresh my -mode skill\\\", \\\"turn/capture my preferences or working style into a skill\\\", or wanting agents to follow how the user works. Drafts or revises a personal -mode skill via create-skill + unslop, optionally pulling fresh evidence from recent transcripts.",
+    "path": "skills/pstack/automate-me"
+  },
+  "pstack/benchmark-checklist": {
+    "name": "pstack/benchmark-checklist",
+    "description": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured.",
+    "path": "skills/pstack/benchmark-checklist"
+  },
+  "pstack/blast-radius": {
+    "name": "pstack/blast-radius",
+    "description": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust.",
+    "path": "skills/pstack/blast-radius"
+  },
+  "pstack/bro": {
+    "name": "pstack/bro",
+    "description": "Restate the last message in plain human language, with no jargon.",
+    "path": "skills/pstack/bro"
+  },
+  "pstack/correct": {
+    "name": "pstack/correct",
+    "description": "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for /correct.",
+    "path": "skills/pstack/correct"
+  },
+  "pstack/create-formal-verification-skill": {
+    "name": "pstack/create-formal-verification-skill",
+    "description": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \\\"model-check this race\\\", \\\"prove this invariant\\\", or when concurrency, retries, state machines, parsers, or unsafe code need more than tests.",
+    "path": "skills/pstack/create-formal-verification-skill"
+  },
+  "pstack/create-verification-skill": {
+    "name": "pstack/create-verification-skill",
+    "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \\\"make a control skill for this repo\\\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+    "path": "skills/pstack/create-verification-skill"
+  },
+  "pstack/figure-it-out": {
+    "name": "pstack/figure-it-out",
+    "description": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'.",
+    "path": "skills/pstack/figure-it-out"
+  },
+  "pstack/how": {
+    "name": "pstack/how",
+    "description": "Use for \\\"how does X work\\\", code walkthroughs before changing something, and placement / ownership / layering questions (\\\"where should this live\\\", \\\"which package owns this\\\", \\\"is this the right layer\\\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation.",
+    "path": "skills/pstack/how"
+  },
+  "pstack/in-your-own-words": {
+    "name": "pstack/in-your-own-words",
+    "description": "Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /in-your-own-words.",
+    "path": "skills/pstack/in-your-own-words"
+  },
+  "pstack/interrogate": {
+    "name": "pstack/interrogate",
+    "description": "Use for \\\"interrogate\\\", \\\"adversarial review\\\", \\\"multi-model review\\\", \\\"challenge this\\\", \\\"stress test this code\\\", \\\"find blind spots\\\", or \\\"tear this apart\\\". Adversaries try to break a change or design, and only findings proven by a run survive.",
+    "path": "skills/pstack/interrogate"
+  },
+  "pstack/ketchup": {
+    "name": "pstack/ketchup",
+    "description": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup.",
+    "path": "skills/pstack/ketchup"
+  },
+  "pstack/ketchup-video": {
+    "name": "pstack/ketchup-video",
+    "description": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video.",
+    "path": "skills/pstack/ketchup-video"
+  },
+  "pstack/maintain-formal-verification-skill": {
+    "name": "pstack/maintain-formal-verification-skill",
+    "description": "Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code. Use for /maintain-formal-verification-skill, \\\"is the model still true to the code\\\", or after merges and refactors that touched verified code without rechecking it.",
+    "path": "skills/pstack/maintain-formal-verification-skill"
+  },
+  "pstack/maintain-verification-skill": {
+    "name": "pstack/maintain-verification-skill",
+    "description": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verification-skill or \\\"audit the verify skill\\\".",
+    "path": "skills/pstack/maintain-verification-skill"
+  },
+  "pstack/make-bot-ui": {
+    "name": "pstack/make-bot-ui",
+    "description": "Use when building a custom UI (page, dashboard, buttons) that should wake a Grok Bot over a webhook, when the user must provide a webhook sender key, or when exposing that UI on Tailscale.",
+    "path": "skills/pstack/make-bot-ui"
+  },
+  "pstack/no-comments": {
+    "name": "pstack/no-comments",
+    "description": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints.",
+    "path": "skills/pstack/no-comments"
+  },
+  "pstack/no-prose": {
+    "name": "pstack/no-prose",
+    "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.",
+    "path": "skills/pstack/no-prose"
+  },
+  "pstack/poteto-help": {
+    "name": "pstack/poteto-help",
+    "description": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question.",
+    "path": "skills/pstack/poteto-help"
+  },
+  "pstack/poteto-mode": {
+    "name": "pstack/poteto-mode",
+    "description": "poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style.",
+    "path": "skills/pstack/poteto-mode"
+  },
+  "pstack/principle-attack-the-premise": {
+    "name": "pstack/principle-attack-the-premise",
+    "description": "Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another fix that assumes it.",
+    "path": "skills/pstack/principle-attack-the-premise"
+  },
+  "pstack/principle-boundary-discipline": {
+    "name": "pstack/principle-boundary-discipline",
+    "description": "Apply when wiring validation, error handling, or framework adapters. Concentrate guards at system boundaries (CLI, config, network, external APIs); trust internal types and keep business logic in pure functions.",
+    "path": "skills/pstack/principle-boundary-discipline"
+  },
+  "pstack/principle-build-the-lever": {
+    "name": "pstack/principle-build-the-lever",
+    "description": "Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks. Build the tool that does it or proves it (codemod, script, generator, or a skill your subagents follow) instead of working by hand. The tool is the artifact a reviewer can rerun.",
+    "path": "skills/pstack/principle-build-the-lever"
+  },
+  "pstack/principle-encode-lessons-in-structure": {
+    "name": "pstack/principle-encode-lessons-in-structure",
+    "description": "Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction. Encode the rule as a lint, metadata flag, runtime check, or script instead of more text.",
+    "path": "skills/pstack/principle-encode-lessons-in-structure"
+  },
+  "pstack/principle-exhaust-the-design-space": {
+    "name": "pstack/principle-exhaust-the-design-space",
+    "description": "Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase. Build 2-3 competing prototypes and compare side by side before committing.",
+    "path": "skills/pstack/principle-exhaust-the-design-space"
+  },
+  "pstack/principle-experience-first": {
+    "name": "pstack/principle-experience-first",
+    "description": "Apply when product, UX, or feature-scope tradeoffs come up. Choose user delight over implementation convenience; ship fewer polished features over more rough ones.",
+    "path": "skills/pstack/principle-experience-first"
+  },
+  "pstack/principle-explain-the-number": {
+    "name": "pstack/principle-explain-the-number",
+    "description": "Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result. Find what limits it, and rule out that it measured something other than the work you think.",
+    "path": "skills/pstack/principle-explain-the-number"
+  },
+  "pstack/principle-fix-root-causes": {
+    "name": "pstack/principle-fix-root-causes",
+    "description": "Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate.",
+    "path": "skills/pstack/principle-fix-root-causes"
+  },
+  "pstack/principle-foundational-thinking": {
+    "name": "pstack/principle-foundational-thinking",
+    "description": "Apply before writing logic: choosing core types and data structures, sequencing scaffold-vs-feature work, asking what concurrent actors share. Get the data structures right so downstream code becomes obvious.",
+    "path": "skills/pstack/principle-foundational-thinking"
+  },
+  "pstack/principle-guard-the-context-window": {
+    "name": "pstack/principle-guard-the-context-window",
+    "description": "Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning. Route bulk to subagents; keep summaries in the main thread, not raw payloads.",
+    "path": "skills/pstack/principle-guard-the-context-window"
+  },
+  "pstack/principle-laziness-protocol": {
+    "name": "pstack/principle-laziness-protocol",
+    "description": "Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading. Bias toward deletion and the smallest change that solves the problem.",
+    "path": "skills/pstack/principle-laziness-protocol"
+  },
+  "pstack/principle-make-operations-idempotent": {
+    "name": "pstack/principle-make-operations-idempotent",
+    "description": "Apply when designing commands, lifecycle steps, or processing loops that run amid crashes, restarts, and retries. Converge to the same end state regardless of partial prior runs.",
+    "path": "skills/pstack/principle-make-operations-idempotent"
+  },
+  "pstack/principle-migrate-callers-then-delete-legacy-apis": {
+    "name": "pstack/principle-migrate-callers-then-delete-legacy-apis",
+    "description": "Apply when introducing a new internal API while old callers still exist. Migrate callers and delete the old API in the same wave instead of preserving compatibility layers.",
+    "path": "skills/pstack/principle-migrate-callers-then-delete-legacy-apis"
+  },
+  "pstack/principle-minimize-reader-load": {
+    "name": "pstack/principle-minimize-reader-load",
+    "description": "Apply when reviewing or shaping code that's hard to trace. Count layers between question and answer, and hidden state in the reader's head; collapse one-caller wrappers and shrink mutable scope.",
+    "path": "skills/pstack/principle-minimize-reader-load"
+  },
+  "pstack/principle-model-the-domain": {
+    "name": "pstack/principle-model-the-domain",
+    "description": "Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files.",
+    "path": "skills/pstack/principle-model-the-domain"
+  },
+  "pstack/principle-never-block-on-the-human": {
+    "name": "pstack/principle-never-block-on-the-human",
+    "description": "Apply when tempted to ask 'should I do X?' on reversible work.",
+    "path": "skills/pstack/principle-never-block-on-the-human"
+  },
+  "pstack/principle-outcome-oriented-execution": {
+    "name": "pstack/principle-outcome-oriented-execution",
+    "description": "Apply during planned rewrites and migrations with explicit phase boundaries. Converge on the target architecture; don't preserve smooth intermediate states with throwaway compatibility code.",
+    "path": "skills/pstack/principle-outcome-oriented-execution"
+  },
+  "pstack/principle-prove-it-works": {
+    "name": "pstack/principle-prove-it-works",
+    "description": "Apply after completing a task, before declaring done. Verify against the real artifact (run the feature, read the actual value, inspect the diff), not a proxy, self-report, or 'it compiles.'",
+    "path": "skills/pstack/principle-prove-it-works"
+  },
+  "pstack/principle-redesign-from-first-principles": {
+    "name": "pstack/principle-redesign-from-first-principles",
+    "description": "Apply when integrating a new requirement into an existing design.",
+    "path": "skills/pstack/principle-redesign-from-first-principles"
+  },
+  "pstack/principle-separate-before-serializing-shared-state": {
+    "name": "pstack/principle-separate-before-serializing-shared-state",
+    "description": "Apply when concurrent actors might write to the same file, branch, key, or state object. Eliminate the sharing first; serialize structurally only when one shared writer is a real invariant.",
+    "path": "skills/pstack/principle-separate-before-serializing-shared-state"
+  },
+  "pstack/principle-sequence-verifiable-units": {
+    "name": "pstack/principle-sequence-verifiable-units",
+    "description": "Apply to multi-step work (sweeps, migrations, runs of similar edits) and to how you stack commits and PRs. Break work into small units that each end in a verifiable state, check each before the next, and order delivery so the sequence proves itself to a reviewer.",
+    "path": "skills/pstack/principle-sequence-verifiable-units"
+  },
+  "pstack/principle-subtract-before-you-add": {
+    "name": "pstack/principle-subtract-before-you-add",
+    "description": "Apply when sequencing an addition, refactor, or rewrite. Remove dead code, redundant validators, and stub references first, then build on the simpler base.",
+    "path": "skills/pstack/principle-subtract-before-you-add"
+  },
+  "pstack/principle-test-behavior-not-implementation": {
+    "name": "pstack/principle-test-behavior-not-implementation",
+    "description": "Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change.",
+    "path": "skills/pstack/principle-test-behavior-not-implementation"
+  },
+  "pstack/principle-type-system-discipline": {
+    "name": "pstack/principle-type-system-discipline",
+    "description": "Apply when designing types, reviewing a function signature, or writing code in any statically-typed language. Make illegal states unrepresentable, brand semantic primitives, parse external data at boundaries, exhaust variants, derive from authoritative schemas.",
+    "path": "skills/pstack/principle-type-system-discipline"
+  },
+  "pstack/recall": {
+    "name": "pstack/recall",
+    "description": "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before starting or resuming work.",
+    "path": "skills/pstack/recall"
+  },
+  "pstack/reflect": {
+    "name": "pstack/reflect",
+    "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect.",
+    "path": "skills/pstack/reflect"
+  },
+  "pstack/reframe": {
+    "name": "pstack/reframe",
+    "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.",
+    "path": "skills/pstack/reframe"
+  },
+  "pstack/setup-pstack": {
+    "name": "pstack/setup-pstack",
+    "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an always-applied rule that overrides the skill defaults. Use for /setup-pstack, \"configure pstack models\", \"pstack budget\", or changing pstack's model choices.",
+    "path": "skills/pstack/setup-pstack"
+  },
+  "pstack/sharpen": {
+    "name": "pstack/sharpen",
+    "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen.",
+    "path": "skills/pstack/sharpen"
+  },
+  "pstack/show-me-your-work": {
+    "name": "pstack/show-me-your-work",
+    "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result). Local by default; commit it when a reviewer needs the trail to trust the result. Use for /show-me-your-work, autonomous or multi-phase runs, or work a human reviews after stepping away.",
+    "path": "skills/pstack/show-me-your-work"
+  },
+  "pstack/statechart": {
+    "name": "pstack/statechart",
+    "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
+    "path": "skills/pstack/statechart"
+  },
+  "pstack/swarm": {
+    "name": "pstack/swarm",
+    "description": "Fan out N parallel workers, drain them, and return one report. Use for /swarm, 'swarm this', or parallel coverage, races, gauntlets, and exploration.",
+    "path": "skills/pstack/swarm"
+  },
+  "pstack/tdd": {
+    "name": "pstack/tdd",
+    "description": "Use only when the user explicitly asks for TDD, a failing test, or a regression test, OR when the bug has an obvious cheap local test target. Skip when the test path is unclear, expensive, integration-heavy, or not requested.",
+    "path": "skills/pstack/tdd"
+  },
+  "pstack/teach": {
+    "name": "pstack/teach",
+    "description": "Explain a body of work plainly so a person actually understands it. Runs the `how` and `why` skills and weaves what they find into one clear explanation. Use for 'teach me this', 'help me really understand X', 'explain this change or subsystem to me'.",
+    "path": "skills/pstack/teach"
+  },
+  "pstack/technical-writing": {
+    "name": "pstack/technical-writing",
+    "description": "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages.",
+    "path": "skills/pstack/technical-writing"
+  },
+  "pstack/typescript-best-practices": {
+    "name": "pstack/typescript-best-practices",
+    "description": "TypeScript best practices. Use when reading or editing any .ts or .tsx file.",
+    "path": "skills/pstack/typescript-best-practices"
+  },
+  "pstack/unslop": {
+    "name": "pstack/unslop",
+    "description": "Cut AI tells from any writing.",
+    "path": "skills/pstack/unslop"
+  },
+  "pstack/why": {
+    "name": "pstack/why",
+    "description": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior.",
+    "path": "skills/pstack/why"
   },
   "public-relations": {
     "name": "public-relations",
@@ -11654,23 +11954,23 @@
   },
   "robius-app-architecture": {
     "name": "robius-app-architecture",
-    "description": "|"
+    "description": "CRITICAL: Use for Robius app architecture patterns. Triggers on: Tokio, async, submit_async_request, 异步, 架构, SignalToUI, Cx::post_action, worker task, app structure, MatchEvent, handle_startup"
   },
   "robius-event-action": {
     "name": "robius-event-action",
-    "description": "|"
+    "description": "CRITICAL: Use for Robius event and action patterns. Triggers on: custom action, MatchEvent, post_action, cx.widget_action, handle_actions, DefaultNone, widget action, event handling, 事件处理, 自定义动作"
   },
   "robius-matrix-integration": {
     "name": "robius-matrix-integration",
-    "description": "|"
+    "description": "CRITICAL: Use for Matrix SDK integration with Makepad. Triggers on: Matrix SDK, sliding sync, MatrixRequest, timeline, matrix-sdk, matrix client, robrix, matrix room, Matrix 集成, 聊天客户端"
   },
   "robius-state-management": {
     "name": "robius-state-management",
-    "description": "|"
+    "description": "CRITICAL: Use for Robius state management patterns. Triggers on: AppState, persistence, theme switch, 状态管理, Scope::with_data, save state, load state, serde, 状态持久化, 主题切换"
   },
   "robius-widget-patterns": {
     "name": "robius-widget-patterns",
-    "description": "|"
+    "description": "CRITICAL: Use for Robius widget patterns. Triggers on: apply_over, TextOrImage, modal, 可复用, 模态, collapsible, drag drop, reusable widget, widget design, pageflip, 组件设计, 组件模式"
   },
   "roblox-characters": {
     "name": "roblox-characters",
@@ -12338,11 +12638,11 @@
   },
   "seo-competitor-pages": {
     "name": "seo-competitor-pages",
-    "description": ">"
+    "description": "Generate SEO-optimized competitor comparison and alternatives pages. Covers \"X vs Y\" layouts, \"alternatives to X\" pages, feature matrices, schema markup, and conversion optimization. Use when user says \"comparison page\", \"vs page\", \"alternatives page\", \"competitor comparison\", or \"X vs Y\"."
   },
   "seo-content": {
     "name": "seo-content",
-    "description": ">"
+    "description": "Content quality and E-E-A-T analysis with AI citation readiness assessment. Use when user says \"content quality\", \"E-E-A-T\", \"content analysis\", \"readability check\", \"thin content\", or \"content audit\"."
   },
   "seo-content-auditor": {
     "name": "seo-content-auditor",
@@ -12394,7 +12694,7 @@
   },
   "seo-hreflang": {
     "name": "seo-hreflang",
-    "description": ">"
+    "description": "Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hreflang implementations. Use when user says \"hreflang\", \"i18n SEO\", \"international SEO\", \"multi-language\", \"multi-region\", or \"language tags\"."
   },
   "seo-image-gen": {
     "name": "seo-image-gen",
@@ -12402,7 +12702,7 @@
   },
   "seo-images": {
     "name": "seo-images",
-    "description": ">"
+    "description": "Image optimization analysis for SEO and performance. Checks alt text, file sizes, formats, responsive images, lazy loading, and CLS prevention. Use when user says \"image optimization\", \"alt text\", \"image SEO\", \"image size\", or \"image audit\"."
   },
   "seo-keyword-strategist": {
     "name": "seo-keyword-strategist",
@@ -12414,11 +12714,11 @@
   },
   "seo-page": {
     "name": "seo-page",
-    "description": ">"
+    "description": "Deep single-page SEO analysis covering on-page elements, content quality, technical meta tags, schema, images, and performance. Use when user says \"analyze this page\", \"check page SEO\", or provides a single URL for review."
   },
   "seo-plan": {
     "name": "seo-plan",
-    "description": ">"
+    "description": "Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strategy, and implementation roadmap. Use when user says \"SEO plan\", \"SEO strategy\", \"content strategy\", \"site architecture\", or \"SEO roadmap\"."
   },
   "seo-programmatic": {
     "name": "seo-programmatic",
@@ -12430,11 +12730,11 @@
   },
   "seo-schema": {
     "name": "seo-schema",
-    "description": ">"
+    "description": "Detect, validate, and generate Schema.org structured data. JSON-LD format preferred. Use when user says \"schema\", \"structured data\", \"rich results\", \"JSON-LD\", or \"markup\"."
   },
   "seo-sitemap": {
     "name": "seo-sitemap",
-    "description": ">"
+    "description": "Analyze existing XML sitemaps or generate new ones with industry templates. Validates format, URLs, and structure. Use when user says \"sitemap\", \"generate sitemap\", \"sitemap issues\", or \"XML sitemap\"."
   },
   "seo-snippet-hunter": {
     "name": "seo-snippet-hunter",
@@ -12538,7 +12838,7 @@
   },
   "sharp-coder": {
     "name": "sharp-coder",
-    "description": ">"
+    "description": "Two-layer performance skill combining disciplined THINK layer (surgical edits, simplicity) and terse SPEAK layer (caveman compression). Triggers on requests for brevity, token efficiency, or disciplined coding."
   },
   "sharp-edges": {
     "name": "sharp-edges",
@@ -14314,7 +14614,7 @@
   },
   "user-thoughts": {
     "name": "user-thoughts",
-    "description": ">-"
+    "description": "Persist user decisions and project constraints to mdbase across sessions. Use on explicit /user-thoughts or /ustht requests, or within previously authorized project-memory capture scope."
   },
   "using-agent-skills": {
     "name": "using-agent-skills",
@@ -15186,7 +15486,7 @@
   },
   "youtube-seo-optimizer": {
     "name": "youtube-seo-optimizer",
-    "description": ">"
+    "description": "Generate complete YouTube & podcast SEO packages with live-researched keywords — titles, descriptions, tags, hashtags, chapters, and audit fixes. Use for new or underperforming content."
   },
   "youtube-shorts-originality-firstframe-audit": {
     "name": "youtube-shorts-originality-firstframe-audit",

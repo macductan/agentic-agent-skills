@@ -7,6 +7,7 @@ on:
     paths:
       - 'scripts/build_index.py'
       - 'skills/custom/**'
+      - 'skills/pstack/**'
   schedule:
     - cron: '0 0 * * *' # Run daily at midnight to sync upstream skills
   workflow_dispatch: # Allow manual trigger
@@ -30,6 +31,16 @@ jobs:
           # Copy all folders from upstream skills directory, preserving custom skills
           rsync -a /tmp/upstream/skills/ skills/agentic-awesome-skills/ --exclude 'skill-installer' --exclude 'skill-curator'
 
+      - name: Sync skills from upstream (cursor/plugins pstack)
+        run: |
+          echo "Cloning upstream pstack plugin (sparse)..."
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/cursor/plugins.git /tmp/pstack-upstream
+          git -C /tmp/pstack-upstream sparse-checkout set --no-cone /pstack/skills/ /pstack/LICENSE /pstack/plugin.json
+          mkdir -p skills/pstack
+          rsync -a --delete /tmp/pstack-upstream/pstack/skills/ skills/pstack/
+          cp /tmp/pstack-upstream/pstack/LICENSE skills/pstack/LICENSE
+          cp /tmp/pstack-upstream/pstack/plugin.json skills/pstack/plugin.json
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -44,6 +55,7 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add skills/agentic-awesome-skills/
+          git add skills/pstack/
           git add scripts/skills-index.json
           
           # Only commit if there are changes

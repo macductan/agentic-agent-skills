@@ -4,11 +4,14 @@ import re
 
 AWESOME_SKILLS_DIR = "skills/agentic-awesome-skills"
 CUSTOM_SKILLS_DIR = "skills/custom"
+PSTACK_SKILLS_DIR = "skills/pstack"
 SKILL_SOURCES = [
-    (AWESOME_SKILLS_DIR, False),
-    (CUSTOM_SKILLS_DIR, True),
+    (AWESOME_SKILLS_DIR, False, None),
+    (CUSTOM_SKILLS_DIR, True, None),
+    (PSTACK_SKILLS_DIR, True, "pstack"),
 ]
 OUTPUT_FILE = "scripts/skills-index.json"
+YAML_BLOCK_SCALARS = {">", ">-", ">+", "|", "|-", "|+"}
 
 
 def extract_description(skill_md_path):
@@ -18,7 +21,19 @@ def extract_description(skill_md_path):
         content = f.read()
     desc_match = re.search(r'description:\s*["\']?(.*?)["\']?\n', content)
     if desc_match:
-        return desc_match.group(1).strip()
+        value = desc_match.group(1).strip()
+        if value in YAML_BLOCK_SCALARS:
+            lines = []
+            for line in content[desc_match.end():].splitlines():
+                stripped = line.strip()
+                if stripped == "---":
+                    break
+                if stripped and not line.startswith((" ", "\t")):
+                    break
+                if stripped:
+                    lines.append(stripped)
+            return " ".join(lines)
+        return value
     return content[:200].replace("\n", " ")
 
 
@@ -26,7 +41,7 @@ def build_index():
     raw_entries = {}
     found_any_dir = False
 
-    for base_dir, is_custom in SKILL_SOURCES:
+    for base_dir, include_path, key_prefix in SKILL_SOURCES:
         if not os.path.exists(base_dir):
             continue
         found_any_dir = True
@@ -36,13 +51,17 @@ def build_index():
                 continue
 
             skill_md_path = os.path.join(skill_path, "SKILL.md")
+            if key_prefix is not None and not os.path.exists(skill_md_path):
+                continue
+
+            entry_key = f"{key_prefix}/{skill_name}" if key_prefix else skill_name
             entry = {
-                "name": skill_name,
+                "name": entry_key,
                 "description": extract_description(skill_md_path),
             }
-            if is_custom:
+            if include_path:
                 entry["path"] = f"{base_dir}/{skill_name}"
-            raw_entries[skill_name] = entry
+            raw_entries[entry_key] = entry
 
     if not found_any_dir:
         print("No skills directories found.")

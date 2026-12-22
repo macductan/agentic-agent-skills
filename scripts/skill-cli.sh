@@ -32,7 +32,7 @@ if [ "$1" != "download" ] || [ -z "$2" ]; then
 fi
 
 KEYWORDS=$2
-# Mặc định tải về thư mục gốc hiện tại (giữ nguyên cấu trúc skills/custom/ và skills/agentic-awesome-skills/)
+# Mặc định tải về thư mục gốc hiện tại (giữ nguyên cấu trúc skills/custom/, skills/pstack/ và skills/agentic-awesome-skills/)
 TARGET_DIR="${3:-.}"
 mkdir -p "$TARGET_DIR"
 
@@ -55,7 +55,7 @@ fi
 
 echo "Searching for matching skills..."
 
-# Using python to parse JSON and match keywords (supports both awesome and custom skill paths)
+# Using python to parse JSON and match keywords (supports awesome, custom, and pstack skill paths)
 MATCHES=$(python3 - "$KEYWORDS" "$DEFAULT_SKILLS_DIR" <<'PY'
 import json
 import re
@@ -109,7 +109,7 @@ while IFS= read -r entry; do
     MATCH_LIST+=("$entry")
 done <<< "$MATCHES"
 
-# Download the tarball once and extract preserving the exact original path (skills/custom/... or skills/agentic-awesome-skills/...)
+# Download the tarball once and extract preserving the exact original path (skills/custom/..., skills/pstack/... or skills/agentic-awesome-skills/...)
 echo "Downloading repository archive and extracting skills preserving hierarchy..."
 curl -sL "https://github.com/$GITHUB_REPO/tarball/$BRANCH" | tar -xz -C "$TARGET_DIR" --strip-components=1 --wildcards "${TAR_PATTERNS[@]}" > /dev/null 2>&1
 
