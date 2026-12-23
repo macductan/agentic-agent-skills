@@ -283,6 +283,10 @@
     "name": "agent-qa-result-triage",
     "description": "Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and actionable next steps."
   },
+  "agent-reach": {
+    "name": "agent-reach",
+    "description": "Read-only CLI and MCP skill for searching and reading YouTube transcripts, Reddit threads, GitHub issues, X/Twitter posts, podcasts, and web pages."
+  },
   "agent-reels": {
     "name": "agent-reels",
     "description": "Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owner permission."
@@ -2055,6 +2059,10 @@
     "name": "beautiful-prose",
     "description": "A hard-edged writing style contract for timeless, forceful English prose without modern AI tics. Use when users ask for prose or rewrites that must be clean, exact, concrete, and free of AI cadence, filler, or therapeutic tone."
   },
+  "bebee-jobs-salaries": {
+    "name": "bebee-jobs-salaries",
+    "description": "Query read-only salary benchmarks, city purchasing power, skill premiums, take-home models, and job links across 99 countries via beBee remote MCP"
+  },
   "before-you-build": {
     "name": "before-you-build",
     "description": "Review product risk before coding by checking demand, alternatives, channels, switching costs, and failure signals."
@@ -3615,6 +3623,10 @@
     "name": "company-email-accounts",
     "description": "Mailbox and licence register: employee, account type, aliases, groups, tool, licence cost, 2FA and password policy state, and access-review dates. Use for account provisioning."
   },
+  "compare-ai-chats": {
+    "name": "compare-ai-chats",
+    "description": "Compare the same prompt and files across signed-in AI web chats with OpenCLI, or check saved answers offline. Use for browser-level comparisons, not direct model API benchmarks."
+  },
   "competency-matrix": {
     "name": "competency-matrix",
     "description": "Competency matrix of expected proficiency by job title and grade, with assessment method and linked skill area. Use for role frameworks and hiring bars."
@@ -4667,6 +4679,10 @@
     "name": "diary",
     "description": "Append a private daily project log. Use optional cross-project summaries, Notion sync or Obsidian backup only when requested. A local entry needs no cloud account."
   },
+  "didyouread": {
+    "name": "didyouread",
+    "description": "Use when the user types 'didyouread' or asks to set up or refresh a START HERE file so the AI reads and follows all project context every session."
+  },
   "diff-marketing": {
     "name": "diff-marketing",
     "description": "Turn verified shipped Git changes into customer-facing launch drafts for blogs, newsletters, social posts and documentation."
@@ -5546,6 +5562,10 @@
   "ffmpeg-lufs-voiceover-mastering": {
     "name": "ffmpeg-lufs-voiceover-mastering",
     "description": "Master voiceovers and optional BGM locally to -14 LUFS (-1.0 dBTP) with two-pass FFmpeg EBU R128 loudnorm, sidechain ducking, and final loudness verification."
+  },
+  "ffmpeg-screen-recording-zoom-polish": {
+    "name": "ffmpeg-screen-recording-zoom-polish",
+    "description": "Polish raw OBS or QuickTime screen recordings locally with FFmpeg: slate framing, timed 1.35x UI zoom punch-ins, silence detection, -14 LUFS audio, 16:9 and 9:16 exports, and -n writes."
   },
   "ffuf-claude-skill": {
     "name": "ffuf-claude-skill",
@@ -6996,6 +7016,10 @@
   "humanize-chinese": {
     "name": "humanize-chinese",
     "description": "Detect and rewrite AI-like Chinese text with a practical workflow for scoring, humanization, academic AIGC reduction, and style conversion. Use when the user asks to 去AI味, 降AIGC, 去除AI痕迹, 论文降重, 知网检测, 维普检测, humanize chinese, detect AI text, or make Chinese text sound more natural."
+  },
+  "humanless-wait-contract": {
+    "name": "humanless-wait-contract",
+    "description": "Diagnose intermittent Humanless email test timeouts by checking wait ordering, millisecond timestamps and message reuse against an offline fixture."
   },
   "hunt-api-misconfig": {
     "name": "hunt-api-misconfig",
@@ -10108,6 +10132,10 @@
     "name": "oursmeme-bnb-perp-mcp",
     "description": "Query BNB Chain perpetual markets, 0-fee or low-fee launch parameters, and build unsigned on-chain calldata through the public OursMeme Streamable HTTP MCP endpoint."
   },
+  "outdated-advice-check": {
+    "name": "outdated-advice-check",
+    "description": "Check a marketing, design, product or engineering plan for advice that has gone out of date, using dated specialist sources. Use before acting on a plan or publishing a draft."
+  },
   "outlier-research": {
     "name": "outlier-research",
     "description": "Find posts that beat their creator's own median, explain what the standouts share, and map those patterns to the user's business. Use for content research or creator teardowns."
@@ -10368,6 +10396,10 @@
     "name": "petty-cash-management",
     "description": "Petty cash register: entry number, date and type, payee and purpose, cash in and out, running balance, cash limit flag, custodian, physical count and variance. Use for petty cash."
   },
+  "pg-incident": {
+    "name": "pg-incident",
+    "description": "Diagnose a PostgreSQL database that is slow, blocked or out of connections right now: find the root session and the action for a person to take. Needs a PostgreSQL MCP server."
+  },
   "phase-gated-debugging": {
     "name": "phase-gated-debugging",
     "description": "Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root cause is confirmed. Prevents premature fix attempts."
@@ -10564,6 +10596,10 @@
     "name": "popup-cro",
     "description": "Create and optimize popups, modals, overlays, slide-ins, and banners to increase conversions without harming user experience or brand trust."
   },
+  "portable-writing-profile": {
+    "name": "portable-writing-profile",
+    "description": "Turn your own samples into a short, reusable style guide. Test it in a fresh chat so a joke, a date or someone else’s experience stays in its original context."
+  },
   "posix-shell-pro": {
     "name": "posix-shell-pro",
     "description": "Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in shell scripts that run on any POSIX-compliant shell (dash, ash, sh, bash --posix)."
@@ -10711,6 +10747,10 @@
   "presentation-video": {
     "name": "presentation-video",
     "description": "Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into a video”."
+  },
+  "pressplot": {
+    "name": "pressplot",
+    "description": "Create deterministic SVG charts and multi-chart HTML reports (17 chart types x 9 themes) with the zero-dependency PressPlot CLI, MCP server, or plugin."
   },
   "price-psychology-strategist": {
     "name": "price-psychology-strategist",
@@ -11940,6 +11980,10 @@
     "name": "riffkit",
     "description": "Create short videos with Riffkit: Adapt a source formula, Swap approved footage, or generate from an idea. Use for UGC ads and localized video; requires an account and render approval."
   },
+  "riglint": {
+    "name": "riglint",
+    "description": "Audit AI coding agent rigs (CLAUDE.md, AGENTS.md, Cursor, Gemini, MCP configs, SKILL.md) for Context Tax, EN+CJK trigger collisions, rule contradictions, dead refs, and cross-agent drift."
+  },
   "risk-manager": {
     "name": "risk-manager",
     "description": "Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates expectancy, and analyzes proposed stop-loss levels."
@@ -12916,6 +12960,10 @@
     "name": "shuffle-social-calendar",
     "description": "Find gaps in a business's Shuffle posting calendar across connected social profiles. Use when an owner asks what is scheduled, which days are empty, or which channels need attention next week. Read-only."
   },
+  "siever-ci": {
+    "name": "siever-ci",
+    "description": "Periodic GitHub Actions CI and test-trustworthiness audit combining objective job/step snapshots, actionlint/zizmor static checks, fake-green test triage, and 3x Red-Green fault-injection hardening."
+  },
   "signup-flow-cro": {
     "name": "signup-flow-cro",
     "description": "You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion rates, and set users up for successful activation."
@@ -13159,6 +13207,10 @@
   "solidping": {
     "name": "solidping",
     "description": "Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read results and incidents, create checks across 40+ types, and manage status pages."
+  },
+  "soloknuckle": {
+    "name": "soloknuckle",
+    "description": "Run Soloknuckle hygiene checks to find leaked secrets, risky code patterns, and missing quality gates in staged changes before push."
   },
   "sop-company-wiki": {
     "name": "sop-company-wiki",
