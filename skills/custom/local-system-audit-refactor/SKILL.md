@@ -2,7 +2,8 @@
 name: local-system-audit-refactor
 description: >-
   [Local] Khảo sát toàn bộ codebase để chia MECE thành các phần theo lộ trình 5 Đợt Bottom-Up,
-  rồi tự động điều phối thực thi trọn gói trong 1 conversation bằng /swarm 1 tầng
+  xuất Playbook kế hoạch SSOT và dừng tại cổng duyệt Plan / đổi Model trước khi sửa code,
+  sau đó tự động điều phối thực thi trọn gói Đợt 1..5 trong 1 conversation bằng /swarm 1 tầng
   (Main Conversation làm Orchestrator duy nhất trực tiếp điều phối các Task/Part Worker &
   Independent Verifier theo từng Đợt), hướng tới hệ thống gọn nhẹ, sạch bug,
   bảo mật cao, áp dụng Design Patterns thực dụng, chuyển hóa luồng AI lặp lại thành /run-workflow,
@@ -11,7 +12,7 @@ description: >-
 
 # Local System Audit & Refactor Playbook (Single-Conversation `/swarm` 1 Tầng)
 
-Quy trình meta-điều phối giữ nguyên thế mạnh **khảo sát MECE & phân chia 5 Đợt Bottom-Up**, và điều phối thực thi **tự động hoàn toàn trong 1 conversation duy nhất với Main là Orchestrator duy nhất (`/swarm` 1 tầng theo Task/Part)** — không cần lớp trung gian `wave-<w>-orch`, không cần mở conversation mới hay copy-paste prompt cho từng task.
+Quy trình meta-điều phối gồm **2 pha rõ ràng trong cùng 1 conversation**: **(Pha 1 — Lập Kế Hoạch Read-Only)** khảo sát MECE toàn codebase, xếp lịch 5 Đợt Bottom-Up, xuất `system_audit_refactor_playbook.md` (`RequestFeedback: true`) và **dừng lượt để người dùng duyệt Plan / đổi sang Model thực thi**; **(Pha 2 — Thực Thi Tự Động)** ngay sau khi người dùng xác nhận (*Proceed*), Main làm Orchestrator duy nhất điều phối `/swarm` 1 tầng chạy liền mạch Đợt 1 → 5 tới Release Gate.
 
 ## Mục Tiêu Xuyên Suốt (North Star)
 
@@ -22,10 +23,13 @@ Mọi phân tích, refactor và review trong quy trình đều phải phục v�
 4. **Dễ mở rộng:** Ranh giới module rõ ràng, áp dụng **Design Patterns thực dụng** đúng chỗ, chuyển hóa các **luồng AI lặp đi lặp lại trong hệ thống thành `/run-workflow`**, tách trách nhiệm gọn và bọc thư viện ngoài qua Adapter để thêm tính năng mới cục bộ mà không sửa dây chuyền.
 5. **AI đọc code dễ hiểu & không hiểu sai flow:** Tên file/hàm/biến phản ánh chính xác hành vi; luồng điều khiển & dữ liệu tuyến tính, tường minh; trạng thái/schema rõ ràng theo **Single Source of Truth**; comment/docstring/docs/skills luôn khớp thực tế code.
 
-## Bước 0: Xác Nhận Chế Độ Thực Thi
+## Bước 0: Kiểm Tra Trạng Thái, Cổng Lập Plan / Đổi Model & Resume
 
-- **Mặc định chuẩn:** **Chạy tự động trọn gói trong 1 conversation bằng `/swarm` 1 tầng** (khảo sát -> chia MECE 5 Đợt -> xuất Playbook SSOT -> Main trực tiếp điều phối Đợt 1..5 theo từng Task/Part, báo cáo gọn sau mỗi Đợt, chỉ dừng khi gặp lỗi nghiêm trọng hoặc Confirmation Gate).
-- Chỉ gọi `ask_question` (tối đa 1 câu) nếu người dùng chưa nói rõ muốn **Chạy tự động luôn theo lộ trình 5 Đợt (Recommended)** hay **Chỉ khảo sát xuất Playbook chưa sửa code**.
+1. **Kiểm tra Resume (`<Artifact Directory Path>/system_audit_refactor_playbook.md`):**
+   - **Nếu đã có `system_audit_refactor_playbook.md`** và người dùng vừa bấm *Proceed* / xác nhận thực thi (hoặc yêu cầu chạy tiếp Đợt tiếp theo): đọc lại Playbook, **không khảo sát/lập lại từ đầu**, kiểm tra đồng bộ model của swarm nếu đã mở (`swarm{action:"status"}` -> nếu người dùng vừa đổi model phiên chính thì gọi `swarm{action:"model", name:"all"}` để chuyển toàn bộ worker `waiting`/`stopped` sang model mới), rồi đi thẳng vào **Bước 4.2**.
+2. **Mặc định khi bắt đầu phiên mới (chưa có Playbook):**
+   - **Bắt buộc lập Plan trước, KHÔNG sửa code và KHÔNG mở `/swarm` ngay ở lượt đầu:** Chạy Read-Only từ **Bước 1 → Bước 4.1**, xuất `system_audit_refactor_playbook.md` (`UserFacing: true`, `RequestFeedback: true`) và **dừng lượt tại cổng Plan & Model-Switch Gate** để người dùng duyệt bảng chia MECE và kịp đổi từ model lập kế hoạch sang model thực thi (cũng như `/compact` nếu muốn).
+   - *(Ngoại lệ duy nhất:* Chỉ bỏ qua điểm dừng 4.1 để chạy thẳng sang 4.2 trong cùng lượt nếu ngay trong tin nhắn đầu tiên người dùng chỉ định tường minh kiểu *"bỏ qua duyệt plan, giữ model hiện tại chạy thẳng Đợt 1..5 luôn"*.)
 
 ## Bước 1: Khảo Sát Codebase Read-Only (Cartography)
 
@@ -92,23 +96,31 @@ Main Orchestrator (`coordinator`) và mọi Task/Part worker trong swarm phải 
 
 ## Bước 4: Xuất Playbook SSOT & Chạy Tự Động Bằng `/swarm` 1 Tầng
 
-### 4.1. Xuất Playbook (`system_audit_refactor_playbook.md`)
-Tạo artifact `<Artifact Directory Path>/system_audit_refactor_playbook.md` (`UserFacing: true`, `RequestFeedback: false`) làm **bảng điều phối Single Source of Truth**, gồm:
+### 4.1. Xuất Playbook (`system_audit_refactor_playbook.md`) & Dừng Tại Cổng Duyệt Plan / Đổi Model
+Tạo artifact `<Artifact Directory Path>/system_audit_refactor_playbook.md` (`UserFacing: true`, `RequestFeedback: true`) làm **bảng điều phối Single Source of Truth**, gồm:
 1. Mục tiêu North Star & 4 Trụ cột (+ Trụ cột 5 ở Đợt 5).
 2. 12 Luật Bất Biến (theo Bước 3).
 3. Sơ đồ lộ trình 5 Đợt (Mermaid `flowchart TD`, nhãn đặt trong `"..."`).
 4. Bảng phân chia MECE & Checklist tiến độ (link `file://...`, LOC, Write Boundary, cột `Nhánh / Worktree`, `Commit`, `Trạng thái`, ghi rõ `<integration_branch>`).
 5. Nhật ký Handoff Notes, `[UNUSED-CANDIDATE]`, Design Patterns / `/run-workflow` / Thư viện ngoài đã áp dụng.
-*(Chỉ xuất thêm bộ prompt copy-paste nếu ở Bước 0 người dùng chọn chế độ "Chỉ xuất Playbook, chưa sửa code". Ở chế độ tự động mặc định, chuyển thẳng sang 4.2 trong cùng lượt.)*
 
-### 4.2. Điều Phối `/swarm` 1 Tầng Trong 1 Conversation (Main = Orchestrator Duy Nhất)
+**Điểm dừng bắt buộc sau Bước 4.1 (Plan & Model-Switch Gate):**
+- Sau khi tạo `system_audit_refactor_playbook.md`, **TUYỆT ĐỐI KHÔNG gọi `swarm`, KHÔNG sửa mã nguồn** trong lượt này.
+- Kết thúc lượt với thông báo ngắn gọn (3–5 dòng): (1) Link tới `system_audit_refactor_playbook.md`; (2) Nhắc người dùng **đổi sang Model thực thi mong muốn** trên thanh chọn Model (và chạy `/compact` nếu phiên khảo sát dài); (3) Hướng dẫn bấm **Proceed** (hoặc nhắn *"Tiếp tục thực thi Playbook"*) để Main tự động điều phối trọn gói Đợt 1 → 5 bằng model vừa chọn.
+
+### 4.2. Điều Phối `/swarm` 1 Tầng Trong 1 Conversation (Sau Khi Người Dùng Duyệt Plan & Chốt Model)
 Đọc builtin skill `native_swarm_coordination` (`<appDataDir>/builtin/skills/native_swarm_coordination/SKILL.md`) hoặc `native_swarm` và vận hành trực tiếp 1 tầng:
-1. **Khởi tạo 1 `/swarm` duy nhất:** Gọi `swarm{action:"title", ...}`. **Bỏ `narrator` & `monitor`** khi Đợt chỉ có `≤ 2` worker (chỉ thêm `monitor` khi có đủ `3` worker chạy lâu). Để trống `model` (`"inherit"`) trừ khi người dùng yêu cầu khác.
+1. **Khởi tạo & đồng bộ Model cho 1 `/swarm` duy nhất:**
+   - Gọi `swarm{action:"title", ...}`. **Bỏ `narrator` & `monitor`** khi Đợt chỉ có `≤ 2` worker (chỉ thêm `monitor` khi có đủ `3` worker chạy lâu).
+   - Luôn để trống `model` khi `add` (mặc định ăn theo model thực thi người dùng vừa chọn cho Main) trừ khi người dùng chỉ định tên model cụ thể. Nếu người dùng đổi model giữa chừng khi swarm đã mở, gọi `swarm{action:"model", name:"all"}` (khi các worker đang `waiting`/`stopped`) để đồng bộ toàn bộ worker sang model mới trước khi giao Đợt tiếp theo.
 2. **Mở tuần tự từng Đợt (1 -> 5, trần cứng `≤ 3` worker đồng thời):**
    - Main `swarm{action:"add"}` trực tiếp **`1–2` Task/Part worker (tối đa `3`)** của Đợt hiện tại (không qua `wave-<w>-orch`); **tái sử dụng worker đang `waiting`** qua các Đợt tuần tự:
      - Đợt tuần tự (Đợt 1, 3, 5): `workspace:"inherit"` trên `<integration_branch>`.
      - Đợt song song (Đợt 2A/2B, Đợt 4): `workspace:"share"` theo Write Boundary MECE.
-     - Brief yêu cầu mỗi Task/Part chạy theo **Chế độ Tự động của `/local-problem-workflow` + `/local-plan-orchestrator`**, bám 4 Trụ cột (Đợt 5 đủ 5 Trụ cột) + 12 Luật, tự chạy **Tầng 2 Deterministic Gate** (test module + caller/contract, typecheck/lint/schema sync), commit đích danh file trong Write Boundary và báo `@coordinator [done]` (≤ 25 dòng).
+     - **Checklist bắt buộc trong Brief của mỗi Task/Part Worker:**
+       1. Đọc `.agents/skills/local-plan-orchestrator/SKILL.md` (Chế độ Tự động) và **lập trước artifact `implementation_plan.md` (`UserFacing: true`, `RequestFeedback: false`)** trong thư mục artifact của worker — bắt buộc chạy `rg` thật để khóa **Tầng 1 Impact, Contract & Parity Matrix** trước khi sửa dòng code đầu tiên.
+       2. Thực thi bám sát 4 Trụ cột (Đợt 5 đủ 5 Trụ cột) + 12 Luật trong đúng Write Boundary được cấp.
+       3. Tự chạy sạch **Tầng 2 Deterministic Gate** (test module + caller/contract, typecheck/lint/schema sync), commit đích danh file trong Write Boundary và báo `@coordinator [done]` (≤ 25 dòng, kèm link tới `implementation_plan.md` của worker).
    - **Không double-review:** Thay vì vừa mở `wave-<w>-verifier` vừa chạy Blind Audit, mỗi Đợt Tier M/L dùng thẳng **Blind Audit qua `run_workflow`** (`ScriptPath="<abs-repo>/.agents/skills/local-plan-orchestrator/workflows/audit_diff_workflow.py"`, `mode: "wave"`, truyền **`1–3` vai động `roles`** sát rủi ro của Đợt, model `"inherit"`, read-only không chạy test/build). Với Đợt nhỏ Tier S, chỉ cần `1` vai review gộp.
    - *(Tùy chọn Mega-Wave:)* Chỉ khi 1 Đợt/Part đơn lẻ quá lớn (`≥ 5–6` task con độc lập rõ theo module) mới tách riêng qua `invoke_subagent(TypeName="teamwork", Prompt="[skip-interview] ...")`.
 3. **Ngủ chờ & xử lý `BLOCK`:** Main ngủ bằng `swarm_wait` (không polling). Nếu Blind Audit trả `BLOCK`, giao thẳng findings cho `@<task-worker>` sửa gốc + regression test rồi **re-audit delta-only** (`base_ref: "<pre_fix_commit>"`) tối đa 2 vòng; quá 2 vòng vẫn fail -> dừng theo Mục 4.3.
@@ -123,6 +135,7 @@ Chỉ dừng lượt và hỏi người dùng (báo gọn 3 ý: *Nguyên nhân �
 1. **Lỗi nghiêm trọng (Critical / Unrecoverable):** Đợt/Task fail > 2 vòng sửa hoặc đụng vấn đề kiến trúc tầng nền; lỗi hạ tầng/môi trường/thiếu secret/hỏng DB/git conflict không an toàn; hết quota không có model thay thế.
 2. **Confirmation Gates:**
    - Yêu cầu đầu vào còn mơ hồ lớn ở Bước 0.
+   - **Plan & Model-Switch Gate sau Bước 4.1:** Dừng chờ người dùng duyệt `system_audit_refactor_playbook.md` (`RequestFeedback: true`) và chọn Model thực thi trước khi mở `/swarm` Đợt 1.
    - Hành động phá hủy / khó đảo ngược (xóa dữ liệu/bảng DB thực, migration có nguy cơ mất dữ liệu, breaking contract ngoài phạm vi).
    - Thêm thư viện ngoài vượt ngưỡng Auto-Adopt (lớn/đổi kiến trúc, license copyleft `GPL`/`AGPL`/`SSPL`, trả phí/API key).
    - **Release Gate sau Đợt 5:** `merge main`, `git push origin main`, redeploy production Docker (trừ khi người dùng đã ủy quyền chạy thẳng tới release ngay từ đầu phiên).

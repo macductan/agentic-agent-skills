@@ -8517,7 +8517,7 @@
   },
   "local-system-audit-refactor": {
     "name": "local-system-audit-refactor",
-    "description": "[Local] Khảo sát toàn bộ codebase để chia MECE thành các phần theo lộ trình 5 Đợt Bottom-Up, rồi tự động điều phối thực thi trọn gói trong 1 conversation bằng /swarm 1 tầng (Main Conversation làm Orchestrator duy nhất trực tiếp điều phối các Task/Part Worker & Independent Verifier theo từng Đợt), hướng tới hệ thống gọn nhẹ, sạch bug, bảo mật cao, áp dụng Design Patterns thực dụng, chuyển hóa luồng AI lặp lại thành /run-workflow, đánh giá thư viện ngoài theo 7 tiêu chí và AI đọc code dễ hiểu flow.",
+    "description": "[Local] Khảo sát toàn bộ codebase để chia MECE thành các phần theo lộ trình 5 Đợt Bottom-Up, xuất Playbook kế hoạch SSOT và dừng tại cổng duyệt Plan / đổi Model trước khi sửa code, sau đó tự động điều phối thực thi trọn gói Đợt 1..5 trong 1 conversation bằng /swarm 1 tầng (Main Conversation làm Orchestrator duy nhất trực tiếp điều phối các Task/Part Worker & Independent Verifier theo từng Đợt), hướng tới hệ thống gọn nhẹ, sạch bug, bảo mật cao, áp dụng Design Patterns thực dụng, chuyển hóa luồng AI lặp lại thành /run-workflow, đánh giá thư viện ngoài theo 7 tiêu chí và AI đọc code dễ hiểu flow.",
     "path": "skills/custom/local-system-audit-refactor"
   },
   "local-video-multilang-dub-sync": {
