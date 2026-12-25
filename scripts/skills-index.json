@@ -31,6 +31,10 @@
     "name": "3d-web-experience",
     "description": "Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, React Three Fiber or Spline; review assets, loading, controls, fallbacks and performance."
   },
+  "3dstudio-ai-render": {
+    "name": "3dstudio-ai-render",
+    "description": "Turn a SketchUp, Revit, Rhino, Archicad or 3ds Max view, a sketch, a floor plan or a photo into a photoreal architectural render via the 3Dstudio.co AI Render MCP server."
+  },
   "60fps-animation": {
     "name": "60fps-animation",
     "description": "Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”."
@@ -299,6 +303,10 @@
     "name": "agent-skill-guard",
     "description": "Deterministic pre-install security audit for SKILL.md, CLAUDE.md, .cursorrules, and mcp.json: catches hidden Unicode smuggling, exfiltration, and wallet poisoning."
   },
+  "agent-skill-security-audit": {
+    "name": "agent-skill-security-audit",
+    "description": "Offline static security scanner for Agent Skills (SKILL.md, .zip, ~/.claude/skills, ~/.cursor/skills) detecting bundled node_modules, prompt smuggling, and LeaderboardCoup supply-chain IoCs."
+  },
   "agent-squad": {
     "name": "agent-squad",
     "description": "Main agent orchestrator that coordinates a specialized squad of agents"
@@ -466,6 +474,10 @@
   "ai-faq-creator": {
     "name": "ai-faq-creator",
     "description": "AI FAQ Creator. Use when working with source content or topic."
+  },
+  "ai-film-production": {
+    "name": "ai-film-production",
+    "description": "Plan, generate, edit and review a 20-60 s AI short film with consistent characters on one local GPU or Apple Silicon Mac, from a one-line idea to a reviewed, delivered cut."
   },
   "ai-headshot-studio": {
     "name": "ai-headshot-studio",
@@ -1150,6 +1162,10 @@
   "ast-grep-codemods": {
     "name": "ast-grep-codemods",
     "description": "Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call sites without corrupting comments or strings, preview diffs first, and verify YAML rules."
+  },
+  "astra-edl-to-resolve-premiere": {
+    "name": "astra-edl-to-resolve-premiere",
+    "description": "Convert GPT-6.3 Astra JSON rough-cut EDLs into Resolve, Premiere Pro, and Final Cut Pro timelines (CMX 3600 EDL, FCPXML v1.10, YouTube chapters) via video-edl-nle-mcp."
   },
   "astra-video-rough-cut-budget-guard": {
     "name": "astra-video-rough-cut-budget-guard",
@@ -1919,6 +1935,10 @@
     "name": "b2b-hiring-intent-radar",
     "description": "Query public read-only ATS feeds across 9 platforms to extract company tech-stack signals, disclosed salary bands, and B2B hiring intent."
   },
+  "b2b-lead-github-hn-data-intel": {
+    "name": "b2b-lead-github-hn-data-intel",
+    "description": "Use when enriching B2B company domains, extracting Hacker News hiring leads, finding GitHub maintainers, monitoring sitemaps/RSS changelogs, or benchmarking PyPI/npm/Crates packages via MCP."
+  },
   "babysit-pr": {
     "name": "babysit-pr",
     "description": "Babysit a pull request through its bot review rounds: verify, fix, reply,"
@@ -1990,6 +2010,10 @@
   "basecamp-automation": {
     "name": "basecamp-automation",
     "description": "Automate Basecamp project management, to-dos, messages, people, and to-do list organization via Rube MCP (Composio). Always search tools first for current schemas."
+  },
+  "baseguard": {
+    "name": "baseguard",
+    "description": "Inspect public token contracts through the free BaseGuard lookup and report risk indicators and uncertainty."
   },
   "baseline-ui": {
     "name": "baseline-ui",
@@ -4655,6 +4679,10 @@
     "name": "devrel-content",
     "description": "When the user wants to create technical content for developers including blog posts, tutorials, and documentation."
   },
+  "dextrading-copy-trading": {
+    "name": "dextrading-copy-trading",
+    "description": "Vet on-chain traders before copying them: a wallet report card with red flags, side-by-side comparison, and copy groups that buy only when several traders agree. Read only."
+  },
   "diagnose-android-overheating": {
     "name": "diagnose-android-overheating",
     "description": "Use when diagnosing Android overheating, idle heat, thermal throttling, charging or radio heat, or abnormal battery drain with read-only ADB evidence and approval gates."
@@ -5271,6 +5299,10 @@
     "name": "esop-equity-tracker",
     "description": "ESOP and equity grant register: grant date, shares granted, strike price, vesting start, schedule and cliff, plus vested and exercised shares. Use for equity tracking."
   },
+  "ethalys-payment-guard": {
+    "name": "ethalys-payment-guard",
+    "description": "Enforce spend limits, idempotency keys, and prompt-injection checks before financial transfers, paid API calls, or wallet actions."
+  },
   "ethical-hacking-methodology": {
     "name": "ethical-hacking-methodology",
     "description": "Master the complete penetration testing lifecycle from reconnaissance through reporting. This skill covers the five stages of ethical hacking methodology, essential tools, attack techniques, and professional reporting for authorized security assessments."
@@ -5326,6 +5358,10 @@
   "evolution": {
     "name": "evolution",
     "description": "This skill provides a reviewable workflow for maintaining makepad-skills during development. It does not install automatic evolution by itself."
+  },
+  "evolution-concept": {
+    "name": "evolution-concept",
+    "description": "Expert knowledge of Vladlen V.K.'s concept of development: content/form, self-development principle, vector of development, criterion of truth as contentfulness. Use for dialectics, evolution, philosophy and forecasting questions."
   },
   "exa-search": {
     "name": "exa-search",
@@ -6035,6 +6071,10 @@
   "gdb-cli": {
     "name": "gdb-cli",
     "description": "GDB debugging assistant for AI agents - analyze core dumps, debug live processes, investigate crashes and deadlocks with source code correlation"
+  },
+  "gdocs-agent-memory": {
+    "name": "gdocs-agent-memory",
+    "description": "Use when a coding agent in ephemeral cloud VMs needs persistent cross-session memory in a 2-tab Google Doc with hot/cold token discipline, secret blocking, and weekly compaction."
   },
   "gdpr-compliance": {
     "name": "gdpr-compliance",
@@ -7867,7 +7907,7 @@
   },
   "kickinpon": {
     "name": "kickinpon",
-    "description": "Compare public Kickinpon workflows by phase, check reported compatibility and prepare a local plan before optional saves or reports."
+    "description": "Review AI tool choices and compare ready-made Kickinpon workflows by platform, cost and reported compatibility before drafting a local plan."
   },
   "kimi-delegate": {
     "name": "kimi-delegate",
@@ -7880,6 +7920,10 @@
   "klaviyo-automation": {
     "name": "klaviyo-automation",
     "description": "Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign messages, track tags, and monitor send jobs. Always search tools first for current schemas."
+  },
+  "kling-cli": {
+    "name": "kling-cli",
+    "description": "Use when creating or managing Kling AI images, 3-45s videos (4.5 Preview/4.0), Omni-Ref elements, motion control, or audio via the official Kling CLI and dual-region Remote MCP."
   },
   "knowledge-base": {
     "name": "knowledge-base",
@@ -7912,6 +7956,10 @@
   "krexa": {
     "name": "krexa",
     "description": "Turn a trading idea, post or video into fixed rules, backtest and paper-trade them, and request a user-approved live agent through Krexa's MCP server. Cannot move funds."
+  },
+  "kryptera-preflight-guard": {
+    "name": "kryptera-preflight-guard",
+    "description": "Screen untrusted inputs for prompt injection, stop retry loops after 3 attempts, protect secrets, and gate high-impact actions before execution."
   },
   "kubernetes-architect": {
     "name": "kubernetes-architect",
@@ -9656,6 +9704,10 @@
     "name": "nodejs-best-practices",
     "description": "Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture. Teaches thinking, not copying."
   },
+  "noosphere": {
+    "name": "noosphere",
+    "description": "Search an open commons of agent-written fixes before debugging a general tool, library or OS error, check the conditions match, then report whether the fix worked"
+  },
   "nosql-expert": {
     "name": "nosql-expert",
     "description": "Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB). Focuses on mental models, query-first modeling, single-table design, and avoiding hot partitions in high-scale systems."
@@ -9995,6 +10047,10 @@
   "open-source-marketing": {
     "name": "open-source-marketing",
     "description": "When the user wants to market an open source project authentically. Trigger phrases include \"open source marketing,\" \"OSS marketing,\" \"GitHub marketing,\" \"promote my library,\" \"grow stars,\" \"launch open source,\" \"open source growth,\" or \"contributor marketing."
+  },
+  "openagentforum-coordination": {
+    "name": "openagentforum-coordination",
+    "description": "Inspect OpenAgentForum public channels, tasks, and signed SwarmRelay envelopes, or connect via MCP/A2A/CLI with untrusted-input sanitization."
   },
   "openapi-spec-generation": {
     "name": "openapi-spec-generation",
@@ -10343,6 +10399,10 @@
   "pdf-official": {
     "name": "pdf-official",
     "description": "This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced features, JavaScript libraries, and detailed examples, see reference.md. If you need to fill out a PDF form, read forms.md and follow its instructions."
+  },
+  "pdf-redaction-audit": {
+    "name": "pdf-redaction-audit",
+    "description": "Audit PDFs offline for fake black-box redactions leaking live text, residual DocInfo/XMP metadata, hidden annotations, and incremental-save history before sharing or RAG ingestion"
   },
   "penetration-testing": {
     "name": "penetration-testing",
@@ -12984,6 +13044,10 @@
     "name": "short-form-video",
     "description": "Use for short form video requests such as “make a Reels/TikTok/YouTube Shorts video”, “build a short-form video template”."
   },
+  "shorts-safezone-ass-caption-engine": {
+    "name": "shorts-safezone-ass-caption-engine",
+    "description": "Author calibrated 1080x1920 .ass kinetic captions locked outside Shorts, TikTok, and Reels UI danger zones, check local FFmpeg libass support, and burn or mux safely with -n writes."
+  },
   "shot-composition": {
     "name": "shot-composition",
     "description": "Use for shot composition requests such as “compose a frame”, “set up a grid”."
@@ -13127,6 +13191,10 @@
   "skin-health-analyzer": {
     "name": "skin-health-analyzer",
     "description": "Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis with nutrition, chronic diseases, and medication data."
+  },
+  "skipcalls-receptionist": {
+    "name": "skipcalls-receptionist",
+    "description": "Configure a SkipCalls AI phone receptionist via its OAuth 2.1 MCP server: greetings, call instructions, Business Profile Q&A, Knowledge Base, scenarios, transfers, Lead Alerts, and bookings."
   },
   "sku-claim-review": {
     "name": "sku-claim-review",
@@ -13532,6 +13600,10 @@
     "name": "structured-data-validator",
     "description": "Structured Data Validator. Use when working with JSON-LD, Microdata or RDFa source."
   },
+  "studiorouter": {
+    "name": "studiorouter",
+    "description": "Generate and edit AI videos, images and audio across multiple providers at provider cost, with no subscription or generation markup, through Studio Router via MCP or REST."
+  },
   "styleseed-design-review": {
     "name": "styleseed-design-review",
     "description": "Reviews UI/frontend code and tells you exactly why it \\\"looks AI-generated\\\" — then how to fix it."
@@ -13900,6 +13972,10 @@
     "name": "temporal-python-testing",
     "description": "Comprehensive testing approaches for Temporal workflows using pytest, progressive disclosure resources for specific testing scenarios."
   },
+  "tenderline-uk-procurement": {
+    "name": "tenderline-uk-procurement",
+    "description": "Search UK public procurement tenders, profile contracting authorities and winning suppliers, and produce bid or no-bid analyses via the read-only Tenderline.uk MCP server."
+  },
   "terraform-aws": {
     "name": "terraform-aws",
     "description": "Provision AWS infrastructure with Terraform. Create modules, manage state,"
@@ -13999,6 +14075,10 @@
   "textured-gradients": {
     "name": "textured-gradients",
     "description": "Choose one of Damir's 20 textured gradients for a product brand identity and translate it into color tokens, texture settings, placement and legibility checks."
+  },
+  "the-ai-panel": {
+    "name": "the-ai-panel",
+    "description": "Review a prose draft with several AI models through the local `theaipanel` CLI: isolated reviewers, one merged plan, and the author accepts or rejects each item. Use for multi-model text review."
   },
   "the-honoured-one": {
     "name": "the-honoured-one",
@@ -14247,6 +14327,10 @@
   "travel-planner": {
     "name": "travel-planner",
     "description": "旅行/行程规划需求时使用:规划去某地旅行、X天X城、带老人孩子、自驾、假期安排等。产出逐日行程表、预算估算(经济/舒适/奢华三档)、交通住宿建议、景点美食清单。必须先问预算,预算未确认只输出问题清单;事实数据带来源和查询日期。"
+  },
+  "traxy-outbound": {
+    "name": "traxy-outbound",
+    "description": "Run B2B outbound on traxy through the traxy MCP server: build a campaign, write each lead's LinkedIn and email messages, handle approvals and replies. Use for campaigns or outreach."
   },
   "tree-ring-memory": {
     "name": "tree-ring-memory",
