@@ -2991,6 +2991,10 @@
     "name": "bumblebee",
     "description": "Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised packages, extensions, and MCP host configs."
   },
+  "bump-tools-mcp": {
+    "name": "bump-tools-mcp",
+    "description": "Run 36 deterministic audio mastering, LUFS metering, Track Report, stem prep, royalty CSV audit, DJ/guitar rig & MIDI tools via Bump.fm's remote MCP server."
+  },
   "bun-development": {
     "name": "bun-development",
     "description": "Fast, modern JavaScript/TypeScript development with the Bun runtime, inspired by [oven-sh/bun](https://github.com/oven-sh/bun)."
@@ -3335,6 +3339,10 @@
     "name": "claude-motion-mcp",
     "description": "Plan 60fps code-rendered motion graphics storyboards and HTML/CSS/JS snippets via the zero-auth NENE Video Remote MCP server before exporting 4K/1080p MP4 or VP9 Alpha WebM."
   },
+  "claude-ready": {
+    "name": "claude-ready",
+    "description": "Audit a repo and scaffold lean CLAUDE.md, scoped rules, and Claude Code settings after approval. Use when setting up Claude Code in a new or neglected repo."
+  },
   "claude-scientific-skills": {
     "name": "claude-scientific-skills",
     "description": "Scientific research and analysis skills"
@@ -3474,6 +3482,10 @@
   "cmux": {
     "name": "cmux",
     "description": "Control cmux workspaces, panes, surfaces, and agent sessions safely from macOS terminal workflows."
+  },
+  "cn-shorts-studio": {
+    "name": "cn-shorts-studio",
+    "description": "Render 9:16 Chinese editorial tech shorts with jieba-wasm 2-line captions, Viterbi DP sync, pinyin-pro polyphone guards, -14 LUFS ducked mixing, and Douyin safe-zone QA."
   },
   "co-marketing": {
     "name": "co-marketing",
@@ -5435,6 +5447,10 @@
     "name": "exploded-view",
     "description": "Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven by a slider or scroll, x-ray shells, a section cut through the casing."
   },
+  "explorable-labs": {
+    "name": "explorable-labs",
+    "description": "Find and link to interactive primary-source labs across 33 disciplines (AI papers, SEC 10-K filings, patents, systems, cryptography, physics, circuits, statistics, and more) in EN/ZH/JA/KO via the read-only Explorable Press MCP server or curl."
+  },
   "expo-animation": {
     "name": "expo-animation",
     "description": "Implement animation and gesture-driven transitions in Expo and React Native, then check motion on a physical device."
@@ -6398,7 +6414,7 @@
   },
   "git-sync-push": {
     "name": "git-sync-push",
-    "description": "Interactive Git review, commit, and push workflow with explicit human confirmation, secret screening, and notebook diff filtering. Only invoke when the user explicitly requests /git-sync-push."
+    "description": "Interactive Git review, commit, and push workflow with explicit human confirmation, optional fast/auto modes, secret screening, and notebook diff filtering. Only invoke when the user explicitly requests /git-sync-push."
   },
   "git-tree-path-portability-audit": {
     "name": "git-tree-path-portability-audit",
@@ -6480,6 +6496,10 @@
   "global-chat-agent-discovery": {
     "name": "global-chat-agent-discovery",
     "description": "Discover and compare MCP servers and AI agents using Global Chat's cross-protocol directory and MCP server."
+  },
+  "global-hiring-eor-cost-audit": {
+    "name": "global-hiring-eor-cost-audit",
+    "description": "Estimate 2027 employer payroll taxes, contractor misclassification exposure, January EOR invoice changes, and EOR-vs-subsidiary break-even across 139 countries using primary-source CC BY 4.0 datasets and read-only MCP tools."
   },
   "gltf-accessor-buffer-span-audit": {
     "name": "gltf-accessor-buffer-span-audit",
@@ -6693,6 +6713,10 @@
     "name": "gpu-kubernetes-operations",
     "description": "Operate GPU-backed Kubernetes clusters for AI inference and training"
   },
+  "gpu-rental-budget": {
+    "name": "gpu-rental-budget",
+    "description": "Compare GPU rental quotes by total job cost before provisioning. Check whole-node rounding, time minimums, placement and whether an independent fallback fits a USD cap."
+  },
   "gpu-server-management": {
     "name": "gpu-server-management",
     "description": "Set up and manage NVIDIA GPU servers for AI workloads"
@@ -6768,6 +6792,10 @@
   "gsap-web": {
     "name": "gsap-web",
     "description": "Use for gsap web requests such as “build a scroll animation”, “add ScrollTrigger”."
+  },
+  "gsc-pap": {
+    "name": "gsc-pap",
+    "description": "Answer search questions from the user's own Search Console, GA4, Bing Webmaster and PageSpeed data through the hosted GSC PAP MCP server."
   },
   "guardrail-hooks": {
     "name": "guardrail-hooks",
@@ -7951,7 +7979,7 @@
   },
   "kickinpon": {
     "name": "kickinpon",
-    "description": "Review AI tool choices and compare ready-made Kickinpon workflows by platform, cost and reported compatibility before drafting a local plan."
+    "description": "Compare Kickinpon workflows for platform compatibility, credential requirements and costs, then draft a local plan with alternatives and installation steps."
   },
   "kimi-delegate": {
     "name": "kimi-delegate",
@@ -10056,6 +10084,10 @@
     "name": "omentir-linkedin-outreach",
     "description": "Run LinkedIn prospecting and outreach through the Omentir MCP server: find people, score fit, draft messages, and check campaigns. Never signs into LinkedIn."
   },
+  "omnipdf": {
+    "name": "omnipdf",
+    "description": "Typeset Markdown as a polished PDF with themes and publication checks. Merge PDFs with bookmarks, make scans searchable, extract tables, compress files and verify the result locally."
+  },
   "omp-delegate": {
     "name": "omp-delegate",
     "description": "Delegate coding tasks to Oh My Pi (`omp`) only when the user explicitly"
@@ -10879,6 +10911,10 @@
   "pptx-official": {
     "name": "pptx-official",
     "description": "A user may ask you to create, edit, or analyze the contents of a .pptx file. A .pptx file is essentially a ZIP archive containing XML files and other resources that you can read or edit. You have different tools and workflows available for different tasks."
+  },
+  "pqc-radar": {
+    "name": "pqc-radar",
+    "description": "Audit live Post-Quantum TLS 1.3 (5 NIST ML-KEM & CNSA 2.0 groups via RFC 8446 HRR), SSH :22 KEXINIT, cert expiry, and CI gates via CLI, Docker MCP, or zero-key Remote MCP."
   },
   "pr-merge-champion": {
     "name": "pr-merge-champion",
@@ -12260,6 +12296,10 @@
     "name": "runbook-creation",
     "description": "Create operational runbooks and standard operating procedures. Document"
   },
+  "runthere": {
+    "name": "runthere",
+    "description": "Run heavy builds, test suites, training or data jobs on another machine the user owns with the runthere CLI, and bring the results back."
+  },
   "runware-media": {
     "name": "runware-media",
     "description": "Generate images, videos, audio and 3D through the Runware API: read the model's public schema and price, estimate the price, get approval, submit once as an async task, poll and download."
@@ -13435,6 +13475,10 @@
   "spark-optimization": {
     "name": "spark-optimization",
     "description": "Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugging slow jobs, or scaling data processing pipelines."
+  },
+  "sparkray": {
+    "name": "sparkray",
+    "description": "Call the SparkRay API safely: read live model schemas, fetch free USD quotes, require explicit approval, and run guarded image, video, audio, or chat tasks."
   },
   "spec-driven-development": {
     "name": "spec-driven-development",
