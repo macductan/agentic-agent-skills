@@ -11,6 +11,10 @@
     "name": "10-andruia-skill-smith",
     "description": "Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR."
   },
+  "100-looks": {
+    "name": "100-looks",
+    "description": "Give an app or web page one of 100 finished looks, each a DESIGN.md drawn from an everyday object. Use when the user asks for a style, theme or DESIGN.md, or says a UI looks generic."
+  },
   "20-andruia-niche-intelligence": {
     "name": "20-andruia-niche-intelligence",
     "description": "Usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos, distinguiendo fuentes verificadas de hipótesis."
@@ -431,6 +435,10 @@
     "name": "ai-blog-intro-writer",
     "description": "AI Blog Intro Writer. Use when working with topic and article angle, or article draft."
   },
+  "ai-chat-export-to-obsidian": {
+    "name": "ai-chat-export-to-obsidian",
+    "description": "Convert official ChatGPT and Claude JSON exports into clean Obsidian Markdown notes with YAML frontmatter and an INDEX.md, offline using Python stdlib."
+  },
   "ai-cli-doctor": {
     "name": "ai-cli-doctor",
     "description": "Audit local Claude Code, OpenAI Codex, and Gemini CLI .jsonl logs and configs offline for mid-thread prompt-cache drops, tool-output bloat, USD API waste, and static per-turn context tax."
@@ -839,6 +847,10 @@
     "name": "antigravity-skill-orchestrator",
     "description": "A meta-skill that understands task requirements, dynamically selects appropriate skills, tracks successful skill combinations using agent-memory-mcp, and prevents skill overuse for simple tasks."
   },
+  "antigravity-transcript-audit": {
+    "name": "antigravity-transcript-audit",
+    "description": "Audit local Google Antigravity transcript.jsonl session logs for token usage, batched tool round-trips, conservative USD savings, before/after A/B comparisons, and context bloat diagnostics."
+  },
   "antigravity-workflows": {
     "name": "antigravity-workflows",
     "description": "Use when asked to ship a SaaS MVP, audit application security, build an AI agent, run browser QA, or design a domain model with multiple skills and verified checkpoints."
@@ -1119,6 +1131,10 @@
     "name": "article-illustrations",
     "description": "Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and absurd but clear visual metaphors."
   },
+  "artifact-renderer": {
+    "name": "artifact-renderer",
+    "description": "Build a shareable dashboard or static HTML report artifact from a declarative JSON spec, validated at build time into one self-contained file."
+  },
   "artifact-yylo": {
     "name": "artifact-yylo",
     "description": "Capture and retrieve durable YYLO Ledger artifact Records with intentional"
@@ -1222,6 +1238,10 @@
   "atlas-ledger": {
     "name": "atlas-ledger",
     "description": "Companion to atlas-contract. Auto-invoked by its Final Audit on caught drift; also use after Post Reviews or user requests to record a mistake. Distills drift into WHEN/DON'T/INSTEAD clauses, writes to Atlas.md after confirmation."
+  },
+  "ats-job-hunter": {
+    "name": "ats-job-hunter",
+    "description": "Run a conversational 4-stage job search across 46 public employer ATS feeds with direct apply links; use the pinned upstream CLI for live scraping."
   },
   "attack-chain": {
     "name": "attack-chain",
@@ -1334,6 +1354,10 @@
   "awesome-tools": {
     "name": "awesome-tools",
     "description": "Submit a software tool to Awesome Tools using the JSON API or browser WebMCP tools, and complete the free backlink path or review the paid listing options."
+  },
+  "awesome-video": {
+    "name": "awesome-video",
+    "description": "Make a finished video (MP4) from code on the user's machine: launch films, explainers, demos, shorts, animated charts, or cuts of real footage."
   },
   "aws-agentic-ai": {
     "name": "aws-agentic-ai",
@@ -3111,6 +3135,10 @@
     "name": "capturekit-mcp",
     "description": "Take page screenshots or PDFs, extract page content, metadata and links, or get a page summary through CaptureKit's MCP server. Use when the user chooses CaptureKit."
   },
+  "carbium-solana-api": {
+    "name": "carbium-solana-api",
+    "description": "Use Carbium's Solana mainnet API: JSON-RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and swap quotes that return unsigned transactions. Use when an app reads Solana data or needs a quote."
+  },
   "carbonmark-carbon-retirement": {
     "name": "carbonmark-carbon-retirement",
     "description": "Price and retire verified carbon credits on Base through Carbonmark's x402 API. Use when a user asks to offset emissions or buy and retire carbon credits."
@@ -3122,6 +3150,10 @@
   "career-ops": {
     "name": "career-ops",
     "description": "Open-source AI job search agent for AI coding CLIs: evaluate offers,"
+  },
+  "cargurus-used-car-listings": {
+    "name": "cargurus-used-car-listings",
+    "description": "Collect CarGurus used-car listings in the US, Canada and UK by make, model and location, with price, mileage, deal rating and VIN. Use for used-car price research."
   },
   "carrier-relationship-management": {
     "name": "carrier-relationship-management",
@@ -3311,6 +3343,10 @@
     "name": "claude-api",
     "description": "Build apps with the Claude API or Anthropic SDK. TRIGGER when: code imports `anthropic`/`@anthropic-ai/sdk`/`claude_agent_sdk`, or user asks to use Claude API, Anthropic SDKs, or Agent SDK. DO NOT TRIGGER when: code imports `openai`/other AI SDK, general programming, or ML/data-science tasks."
   },
+  "claude-code-breaking-changes": {
+    "name": "claude-code-breaking-changes",
+    "description": "Review a community index of Claude Code breaking changes, removals, and changed defaults between your installed version and latest release before upgrading."
+  },
   "claude-code-expert": {
     "name": "claude-code-expert",
     "description": "Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, MCPs, configuracoes avancadas, workflows, CLAUDE.md, memoria, sub-agentes, permissoes e integracao com ecossistemas."
@@ -3382,6 +3418,10 @@
   "clerk-production": {
     "name": "clerk-production",
     "description": "Setting up or changing Clerk sign-in, organizations, roles or billing on Next.js, or sign-in that does nothing or lands wrong: Clerk in production."
+  },
+  "cli-for-agents": {
+    "name": "cli-for-agents",
+    "description": "Select and invoke structured (--json), non-interactive, output-bounded CLI tools across eight software engineering workflows instead of scraping TTY text."
   },
   "clickup-automation": {
     "name": "clickup-automation",
@@ -3926,6 +3966,10 @@
   "context7-auto-research": {
     "name": "context7-auto-research",
     "description": "Resolve a library in Context7 and retrieve documentation for the version used by the project."
+  },
+  "contextdev-release-search": {
+    "name": "contextdev-release-search",
+    "description": "Use when the user chooses Context.dev to check a software release against dated announcements on approved project sites in a specific language."
   },
   "contract-document-renewal": {
     "name": "contract-document-renewal",
@@ -5351,6 +5395,10 @@
     "name": "ethical-hacking-methodology",
     "description": "Master the complete penetration testing lifecycle from reconnaissance through reporting. This skill covers the five stages of ethical hacking methodology, essential tools, attack techniques, and professional reporting for authorized security assessments."
   },
+  "etsy-review-research": {
+    "name": "etsy-review-research",
+    "description": "Collect customer review text for Etsy listings or shops, with star rating, date and seller replies. Use for product feedback or competitor review analysis."
+  },
   "etsy-search-listings": {
     "name": "etsy-search-listings",
     "description": "Fetch live Etsy search listing rows for a keyword, market phrase, or category via Apify Actor publicrecords/etsy-search-scraper (MCP). Needs an Apify token; Actor run is billed."
@@ -5795,6 +5843,10 @@
     "name": "flash-compare",
     "description": "Compare products before buying: check OEM specs against owner reports, load tests and verified reviews, then keep at most two and reject the rest with one-line causes."
   },
+  "flatkey-media": {
+    "name": "flatkey-media",
+    "description": "Plan, price, generate and check images, animated GIFs and short AI videos with the Flatkey CLI. Use when the user wants the cost and a free preview before paying."
+  },
   "flatpak-exported-desktop-artifact-audit": {
     "name": "flatpak-exported-desktop-artifact-audit",
     "description": "Compare staged Flatpak desktop and MetaInfo basenames with the selected application ID and export conventions."
@@ -6179,6 +6231,10 @@
   "gemlatch-delegate": {
     "name": "gemlatch-delegate",
     "description": "Delegate read-only repo recon, code review, or second opinions to Gemini Web via GemLatch to preserve scarce host quota."
+  },
+  "general-review-kernel": {
+    "name": "general-review-kernel",
+    "description": "Reconcile calculations, citations and conflicting claims across documents with source locations, evidence checks and a revision-aware review ledger."
   },
   "generate-nanobanana": {
     "name": "generate-nanobanana",
@@ -6829,6 +6885,10 @@
     "name": "harvey-specter",
     "description": "Prepare negotiations, difficult conversations, and leadership replies with evidence, clear boundaries, relationship-aware tone, and Harvey Specter-inspired composure."
   },
+  "haryai-mcp": {
+    "name": "haryai-mcp",
+    "description": "Make images and videos through the hosted HaryAI MCP server: quote for free, get approval of the maximum cost, submit each paid job once, then check and save the file."
+  },
   "hasdata": {
     "name": "hasdata",
     "description": "Use HasData APIs for web scraping and structured web data extraction."
@@ -7000,6 +7060,10 @@
   "hosted-agents-v2-py": {
     "name": "hosted-agents-v2-py",
     "description": "Build hosted agents using Azure AI Projects SDK with HostedAgentDefinition. Use when creating container-based agents in Azure AI Foundry."
+  },
+  "hotapi": {
+    "name": "hotapi",
+    "description": "Plan and test HotAPI media integrations with cost quotes, task IDs, bounded polling, idempotent retries and webhook validation."
   },
   "hr-pro": {
     "name": "hr-pro",
@@ -7637,6 +7701,10 @@
     "name": "instagram-reels-45-loop-packaging",
     "description": "Package a vertical clip for Instagram Reels locally with FFmpeg: cap at 15s, apply 0.25s start/end micro-fades, normalize to -14 LUFS, strip metadata, and export a 4:5 cover check PNG."
   },
+  "instagram-reels-by-audio": {
+    "name": "instagram-reels-by-audio",
+    "description": "Find Instagram Reels that use a given sound, song or audio page, with plays, likes, comments and creator. Use when the user asks which Reels use an Instagram audio."
+  },
   "instructree": {
     "name": "instructree",
     "description": "Map, explain, and lint repository-scoped coding-agent instructions before changing code."
@@ -7800,6 +7868,10 @@
   "itil-expert": {
     "name": "itil-expert",
     "description": "Expert advisor for ITIL 4 and ITIL 5 (2026 digital product paradigm), specialized in AI-native governance, sustainability, and value co-creation."
+  },
+  "itwalks": {
+    "name": "itwalks",
+    "description": "Plan and evaluate itwalks gait simulations for small servo robots in MuJoCo. Compare contact, load, speed and robustness from local reports."
   },
   "jarbird-cost-guard": {
     "name": "jarbird-cost-guard",
@@ -8289,6 +8361,10 @@
     "name": "lead-signals",
     "description": "Find and qualify public buying signals through Treg, rank fitting business accounts and optionally enrich authorized business contact information."
   },
+  "leadsets-decision-makers": {
+    "name": "leadsets-decision-makers",
+    "description": "Turns one company domain into a ranked list of the people most likely to buy what you sell, using Leadsets B2B data. Use when someone asks who to talk to at a company."
+  },
   "leaflow": {
     "name": "leaflow",
     "description": "Deploy and operate workloads on Leaflow with the Leaflow CLI: containers, managed databases, cloud servers, Fleet, Kubernetes, sandboxes, and models."
@@ -8388,6 +8464,10 @@
   "lightweight-charts-react-components": {
     "name": "lightweight-charts-react-components",
     "description": "Build and debug React financial charts with realtime candles, viewport-preserving history, indicator panes, markers, and chart API refs using lightweight-charts-react-components."
+  },
+  "limecrawl-tiktok-creator-vetting": {
+    "name": "limecrawl-tiktok-creator-vetting",
+    "description": "Vet a TikTok creator before paying them: views per follower, engagement, consistency, comment quality, follower sample and audience country, as a red/amber/green scorecard with a verdict."
   },
   "linear": {
     "name": "linear",
@@ -9060,6 +9140,10 @@
     "name": "martllm-media",
     "description": "Choose MartLLM media endpoints, compare image, video, music and speech quotes, and submit approved requests with a hard price limit and bounded polling."
   },
+  "mary4beauty": {
+    "name": "mary4beauty",
+    "description": "Find current Mary4Beauty treatments, prices, first-visit details, directions and booking links. Use for questions about the beauty studio in Fellbach."
+  },
   "master-pitcher": {
     "name": "master-pitcher",
     "description": "Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ranked fixes and placement violations."
@@ -9199,6 +9283,10 @@
   "mesh-memory": {
     "name": "mesh-memory",
     "description": "Self-hosted semantic memory for AI agents via MCP. Save worklogs, decisions, and notes, then recall them across sessions by meaning, not keyword. Postgres + pgvector with auto-tagging."
+  },
+  "message-link-rendering": {
+    "name": "message-link-rendering",
+    "description": "Diagnose why a hostname stays plain text or becomes an HTTP link in a message. Compare saved Markdown or HTML samples and renderer settings offline."
   },
   "messageformat2-variable-contract-testing": {
     "name": "messageformat2-variable-contract-testing",
@@ -10128,6 +10216,10 @@
     "name": "oneroster-csv-validator",
     "description": "Validates 1EdTech / IMS Global OneRoster v1.1 and v1.2 CSV roster sets: manifest integrity, bulk vs delta strictness, foreign key references, and encoding sanitization. Trigger phrases: oneroster csv validator, validate oneroster zip, clever roster error, oneroster sourcedid."
   },
+  "online-community-research": {
+    "name": "online-community-research",
+    "description": "Find public online communities in a niche: VK groups, LinkedIn groups and Discord servers, with member counts and links. Use for audience or community research."
+  },
   "onnx-opset-compatibility-audit": {
     "name": "onnx-opset-compatibility-audit",
     "description": "Audit ONNX graph validity, IR/opset domain boundaries, CPU ONNX Runtime session creation, known-output numerical assertions, and custom-op limits offline."
@@ -10386,7 +10478,7 @@
   },
   "paper-research": {
     "name": "paper-research",
-    "description": "Zero-dependency academic literature review, novelty checking, BibTeX/RIS/PRISMA 2020 export, and mechanical draft citation auditing."
+    "description": "Zero-dependency academic literature review, novelty checking, BibTeX/RIS/CSV/PRISMA 2020 export, and mechanical draft citation auditing."
   },
   "papers-skill": {
     "name": "papers-skill",
@@ -10871,6 +10963,10 @@
   "postmortem-writing": {
     "name": "postmortem-writing",
     "description": "Comprehensive guide to writing effective, blameless postmortems that drive organizational learning and prevent incident recurrence."
+  },
+  "posttab-mcp": {
+    "name": "posttab-mcp",
+    "description": "Publish, schedule, listen, and read engagement metrics across 11 social media platforms using local browser tabs via PostTab MCP, with zero social API keys."
   },
   "power-user-cultivation": {
     "name": "power-user-cultivation",
@@ -11708,6 +11804,10 @@
     "name": "ranking-progress-tracker",
     "description": "Ranking Progress Tracker. Use when working with dated keyword positions with engine, market and device."
   },
+  "rankinpublic-submit": {
+    "name": "rankinpublic-submit",
+    "description": "Draft and verify a RankInPublic product listing, with explicit approval before public submission or any separate verification step."
+  },
   "rayden-code": {
     "name": "rayden-code",
     "description": "Generate React code with Rayden UI components using correct props, tokens, and premium layout patterns"
@@ -11951,6 +12051,10 @@
   "referral-program": {
     "name": "referral-program",
     "description": "You are an expert in viral growth and referral marketing using only referral data and tools actually available and authorized. Your goal is to help design and optimize programs that turn customers into growth engines."
+  },
+  "regional-marketplace-product-research": {
+    "name": "regional-marketplace-product-research",
+    "description": "Product listings, prices, sellers and reviews from marketplaces not in apify-ecommerce: AliExpress, Mercado Libre, Douyin Shop, Myntra, Shopee, Jumia, SHEIN, Taobao, Tmall and JD.com."
   },
   "rehabilitation-analyzer": {
     "name": "rehabilitation-analyzer",
@@ -12266,7 +12370,7 @@
   },
   "romania-supplier-due-diligence": {
     "name": "romania-supplier-due-diligence",
-    "description": "Check Romanian companies by CUI against ANAF status, balance sheets, portal.just.ro court cases and e-Factura invoices via four Apify Actors; one risk verdict per company."
+    "description": "Check Romanian companies by CUI via four Apify Actors: ANAF status, balance sheets, e-Factura invoices, court cases (partial: none found is no proof of no insolvency); one risk verdict per company."
   },
   "routerbase-model-gateway": {
     "name": "routerbase-model-gateway",
@@ -12491,6 +12595,10 @@
   "saas-authorization": {
     "name": "saas-authorization",
     "description": "Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or ''is this secure'': who may do what in a multi-tenant SaaS."
+  },
+  "saas-billing-ui-edge-cases": {
+    "name": "saas-billing-ui-edge-cases",
+    "description": "Audit and implement production SaaS checkout, dunning, proration, payment confirmation, and cancel-retention UI edge cases in React TSX or Tailwind HTML."
   },
   "saas-multi-tenant": {
     "name": "saas-multi-tenant",
@@ -13456,6 +13564,10 @@
     "name": "soroban-token-minter",
     "description": "Soroban SEP-41 token contract architecture register: admin control, supply caps, metadata standard, and transfer event emissions on Stellar."
   },
+  "soul-check": {
+    "name": "soul-check",
+    "description": "Read-only audit of an AI agent's SOUL.md, MEMORY.md and IDENTITY.md for stale facts, contradictions and injection residue, with a graded report."
+  },
   "soundtrack": {
     "name": "soundtrack",
     "description": "Use for soundtrack requests such as “add music to the animation”, “make the music in code”."
@@ -14304,6 +14416,10 @@
     "name": "tiktok-automation",
     "description": "Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user profiles/stats. Always search tools first for current schemas."
   },
+  "tiktok-shop-creator-research": {
+    "name": "tiktok-shop-creator-research",
+    "description": "Find TikTok Shop creators and affiliates by niche, with followers, engagement and the products in their public Shop showcase, units sold and ratings. US shop only."
+  },
   "tiktok-slideshows": {
     "name": "tiktok-slideshows",
     "description": "Plan TikTok and Instagram photo slideshows that bring users to an app: hooks, slide-by-slide recipes, picture briefs, captions and a read-the-numbers loop."
@@ -14888,6 +15004,10 @@
     "name": "url-to-markdown",
     "description": "Fetch a public webpage as clean Markdown for an agent: read, summarize, quote, or cite the page while preserving its source URL."
   },
+  "us-import-supplier-research": {
+    "name": "us-import-supplier-research",
+    "description": "Find US importers and their overseas suppliers from ImportYeti customs shipment records, by company, product or HS code. Use for supplier discovery and sourcing research."
+  },
   "us-property-data": {
     "name": "us-property-data",
     "description": "Use when a task needs real U.S. residential property data: valuation, listings, price or tax history, schools, or a zillow.com URL."
@@ -14939,6 +15059,10 @@
   "using-superpowers": {
     "name": "using-superpowers",
     "description": "Use when choosing relevant skills for a task and establishing a skill-selection workflow."
+  },
+  "uspto-trademark-screening": {
+    "name": "uspto-trademark-screening",
+    "description": "Screen brand, product or slogan names against live USPTO trademark records, look up marks by serial, registration or owner, and list the matching marks. US only, not legal advice."
   },
   "uv-package-manager": {
     "name": "uv-package-manager",
