@@ -37,11 +37,11 @@ Trước khi bắt đầu (hoặc khi resume phiên bị gián đoạn):
 - **Câu hỏi:** *"Bạn muốn bật những bước nào trước khi lập kế hoạch bằng `/local-plan-orchestrator`?"*
 - **Các lựa chọn:**
   1. `(Recommended) Chỉ bật /grill-me — Phỏng vấn làm rõ yêu cầu -> Tự tra codebase & lập plan (không bật /swarm, tiết kiệm quota/CPU)`
-  2. `Bật cả /grill-me và /swarm (≤ 3 subagent phân vai động) — Cho bài toán lớn, đa phân hệ`
-  3. `Chỉ bật /swarm (≤ 3 subagent phân vai động) — Điều tra song song -> Lập plan`
+  2. `Bật cả /grill-me và /swarm — Cho bài toán lớn, đa phân hệ`
+  3. `Chỉ bật /swarm — Điều tra song song -> Lập plan`
   4. `Bỏ qua cả hai — Đi thẳng vào /local-plan-orchestrator`
 
-> Lưu ý: `/swarm` chỉ nên bật cho bài toán đa phân hệ thực sự vì tiêu tốn thêm quota/CPU; luôn khóa trần cứng `≤ 3` subagent phân vai động. Dừng chờ lựa chọn trước khi chạy Bước 2/3/4.
+> Lưu ý: Khi bật `/swarm`, không giới hạn cứng số lượng agent — để `/swarm` tự do phân vai và chia mảnh theo độ lớn thực tế của bài toán. Dừng chờ lựa chọn trước khi chạy Bước 2/3/4.
 
 ---
 
@@ -70,8 +70,8 @@ Trước khi bắt đầu (hoặc khi resume phiên bị gián đoạn):
 2. Đọc hướng dẫn chuẩn của builtin skill `native_swarm_coordination` (`<appDataDir>/builtin/skills/native_swarm_coordination/SKILL.md`) hoặc `native_swarm` và đóng vai trò coordinator duy nhất.
 3. Gọi tool `swarm`:
    - Đặt tên swarm bằng `swarm{action:"title", ...}`.
-   - Chia bài toán gọn thành **`1–3` vai điều tra động sát domain** (**trần cứng `≤ 3` worker**). Để trống `model` (dùng mặc định `"inherit"`) trừ khi người dùng yêu cầu khác.
-   - **Bỏ `verifier`, `narrator`, và `monitor`** khi swarm có `≤ 2` worker (chỉ thêm `monitor` khi có đủ `3` worker chạy lâu).
+   - **Không giới hạn cứng số lượng worker:** Tự do chia bài toán thành bao nhiêu vai điều tra / phân mảnh độc lập sát domain tùy độ lớn thực tế (kèm `verifier`, và tách `channels` khi swarm lớn theo hướng dẫn chuẩn của `/swarm`). Để trống `model` (dùng mặc định `"inherit"`) trừ khi người dùng yêu cầu khác.
+   - Thêm `narrator` và `monitor` theo đúng chuẩn của `/swarm` (`native_swarm`) khi các skill tương ứng có sẵn trong danh sách skill.
    - Điều phối qua `swarm_wait` và `read_board` cho tới khi thu đủ kết quả đã kiểm chứng.
 4. **Đóng hoặc tái sử dụng swarm gọn gàng:**
    - Nếu chạy **Chế độ Tự động** (tiếp tục dùng swarm này để thực thi Bước 4 trong 1 conversation): chỉ `kill` các research worker tạm, giữ lại swarm + `narrator`/`monitor` cho Bước 4.
