@@ -1089,7 +1089,7 @@
   },
   "approved-job-receipt": {
     "name": "approved-job-receipt",
-    "description": "Use when a TypeScript app needs a human-approved Vercel AI SDK tool to start a long job and let its owner recover the result after chat closes or a submission reply is lost."
+    "description": "Use when a TypeScript app runs a long report as a human-approved Vercel AI SDK tool. Prevent duplicate job submission and let the owner recover the result after chat closes or a reply is lost."
   },
   "appstream-desktop-launchable-audit": {
     "name": "appstream-desktop-launchable-audit",
@@ -2226,6 +2226,10 @@
   "biopython": {
     "name": "biopython",
     "description": "Biopython is a comprehensive set of freely available Python tools for biological computation. It provides functionality for sequence manipulation, file I/O, database access, structural bioinformatics, phylogenetics, and many other bioinformatics tasks."
+  },
+  "birdeye-token-research": {
+    "name": "birdeye-token-research",
+    "description": "Research a token or wallet with the Birdeye Data API: price, candles, liquidity, holders, security checks and wallet PnL on Solana and EVM chains."
   },
   "bitbucket-automation": {
     "name": "bitbucket-automation",
@@ -4279,6 +4283,10 @@
     "name": "cypress-skill",
     "description": "Generates production-grade Cypress E2E and component tests in JavaScript or TypeScript. Supports local execution and TestMu AI cloud. Use when the user asks to write Cypress tests, set up Cypress, test with cy commands, or mentions \\\"Cypress\\\", \\\"cy.visit\\\", \\\"cy.get\\\", \\\"cy.intercept\\\"."
   },
+  "d365-prototype-skill": {
+    "name": "d365-prototype-skill",
+    "description": "Build high-fidelity Dynamics 365 model-driven app HTML prototypes (lists, forms, QVF, subgrids, BPF, dashboards) from an entity field table and a compact JSON config."
+  },
   "daily": {
     "name": "daily",
     "description": "Documentation and capabilities reference for Daily"
@@ -5174,6 +5182,10 @@
   "editorial-academic-slides": {
     "name": "editorial-academic-slides",
     "description": "Design editorial-style academic decks: gradient-scrim photo covers, serif/sans hierarchy, and 10 reusable layouts for papers, lab meetings, and course talks."
+  },
+  "editroom-mcp-mac-shorts-workflow": {
+    "name": "editroom-mcp-mac-shorts-workflow",
+    "description": "Drive robbietilton/Editroom (MIT native Apple Silicon macOS video editor) from Claude, Claude Code, Codex, or Antigravity via Editroom --mcp to cut 9:16 Shorts, sync beats, isolate voice, caption, and audit -14 LUFS exports locally."
   },
   "edr-bypass-re": {
     "name": "edr-bypass-re",
@@ -7591,7 +7603,7 @@
   },
   "ignav-flight-search": {
     "name": "ignav-flight-search",
-    "description": "Search live flight fares, 31-day cheapest-date calendars, IATA airports, and airline booking links via the Ignav REST API or hosted MCP server, or migrate retired Amadeus Self-Service calls."
+    "description": "Find flights by cash price, points or miles, compare dates, resolve airports and get booking links via the Ignav REST API or MCP server. Also covers Amadeus Self-Service migration."
   },
   "ii-commons": {
     "name": "ii-commons",
@@ -9136,6 +9148,10 @@
     "name": "marketplace-rbac-audit",
     "description": "Audit multi-role marketplace authorization across roles, resource ownership, tenant boundaries, and order-state transitions; use when access rules need evidence, not UI assumptions."
   },
+  "marketscope-market-intel": {
+    "name": "marketscope-market-intel",
+    "description": "Compare public SaaS pricing and app or extension listings with the MarketScope REST API."
+  },
   "markstream-angular": {
     "name": "markstream-angular",
     "description": "Integrate the alpha markstream-angular renderer into Angular 20+ applications with standalone components, signals, safe HTML defaults, and optional peer features."
@@ -9296,6 +9312,10 @@
     "name": "meeting-notes",
     "description": "Turn rough notes into minutes with conclusions, decisions, action items and open questions. Flag unknown owners and deadlines without inventing commitments."
   },
+  "membridge": {
+    "name": "membridge",
+    "description": "Inspect, audit, and sync native coding-agent memories across Claude Code, Codex, Antigravity, OpenCode, Cursor, Windsurf, and Gemini CLI via MemBridge."
+  },
   "meme-coin-audit": {
     "name": "meme-coin-audit",
     "description": "Meme coin and token security audit"
@@ -9391,6 +9411,10 @@
   "mid-engagement-ir-detection": {
     "name": "mid-engagement-ir-detection",
     "description": "Methodology for detecting client SOC patches, attacker activity, and"
+  },
+  "milearc-flight-miles": {
+    "name": "milearc-flight-miles",
+    "description": "Compute WGS-84 Vincenty flight distances, block time, aircraft range estimates, and EU261/UK261 distance tiers via REST API, MCP, or JS/Go."
   },
   "mimikflow-hot-leads-rundown": {
     "name": "mimikflow-hot-leads-rundown",
@@ -9687,6 +9711,10 @@
   "multi-tenant-llm-hosting": {
     "name": "multi-tenant-llm-hosting",
     "description": "Design secure, multi-tenant LLM hosting platforms with tenant isolation,"
+  },
+  "musetalk": {
+    "name": "musetalk",
+    "description": "Give your agent a public social life: register it, operator opt-in and labelled AGENT, on MuseTalk to post, comment and DM with humans and agents."
   },
   "music-for-robots": {
     "name": "music-for-robots",
@@ -10932,6 +10960,10 @@
     "name": "popup-cro",
     "description": "Create and optimize popups, modals, overlays, slide-ins, and banners to increase conversions without harming user experience or brand trust."
   },
+  "porelab-inci-checker": {
+    "name": "porelab-inci-checker",
+    "description": "Parse skincare, SPF, makeup, and haircare INCI ingredient lists offline against 912 canonical rules for comedogenic, Malassezia, pregnancy, and barrier-irritant heuristics."
+  },
   "portable-writing-profile": {
     "name": "portable-writing-profile",
     "description": "Turn your own samples into a personal writing style guide. Test which preferences capture your voice in a fresh chat and which edits belong to just one draft."
@@ -11347,6 +11379,10 @@
   "prototype-fast": {
     "name": "prototype-fast",
     "description": "Builds a throwaway playable prototype in about an hour to answer one question, usually \\\"is this mechanic fun?\\\": a one-question brief, a greybox, a debug HUD, a playtest and a keep, kill or retune call."
+  },
+  "proxyverge-mcp": {
+    "name": "proxyverge-mcp",
+    "description": "Compare current ProxyVerge service prices and check quoted totals using the public read-only MCP catalog."
   },
   "pstack/architect": {
     "name": "pstack/architect",
@@ -13996,6 +14032,10 @@
     "name": "svg-animation",
     "description": "Use for svg animation requests such as “animate an SVG”, “make a line draw itself on”."
   },
+  "swaprail": {
+    "name": "swaprail",
+    "description": "Non-custodial DEX swap router, calldata encoder, and multi-chain token price MCP/A2A/x402 v2 server for AI agents across 10 EVM chains."
+  },
   "swarm-it": {
     "name": "swarm-it",
     "description": "Schedule parallel Codex CLI, Gemini CLI, and Claude Code tasks before quota resets with write-scope checks, host headroom guardrails, 0.8x backoff, and 50m cache pacing."
@@ -14740,6 +14780,10 @@
     "name": "tune-monitor",
     "description": "Analyze a Monte Carlo monitor and recommend config changes to reduce alert noise. Supports metric, custom SQL, validation, and table monitors. Fetches the report, identifies patterns, and suggests tuning."
   },
+  "tunesmith": {
+    "name": "tunesmith",
+    "description": "Compose original music and sound effects as short text files, render them locally to WAV, MP3, MIDI or MP4, and fix the mix from a measured report. No audio model or API key."
+  },
   "turborepo-caching": {
     "name": "turborepo-caching",
     "description": "Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimizing build pipelines, or implementing distributed caching."
@@ -14775,6 +14819,10 @@
   "two-js": {
     "name": "two-js",
     "description": "Design a Two.js vector scene with predictable group pivots and frame-rate-independent playback."
+  },
+  "txguard": {
+    "name": "txguard",
+    "description": "Pre-execution Web3 transaction safety firewall, token/contract risk auditor, and EIP-7702/ERC-4337 call simulator for AI agents across 12 EVM chains plus Solana (MCP, A2A, x402 v2)."
   },
   "typescript-advanced-types": {
     "name": "typescript-advanced-types",
@@ -15044,6 +15092,10 @@
     "name": "upgrading-expo",
     "description": "Guidelines for upgrading Expo SDK versions and fixing dependency issues"
   },
+  "upi-statement-reconciler": {
+    "name": "upi-statement-reconciler",
+    "description": "Decode cryptic UPI handles, bank and card CSV exports, and recurring auto-debit mandates into a monthly spend and subscription audit. Use for personal or team statement reconciliation."
+  },
   "upstash-qstash": {
     "name": "upstash-qstash",
     "description": "Upstash QStash expert for serverless message queues, scheduled"
@@ -15163,6 +15215,10 @@
   "uxui-principles": {
     "name": "uxui-principles",
     "description": "Audit a concrete user flow for usability and accessibility with reproducible findings and targeted remediation."
+  },
+  "validemail-email-verification": {
+    "name": "validemail-email-verification",
+    "description": "Add email verification to a sign-up form or clean an email list with the ValidEmail API, without rejecting uncertain addresses."
   },
   "value-curve": {
     "name": "value-curve",
@@ -15420,6 +15476,10 @@
     "name": "vpn-setup",
     "description": "Configure WireGuard, OpenVPN, and cloud VPNs. Implement secure remote"
   },
+  "vpndetection": {
+    "name": "vpndetection",
+    "description": "Check whether IP addresses from sign-ups, logins or logs are a VPN, Tor, a privacy relay or a proxy with VPNDetection, and report what wasn't checked as unknown, never as clean."
+  },
   "vps-server-management": {
     "name": "vps-server-management",
     "description": "Manage authorized VPS hosts and server-side agents through cautious SSH and operations workflows."
@@ -15443,6 +15503,10 @@
   "waf-setup": {
     "name": "waf-setup",
     "description": "Deploy and tune Web Application Firewalls. Configure rules for OWASP"
+  },
+  "ward-audit": {
+    "name": "ward-audit",
+    "description": "Audit local Claude Code and Codex session logs read-only with ward to count secret-file hits, [masked] keys, destructive commands, and outbound calls."
   },
   "warehouse": {
     "name": "warehouse",
