@@ -1817,7 +1817,7 @@
   },
   "azure-mgmt-weightsandbiases-dotnet": {
     "name": "azure-mgmt-weightsandbiases-dotnet",
-    "description": "Azure Weights & Biases SDK for .NET. ML experiment tracking and model management via Azure Marketplace. Use for creating W&B instances, managing SSO, marketplace integration, and ML observability."
+    "description": "Review existing .NET integrations with the retired Azure.ResourceManager.WeightsAndBiases SDK, including Azure Marketplace resources and SSO. Use for legacy maintenance and migration planning."
   },
   "azure-microsoft-playwright-testing-ts": {
     "name": "azure-microsoft-playwright-testing-ts",
@@ -7627,7 +7627,7 @@
   },
   "image-generator": {
     "name": "image-generator",
-    "description": "Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this skill when the user asks you to generate images, create visuals, edit photos, create logos, generate product mockups, or perform any image generation/editing task."
+    "description": "Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image). Use this skill when the user asks you to generate images, create visuals, edit photos, create logos, generate product mockups, or perform any image generation/editing task."
   },
   "image-ocr": {
     "name": "image-ocr",
