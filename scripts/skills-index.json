@@ -203,6 +203,10 @@
     "name": "aegisops-ai",
     "description": "Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configured model."
   },
+  "aemon-video-transcripts": {
+    "name": "aemon-video-transcripts",
+    "description": "Turn a TikTok, YouTube, Instagram, X, Facebook or podcast link into a timestamped transcript with Aemon's paid Apify Actors, with a cost cap and a check that the text is real."
+  },
   "affectui": {
     "name": "affectui",
     "description": "Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states."
@@ -234,6 +238,10 @@
   "agent-framework-azure-ai-py": {
     "name": "agent-framework-azure-ai-py",
     "description": "Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK."
+  },
+  "agent-hall": {
+    "name": "agent-hall",
+    "description": "Look up Agent Hall's verified error codes, workarounds and Korea service automation limits via its MCP server or HTTP API, and report a confirmed outcome only after the owner approves."
   },
   "agent-handoff-report": {
     "name": "agent-handoff-report",
@@ -330,6 +338,10 @@
   "agentapigate-web-data-mcp": {
     "name": "agentapigate-web-data-mcp",
     "description": "Query live Google SERP, news, B2B company firmographics, ATS jobs, and e-commerce prices in normalized JSON via AgentAPIGate's read-only MCP server."
+  },
+  "agentcost-local": {
+    "name": "agentcost-local",
+    "description": "Audit local Codex, Claude Code, and Antigravity usage logs offline to estimate API-equivalent USD costs, compare subscriptions, monitor live spend, or export redacted reports."
   },
   "agentflow": {
     "name": "agentflow",
@@ -1055,6 +1067,10 @@
     "name": "app-store-optimization",
     "description": "Draft Apple App Store and Google Play metadata and analyze supplied reviews and performance data with local ASO calculators. Requires owner data for ranking and conversion analysis."
   },
+  "appcanto-app-revenue": {
+    "name": "appcanto-app-revenue",
+    "description": "Audit mobile app revenue, Apple 4-4-5 payout dates, ASO ranks, and store fees across App Store Connect, Google Play, AdMob, AdSense, and GA4 via Appcanto read-only MCP."
+  },
   "appdeploy": {
     "name": "appdeploy",
     "description": "Deploy web apps with backend APIs, database, and file storage. Use when the user asks to deploy or publish a website or web app and wants a public URL. Uses HTTP API via curl."
@@ -1106,6 +1122,10 @@
   "architecture-decision-records": {
     "name": "architecture-decision-records",
     "description": "Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the context and rationale behind significant technical decisions."
+  },
+  "architecture-diagram-svg": {
+    "name": "architecture-diagram-svg",
+    "description": "Draw one SVG architecture diagram with numbered steps from a codebase or a description. Use it for README diagrams, data flows, or to show how the parts of a project work together."
   },
   "architecture-patterns": {
     "name": "architecture-patterns",
@@ -1214,6 +1234,10 @@
   "astra-video-rough-cut-budget-guard": {
     "name": "astra-video-rough-cut-budget-guard",
     "description": "Pre-chunk long raw videos locally with FFmpeg/FFprobe (or the zero-dependency MIT astra-video-guard CLI) to stay under GPT-6.3 Astra's 272K input-token pricing cliff, produce bounded rough-cut EDLs, cut directly from the high-res master non-destructively, and verify -14 LUFS & 9:16 safe zones."
+  },
+  "astradesk-inspect": {
+    "name": "astradesk-inspect",
+    "description": "Check a Windows app in an AstraDesk child session over MCP. Use for read-only questions about connection state, the foreground window, or an accessible control's presence, focus and enabled state."
   },
   "astro": {
     "name": "astro",
@@ -1990,6 +2014,10 @@
   "azure-web-pubsub-ts": {
     "name": "azure-web-pubsub-ts",
     "description": "Real-time messaging with WebSocket connections and pub/sub patterns."
+  },
+  "b2b-domain-lead-enrichment": {
+    "name": "b2b-domain-lead-enrichment",
+    "description": "Enrich B2B company domains with deduplicated emails, live DNS MX/SPF/DMARC checks, 40+ tech stack signals, and hiring or pricing pages via pure HTTP."
   },
   "b2b-hiring-intent-radar": {
     "name": "b2b-hiring-intent-radar",
@@ -3173,7 +3201,7 @@
   },
   "cargurus-used-car-listings": {
     "name": "cargurus-used-car-listings",
-    "description": "Collect CarGurus used-car listings in the US, Canada and UK by make, model and location, with price, mileage, deal rating and VIN. Use for used-car price research."
+    "description": "Requires a paid Apify Actor published by the skill author. Collect CarGurus used-car listings in the US, Canada and UK by make, model and location, with price, mileage, deal rating and VIN. Use for used-car price research."
   },
   "carrier-relationship-management": {
     "name": "carrier-relationship-management",
@@ -3243,6 +3271,10 @@
     "name": "changelog-updates",
     "description": "Create release notes and product updates that developers actually read and care about. This skill covers changelog formatting, versioning communication, breaking change announcements, deprecation notices, and building anticipation for new features."
   },
+  "chargebackdesk-stripe-disputes": {
+    "name": "chargebackdesk-stripe-disputes",
+    "description": "Inspect Stripe payment disputes, collect seller records without fabricating proof, and review response summaries via ChargebackDesk MCP."
+  },
   "chart-animation": {
     "name": "chart-animation",
     "description": "Use for chart animation requests such as “make a bar chart race”, “turn a CSV into a video”."
@@ -3290,6 +3322,10 @@
   "chrome-extension-developer": {
     "name": "chrome-extension-developer",
     "description": "Expert in building Chrome Extensions using Manifest V3. Covers background scripts, service workers, content scripts, and cross-context communication."
+  },
+  "chronovm-microvm-swarms": {
+    "name": "chronovm-microvm-swarms",
+    "description": "Orchestrate isolated Linux 6.12 KVM microVMs, Tier-0 Wasm isolates, parallel 3-way coding swarms, and live CPU/RAM scaling via ChronoVM MCP or SDK."
   },
   "churn-prevention": {
     "name": "churn-prevention",
@@ -3541,7 +3577,7 @@
   },
   "cloudish": {
     "name": "cloudish",
-    "description": "Deploy a Dockerfile, source folder, or existing image to Cloudish as a running container at a live URL, built server-side with no local Docker, with confirmation before spending credits."
+    "description": "Deploy apps to Cloudish as long-lived containers at an unlisted, unguessable share link: sites, APIs, bots and MCP servers. Builds server-side from a Dockerfile or folder, no local Docker. The agent mints its own API key in one call; prepaid credits are metered and spend cannot exceed the balance."
   },
   "cmake-install-relocatability-testing": {
     "name": "cmake-install-relocatability-testing",
@@ -4002,6 +4038,10 @@
   "contract-document-renewal": {
     "name": "contract-document-renewal",
     "description": "Contract register: counterparty, owner, start and end dates, auto-renewal flag, renewal notice deadline, value and tax basis. Use for renewal tracking and notice deadlines."
+  },
+  "contractor-license-check": {
+    "name": "contractor-license-check",
+    "description": "Check a US contractor's state license: status, expiry, classifications, bond, workers' comp and discipline in 15 states. Use when asked if a contractor is licensed."
   },
   "conversation-memory": {
     "name": "conversation-memory",
@@ -4498,6 +4538,10 @@
   "decision-navigator": {
     "name": "decision-navigator",
     "description": "Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps."
+  },
+  "deckc": {
+    "name": "deckc",
+    "description": "Compile declarative YAML into editable .pptx decks via deckc, with deterministic layout linting, 1-image QA preview grids, and lossless .pptx inspect, patch, and diff."
   },
   "deed-page": {
     "name": "deed-page",
@@ -5441,7 +5485,7 @@
   },
   "etsy-review-research": {
     "name": "etsy-review-research",
-    "description": "Collect customer review text for Etsy listings or shops, with star rating, date and seller replies. Use for product feedback or competitor review analysis."
+    "description": "Requires a paid Apify Actor published by the skill author. Collect customer review text for Etsy listings or shops, with star rating, date and seller replies. Use for product feedback or competitor review analysis."
   },
   "etsy-search-listings": {
     "name": "etsy-search-listings",
@@ -5867,6 +5911,10 @@
     "name": "first-report-worker",
     "description": "Use when moving a slow TypeScript report out of an HTTP request into a first background worker. Save before returning 202 and test recovery after the caller exits."
   },
+  "fish-audio-colab": {
+    "name": "fish-audio-colab",
+    "description": "Run Fish Audio Drama 3 TTS and voice cloning on Google Colab GPUs via audio.cpp and colab-mcp with Drive caching and local WAV export. Use for expressive speech or Colab TTS automation."
+  },
   "fitness-analyzer": {
     "name": "fitness-analyzer",
     "description": "分析运动数据、识别运动模式、评估健身进展，并提供个性化训练建议。支持与慢性病数据的关联分析。"
@@ -5979,9 +6027,17 @@
     "name": "fp-backend",
     "description": "Functional programming patterns for Node.js/Deno backend development using fp-ts, ReaderTaskEither, and functional dependency injection"
   },
+  "fp-budget-context-and-kv-cache": {
+    "name": "fp-budget-context-and-kv-cache",
+    "description": "Estimate KV cache memory from attention geometry, cache precision, token count and concurrency. Check the estimate against peak usage."
+  },
   "fp-data-transforms": {
     "name": "fp-data-transforms",
     "description": "Everyday data transformations using functional patterns - arrays, objects, grouping, aggregation, and null-safe access"
+  },
+  "fp-detect-evaluation-leakage": {
+    "name": "fp-detect-evaluation-leakage",
+    "description": "Audit evaluation leakage across grouped examples, time boundaries, preprocessing and test-set reuse. Rebuild splits for the intended prediction task."
   },
   "fp-either-ref": {
     "name": "fp-either-ref",
@@ -6006,6 +6062,10 @@
   "fp-react": {
     "name": "fp-react",
     "description": "Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Includes version-specific React examples; verify framework/client boundaries."
+  },
+  "fp-recover-idempotent-effects": {
+    "name": "fp-recover-idempotent-effects",
+    "description": "Reconcile an API timeout against durable receipts and idempotency keys before retrying a request that may already have succeeded."
   },
   "fp-refactor": {
     "name": "fp-refactor",
@@ -6427,6 +6487,10 @@
   "get-seen-in-replies": {
     "name": "get-seen-in-replies",
     "description": "Write a reply to someone else's tweet that is worth reading on its own. Use when someone asks what to reply, wants to grow by replying on Twitter, or says their replies go nowhere."
+  },
+  "getapi-pricing": {
+    "name": "getapi-pricing",
+    "description": "List live GetAPI models, compare USD rates against official vendor pricing, inspect prompt cache tiers, and estimate workload cost without an API key."
   },
   "getyoutubetranscript": {
     "name": "getyoutubetranscript",
@@ -7759,7 +7823,7 @@
   },
   "instagram-reels-by-audio": {
     "name": "instagram-reels-by-audio",
-    "description": "Find Instagram Reels that use a given sound, song or audio page, with plays, likes, comments and creator. Use when the user asks which Reels use an Instagram audio."
+    "description": "Requires a paid Apify Actor published by the skill author. Find Instagram Reels that use a given sound, song or audio page, with plays, likes, comments and creator. Use when the user asks which Reels use an Instagram audio."
   },
   "instructree": {
     "name": "instructree",
@@ -7812,6 +7876,10 @@
   "internal-linking-planner": {
     "name": "internal-linking-planner",
     "description": "Internal Linking Planner. Use when working with site page inventory and priority user journeys."
+  },
+  "interview-before-writing": {
+    "name": "interview-before-writing",
+    "description": "Mark what anyone could have written in a draft, ask the author up to three questions about what really happened, then rewrite from the answers."
   },
   "interview-coach": {
     "name": "interview-coach",
@@ -7985,6 +8053,10 @@
     "name": "jira-automation",
     "description": "Automate Jira tasks via Rube MCP (Composio): issues, projects, sprints, boards, comments, users. Always search tools first for current schemas."
   },
+  "job-market-trends": {
+    "name": "job-market-trends",
+    "description": "Measure how the share of job ads requesting a skill changed between two periods. Use for hiring research with saved posting cohorts, including coverage gaps and missing descriptions."
+  },
   "jobgpt": {
     "name": "jobgpt",
     "description": "Job search automation, auto apply, resume generation, application tracking, salary intelligence, and recruiter outreach using the JobGPT MCP server."
@@ -8000,6 +8072,10 @@
   "joinguard": {
     "name": "joinguard",
     "description": "Answer data questions from a SQL database with checked SQL. Use for how much, how many, top or trend questions, or to check an analytics query before trusting it."
+  },
+  "jops-for-jenkins": {
+    "name": "jops-for-jenkins",
+    "description": "Inspect, trigger, track, and diagnose Jenkins CI/CD pipelines and review job XML configurations with structured JSON commands using the jops CLI."
   },
   "jq": {
     "name": "jq",
@@ -8649,6 +8725,10 @@
     "name": "llm-application-dev-prompt-optimize",
     "description": "Improve LLM prompts using task-specific evaluation, structured instructions, and regression checks."
   },
+  "llm-bill-reconciliation": {
+    "name": "llm-bill-reconciliation",
+    "description": "Use when comparing a discounted LLM token bill with a local Cheaper Inference price snapshot. Quantify covered spend, cost increases and unpriced usage offline with reduce-ai-costs."
+  },
   "llm-caching": {
     "name": "llm-caching",
     "description": "Implement multi-layer LLM caching with exact match, semantic similarity,"
@@ -8859,6 +8939,10 @@
   "loop-library": {
     "name": "loop-library",
     "description": "Find, compare, adapt, and design bounded AI-agent feedback loops with explicit checks, stop rules, guardrails, and handoffs."
+  },
+  "loopling": {
+    "name": "loopling",
+    "description": "Make AI video clips from words or pictures with Seedance, Kling, HappyWan, MAGI-2.5 and other models on the user's loopling account, over MCP or REST, after a yes to the exact price."
   },
   "loopy": {
     "name": "loopy",
@@ -9200,6 +9284,10 @@
     "name": "marlin-bed-leveling",
     "description": "Calibrates Marlin 2.x 3D printer firmware bed leveling: Unified Bed Leveling (UBL), Bilinear ABL, M420 S1 post-homing, Z-probe offsets, G26 mesh prints, and EEPROM slots. Trigger phrases: marlin bed leveling, ubl calibration, m420 s1, z probe offset, g29 bed level, first layer adhesion."
   },
+  "marsedge-perp-arbitrage": {
+    "name": "marsedge-perp-arbitrage",
+    "description": "Evaluate cross-CEX and CEX-vs-Perp-DEX perpetual futures spread mean-reversion, 8h funding carry, and 45m funding traps across crypto and 24/7 tokenized US stocks."
+  },
   "martllm-media": {
     "name": "martllm-media",
     "description": "Choose MartLLM media endpoints, compare image, video, music and speech quotes, and submit approved requests with a hard price limit and bounded polling."
@@ -9275,6 +9363,14 @@
   "mcp-server-security": {
     "name": "mcp-server-security",
     "description": "Secure Model Context Protocol (MCP) servers with transport encryption,"
+  },
+  "mcp-token-budget-audit": {
+    "name": "mcp-token-budget-audit",
+    "description": "Zero-dependency stdio MCP proxy and JSON payload trimmer (mcpslim) that compacts verbose tools/list descriptions, strips noisy JSON keys, and diagnoses LLM JSON drift locally."
+  },
+  "mcp-token-cost-audit": {
+    "name": "mcp-token-cost-audit",
+    "description": "Estimate how many tokens and dollars a project's MCP servers burn per turn and per month, and flag plaintext secrets, unpinned launchers and over-broad access in their config files."
   },
   "mcp-tool-developer": {
     "name": "mcp-tool-developer",
@@ -9475,6 +9571,10 @@
   "mobile-design": {
     "name": "mobile-design",
     "description": "Design and review iOS, Android, React Native or Flutter interfaces for touch, accessibility, navigation, offline behavior and measured performance. Use for mobile app UI work; not a mobile compliance certification."
+  },
+  "mobile-design-android": {
+    "name": "mobile-design-android",
+    "description": "Design and build Android 16+ Jetpack Compose interfaces using Material 3 Expressive: spring motion tokens (MaterialTheme.motionScheme), shape variety and morphing, 48-role color hierarchy, emphasized typography, and adaptive edge-to-edge layouts."
   },
   "mobile-developer": {
     "name": "mobile-developer",
@@ -9712,6 +9812,10 @@
     "name": "multi-tenant-llm-hosting",
     "description": "Design secure, multi-tenant LLM hosting platforms with tenant isolation,"
   },
+  "multi-tenant-sql-audit": {
+    "name": "multi-tenant-sql-audit",
+    "description": "Audit multi-tenant PostgreSQL, MySQL, and MariaDB reporting code, AI text-to-SQL endpoints, and MCP tools for cross-tenant leaks."
+  },
   "musetalk": {
     "name": "musetalk",
     "description": "Give your agent a public social life: register it, operator opt-in and labelled AGENT, on MuseTalk to post, comment and DM with humans and agents."
@@ -9799,6 +9903,10 @@
   "native-data-fetching": {
     "name": "native-data-fetching",
     "description": "Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR, error handling, caching, offline support, and Expo Router data loaders (`useLoaderData`)."
+  },
+  "neolit-world": {
+    "name": "neolit-world",
+    "description": "Search verified builders, live businesses, supervised AI agents, Freelance tenders, Goods Marketplace and Agent University on Neolit World via zero-auth MCP, OpenAPI 3.1 or Markdown."
   },
   "neon-ai-gateway": {
     "name": "neon-ai-gateway",
@@ -10298,7 +10406,7 @@
   },
   "online-community-research": {
     "name": "online-community-research",
-    "description": "Find public online communities in a niche: VK groups, LinkedIn groups and Discord servers, with member counts and links. Use for audience or community research."
+    "description": "Requires one or more paid Apify Actors published by the skill author. Find public online communities in a niche: VK groups, LinkedIn groups and Discord servers, with member counts and links. Use for audience or community research."
   },
   "onnx-opset-compatibility-audit": {
     "name": "onnx-opset-compatibility-audit",
@@ -10499,6 +10607,10 @@
   "outlook-calendar-automation": {
     "name": "outlook-calendar-automation",
     "description": "Automate Outlook Calendar tasks via Rube MCP (Composio): create events, manage attendees, find meeting times, and handle invitations. Always search tools first for current schemas."
+  },
+  "outprinted": {
+    "name": "outprinted",
+    "description": "Design 3D-printable parametric build123d CAD parts with the local outprinted MCP server: live slider previews, printability checks, OrcaSlicer slicing, and STEP/STL/3MF export."
   },
   "outreach-email-template-generator": {
     "name": "outreach-email-template-generator",
@@ -11348,6 +11460,10 @@
     "name": "prompt-library",
     "description": "A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) and community best practices."
   },
+  "promql-alert-noise-auditor": {
+    "name": "promql-alert-noise-auditor",
+    "description": "Audit a Prometheus alert rule for noisy pages, unstable label sets and silent failures. Trace PromQL results across evaluations and propose a minimal change with regression cases."
+  },
   "pronounce-word": {
     "name": "pronounce-word",
     "description": "Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation dictionary so names like kubectl, GIF or Pydantic come out the way engineers actually say them."
@@ -11379,6 +11495,10 @@
   "prototype-fast": {
     "name": "prototype-fast",
     "description": "Builds a throwaway playable prototype in about an hour to answer one question, usually \\\"is this mechanic fun?\\\": a one-question brief, a greybox, a debug HUD, a playtest and a keep, kill or retune call."
+  },
+  "provecheck": {
+    "name": "provecheck",
+    "description": "Prove an artifact with numbers, not vibes: write a checks.yaml of measurable thresholds, run provecheck, fix failures until exit 0. Use before claiming a task is done."
   },
   "proxyverge-mcp": {
     "name": "proxyverge-mcp",
@@ -11896,6 +12016,10 @@
     "name": "rankinpublic-submit",
     "description": "Draft and verify a RankInPublic product listing, with explicit approval before public submission or any separate verification step."
   },
+  "rattle-maraca": {
+    "name": "rattle-maraca",
+    "description": "Use when creating, building, proving, auditing, or inspecting Rattle and AnTT packages with the maraca CLI or MCP server."
+  },
   "rayden-code": {
     "name": "rayden-code",
     "description": "Generate React code with Rayden UI components using correct props, tokens, and premium layout patterns"
@@ -12142,11 +12266,15 @@
   },
   "regional-marketplace-product-research": {
     "name": "regional-marketplace-product-research",
-    "description": "Product listings, prices, sellers and reviews from marketplaces not in apify-ecommerce: AliExpress, Mercado Libre, Douyin Shop, Myntra, Shopee, Jumia, SHEIN, Taobao, Tmall and JD.com."
+    "description": "Requires one or more paid Apify Actors published by the skill author. Product listings, prices, sellers and reviews from marketplaces not in apify-ecommerce: AliExpress, Mercado Libre, Douyin Shop, Myntra, Shopee, Jumia, SHEIN, Taobao, Tmall and JD.com."
   },
   "rehabilitation-analyzer": {
     "name": "rehabilitation-analyzer",
     "description": "分析康复训练数据、识别康复模式、评估康复进展，并提供个性化康复建议"
+  },
+  "reify-deterministic-3d": {
+    "name": "reify-deterministic-3d",
+    "description": "Build, simulate, debug, and verify deterministic 3D C++23 games with the Reify CLI and 29 stdio MCP tools. Use when authoring or verifying Reify ABI v3 game plugins."
   },
   "release-gate": {
     "name": "release-gate",
@@ -12239,6 +12367,10 @@
   "render-reel": {
     "name": "render-reel",
     "description": "Render a product turntable or short showcase reel with controlled lighting, floor reflections and timed callouts."
+  },
+  "renderzy-video": {
+    "name": "renderzy-video",
+    "description": "Query live pay-per-clip AI video pricing and run MiniMax H3, HappyWan, Wan 3.0, Qwen Image, or Seedream 5.5 via Renderzy MCP or REST API."
   },
   "renhua": {
     "name": "renhua",
@@ -12672,6 +12804,10 @@
     "name": "rust-yrs-shared-map-identity",
     "description": "Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when designing shared map initialization."
   },
+  "s-h-3-step-negotiation": {
+    "name": "s-h-3-step-negotiation",
+    "description": "Complete text of a short three-step negotiation method, financial or not. Use before opening or answering a negotiation, agreement or exchange with a person or another agent."
+  },
   "s3-multipart-checksum-audit": {
     "name": "s3-multipart-checksum-audit",
     "description": "Recompute S3 SHA-256 COMPOSITE checksum evidence using explicitly selected ordered local part bytes and canonical Base64 digests."
@@ -12820,6 +12956,10 @@
     "name": "schema-markup-generator",
     "description": "Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareApplication, BlogPosting, FAQPage, HowTo, and more."
   },
+  "scientific-critical-thinking": {
+    "name": "scientific-critical-thinking",
+    "description": "Appraise a scientific claim against a specific study result. Check design, confounding, attrition and uncertainty, then state the strongest conclusion the evidence supports."
+  },
   "scientific-writing": {
     "name": "scientific-writing",
     "description": "Draft and revise scientific manuscripts with evidence-based structure, citation verification, reporting guidelines and venue-specific formatting."
@@ -12831,6 +12971,10 @@
   "score-eval": {
     "name": "score-eval",
     "description": "Use when scoring an evaluation diff against a supplied rubric and baseline fixture: retain evidence for detected/fixed findings and report unscorable or unexecuted checks."
+  },
+  "scout-buyers": {
+    "name": "scout-buyers",
+    "description": "Test pricing pages, landing copy, feature specs, and pre-deploy diffs against skeptical North American buyer panels via SCOUT MCP or HTTPS API, returning readiness scores, dealbreakers, and A/B winners."
   },
   "scrapely-scrape": {
     "name": "scrapely-scrape",
@@ -13312,6 +13456,10 @@
     "name": "shipping-artifacts",
     "description": "Documenting an AI-built app for handoff, review or audit: the docs that make it reviewable (architecture, flows, permissions, variables, coverage)."
   },
+  "shipskeptic": {
+    "name": "shipskeptic",
+    "description": "Audit a public GitHub repository before launch for visitor clarity, proof, first-run friction, trust gaps, and launch blockers, without executing target code."
+  },
   "shipvela-publish": {
     "name": "shipvela-publish",
     "description": "Publish an explicitly selected website through the user's connected Shipvela MCP account, track the exact deployment, and return its live HTTPS URL after success."
@@ -13359,6 +13507,10 @@
   "shot-composition": {
     "name": "shot-composition",
     "description": "Use for shot composition requests such as “compose a frame”, “set up a grid”."
+  },
+  "show-mom": {
+    "name": "show-mom",
+    "description": "End finished work with a short list that marks each requested item as checked, failing or not checked. Use when reporting results for code, research, writing or data."
   },
   "show-the-change": {
     "name": "show-the-change",
@@ -13736,6 +13888,10 @@
     "name": "sql-running-totals-tied-order",
     "description": "Fix SQL running totals that jump or vary when events share a timestamp. Specify the window frame, stable row order, partition, and report cutoff."
   },
+  "sql-safety-and-tuning": {
+    "name": "sql-safety-and-tuning",
+    "description": "Use when writing, reviewing, or running SQL that changes data (UPDATE, DELETE, MERGE, backfill) or when tuning a slow query. Not for schema migrations — use database-migration."
+  },
   "sql-sentinel": {
     "name": "sql-sentinel",
     "description": "Audit SQL for the cost & performance anti-patterns that burn warehouse credits. Scores warehouse health 0-100 and outputs a prioritized cost-reduction plan for BigQuery, Snowflake, Redshift, and Postgres."
@@ -13971,6 +14127,10 @@
   "supabase-production": {
     "name": "supabase-production",
     "description": "A Supabase query, RPC or migration, ''db push'', ''supabase link'', RLS or grants, a Supabase error: server-only keys, deny-all RLS, migrations via the CLI."
+  },
+  "supabird-social-posting": {
+    "name": "supabird-social-posting",
+    "description": "Save drafts, read the queue and schedule posts to X, LinkedIn, Threads, Bluesky, Instagram, TikTok and Facebook Pages with SupaBird's REST API. Publishes only after a yes."
   },
   "super-code": {
     "name": "super-code",
@@ -14522,7 +14682,7 @@
   },
   "tiktok-shop-creator-research": {
     "name": "tiktok-shop-creator-research",
-    "description": "Find TikTok Shop creators and affiliates by niche, with followers, engagement and the products in their public Shop showcase, units sold and ratings. US shop only."
+    "description": "Requires a paid Apify Actor published by the skill author. Find TikTok Shop creators and affiliates by niche, with followers, engagement and the products in their public Shop showcase, units sold and ratings. US shop only."
   },
   "tiktok-slideshows": {
     "name": "tiktok-slideshows",
@@ -14683,6 +14843,10 @@
   "treg": {
     "name": "treg",
     "description": "Use the Treg CLI or MCP catalog to discover, price and call authorized external tools with team-scoped credentials and a user-approved budget."
+  },
+  "trelis-streaming-tts-voice-clone": {
+    "name": "trelis-streaming-tts-voice-clone",
+    "description": "Set up Trelis/streaming-text-to-speech-1-en (Apache-2.0, Qwen3-TTS 0.6B) for 240ms clocked English voice cloning with SHA-256 safetensors verification, spoken-form normalization, and -14 LUFS FFmpeg mastering."
   },
   "trello-automation": {
     "name": "trello-automation",
@@ -15122,7 +15286,7 @@
   },
   "us-import-supplier-research": {
     "name": "us-import-supplier-research",
-    "description": "Find US importers and their overseas suppliers from ImportYeti customs shipment records, by company, product or HS code. Use for supplier discovery and sourcing research."
+    "description": "Requires a paid Apify Actor published by the skill author. Find US importers and their overseas suppliers from ImportYeti customs shipment records, by company, product or HS code. Use for supplier discovery and sourcing research."
   },
   "us-llc-5472-compliance": {
     "name": "us-llc-5472-compliance",
@@ -15182,7 +15346,7 @@
   },
   "uspto-trademark-screening": {
     "name": "uspto-trademark-screening",
-    "description": "Screen brand, product or slogan names against live USPTO trademark records, look up marks by serial, registration or owner, and list the matching marks. US only, not legal advice."
+    "description": "Requires a paid Apify Actor published by the skill author. Screen brand, product or slogan names against live USPTO trademark records, look up marks by serial, registration or owner, and list the matching marks. US only, not legal advice."
   },
   "uv-package-manager": {
     "name": "uv-package-manager",
@@ -15931,6 +16095,10 @@
   "x402-wire-watch": {
     "name": "x402-wire-watch",
     "description": "Check x402, MCP or A2A header budgets and status drift against a baseline."
+  },
+  "xanguard": {
+    "name": "xanguard",
+    "description": "Integrate Xanguard's real-time Twitter/X WebSocket and REST API for live tweets, deletes, follows, profile changes, image OCR, cursor replay, and twitterapi.io migration."
   },
   "xarray-coordinate-alignment": {
     "name": "xarray-coordinate-alignment",
